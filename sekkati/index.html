@@ -1332,9 +1332,9 @@ function egNum(n){
   return hw && rest ? hw + ' و' + rest : hw || rest;
 }
 const egWords = t => String(t).replace(/[٠-٩0-9]+/g, d => egNum(+d.replace(/[٠-٩]/g, c => c.charCodeAt(0) - 0x660)));
-function speak(t, done){
+function speak(t, done, o){                       // o.listen: المايك يفتح لوحده أول ما الجملة تخلص (من غير زرار، وفي الخلفية كمان)
   t = egWords(t);
-  sayQ.push({t, done, at:Date.now()}); if (!saying) sayNext();
+  sayQ.push({t, done, at:Date.now(), listen:!!(o && o.listen)}); if (!saying) sayNext();
 }
 function sayNext(){
   while (sayQ.length && Date.now() - sayQ[0].at > 7000 && sayQ.length > 1) sayQ.shift();   // القديم اللي فات وقته
@@ -1342,7 +1342,7 @@ function sayNext(){
   saying = true; let fin = false;
   const next = () => { if (fin) return; fin = true; clearTimeout(guard); if (it.done) it.done(); sayNext(); };
   const guard = setTimeout(next, 4000 + it.t.length * 120);   // لو المحرك ما ردّش، الطابور ما يقفش
-  sayRaw(it.t, next);
+  sayRaw(it.t, next, it.listen);
 }
 /* صوت Gemini: جمل التنبيه متسجلة مرة واحدة بصوت Gemini العربي (sekkati/voice) وبتتشغل من جوه التطبيق، من غير نت ولا مفتاح.
    أي جملة مش متسجلة (أسماء شوارع، ملخص الرحلة…) بتتقال بصوت الموبايل زي الأول. */
@@ -1372,16 +1372,17 @@ function clipSeq(t){
   }
   return out.length ? out : null;
 }
-function playClip(f, done, fallback){
-  if (NATIVE && NP.Bubble && NP.Bubble.play) { NP.Bubble.play({file:'voice/' + f}).then(done, fallback); return; }
+let micAt = 0;                                   // الأندرويد فتح المايك بنفسه بعد آخر كليب (play listen)
+function playClip(f, done, fallback, listen){
+  if (NATIVE && NP.Bubble && NP.Bubble.play) { NP.Bubble.play({file:'voice/' + f, listen:!!listen}).then(r => { if (r && r.listening) micAt = Date.now(); done(); }, fallback); return; }
   try { const a = new Audio('voice/' + f); a.onended = done; a.onerror = fallback; a.play().catch(fallback); } catch(e){ fallback(); }
 }
 let oneVoice = load('onevoice', true);         // صوت واحد بس: اللي مش متسجل بصوت Gemini يبان على الشاشة بس، من غير صوت الموبايل
-function sayRaw(t, done){
+function sayRaw(t, done, listen){
   const seq = voiceOn && gemVoice ? clipSeq(t) : null;
   if (seq){
     let i = 0, fb = false;
-    const step = () => { if (i >= seq.length) return done && done(); playClip(seq[i++], step, () => { if (fb) return; fb = true; sayTTS(t, done); }); };
+    const step = () => { if (i >= seq.length) return done && done(); playClip(seq[i++], step, () => { if (fb) return; fb = true; sayTTS(t, done); }, listen && i === seq.length); };
     return step();
   }
   if (voiceOn && gemVoice && oneVoice && Object.keys(CLIPS).length){ if (done) setTimeout(done, 300); return; }
@@ -1467,7 +1468,8 @@ function saveNote(t){                              // أي كلام مش بلا�
 function listen(ms, lang){
   if (NATIVE && NP.Bubble) return new Promise(res => {
     voiceWaiter = res;
-    NP.Bubble.voice().catch(() => { voiceWaiter = null; res(null); });
+    if (Date.now() - micAt > 4000) NP.Bubble.voice().catch(() => { voiceWaiter = null; res(null); });
+    micAt = 0;
     setTimeout(() => { if (voiceWaiter === res){ voiceWaiter = null; res(null); } }, 25000);
   });
   return new Promise(res => {
@@ -1756,14 +1758,15 @@ function freeUpdate(p){
     const id = kind + np.lat.toFixed(4) + np.lon.toFixed(4);
     [500, 150].forEach(th => {
       const key = id + ':' + th;
-      if (dp <= th && !nav.spoken[key]){ nav.spoken[key] = 1; if (dp > th * 0.6) speak(POI_AR[kind] + ' بعد ' + (th === 500 ? 'خمسمية' : 'ميت وخمسين') + ' متر' + (np.max ? '، الحد ' + arab(np.max) : '')); }
+      if (dp <= th && !nav.spoken[key]){ nav.spoken[key] = 1; if (dp > th * 0.6) poiSay(np, POI_AR[kind] + ' بعد ' + (th === 500 ? 'خمسمية' : 'ميت وخمسين') + ' متر' + (np.max ? '، الحد ' + arab(np.max) : ''), th === 500); }
     });
-    if (over && dp < 300 && !nav.spoken['o' + id]){ nav.spoken['o' + id] = 1; speak('هدّي السرعة، الحد ' + arab(np.max)); speak('وانت ' + arab(Math.round(spd / 5) * 5)); }
+    if (over && dp < 300 && !nav.spoken['o' + id]){ nav.spoken['o' + id] = 1; overSaid = Date.now(); speak('هدّي السرعة، الحد ' + arab(np.max)); speak('وانت ' + arab(Math.round(spd / 5) * 5)); }
   }
   if (spd < 6){
     if (!nav.slowSince) nav.slowSince = Date.now();
     else if (Date.now() - nav.slowSince > 25000 && Date.now() - nav.lastAsk > 180000 && r.dist > 80) askWhy();
   } else nav.slowSince = 0;
+  if (speedWarn(me, spd, null, np && kind === 'radar' && dp < 300 ? np : null)) $('nspdc').classList.add('over');
   slowAsk(spd, (np && dp < 400) || (nb && db < 220));
 }
 function navUpdate(p){
@@ -1813,11 +1816,12 @@ function navRender(speed, off){
   overlaySet(np && dp <= 2000 ? POI_IC[np.kind] + ' ' + POI_AR[np.kind] + ' بعد ' + fmtD(dp) : arrowOf(st) + ' ' + fmtD(dNext) + ' · ' + instrOf(st), np && dp <= 2000 ? (over ? 'danger' : 'warn') : 'info');
   if (np && dp <= 2000){ $('nrad').textContent = POI_IC[np.kind] + ' ' + POI_AR[np.kind] + ' بعد ' + fmtD(dp) + (np.max ? ' · الحد ' + arab(np.max) : ''); $('nrad').classList.toggle('warn', !!over); }
   if (off) return;
+  if (speedWarn(lastPos, speed, here, np && np.kind === 'radar' && dp < 300 ? np : null)) $('nspdc').classList.add('over');
   if (np) [500, 150].forEach(th => {
     const key = 'p' + Math.round(np.at) + ':' + th;
-    if (dp <= th && !n.spoken[key]){ n.spoken[key] = 1; if (dp > th * 0.6) speak(POI_AR[np.kind] + ' بعد ' + (th === 500 ? 'خمسمية' : 'ميت وخمسين') + ' متر' + (np.max ? '، الحد ' + arab(np.max) : '')); }
+    if (dp <= th && !n.spoken[key]){ n.spoken[key] = 1; if (dp > th * 0.6) poiSay(np, POI_AR[np.kind] + ' بعد ' + (th === 500 ? 'خمسمية' : 'ميت وخمسين') + ' متر' + (np.max ? '، الحد ' + arab(np.max) : ''), th === 500); }
   });
-  if (over && dp < 300 && !n.spoken['o' + Math.round(np.at)]){ n.spoken['o' + Math.round(np.at)] = 1; speak('هدّي السرعة، الحد ' + arab(np.max)); speak('وانت ' + arab(Math.round(speed / 5) * 5)); }
+  if (over && dp < 300 && !n.spoken['o' + Math.round(np.at)]){ n.spoken['o' + Math.round(np.at)] = 1; overSaid = Date.now(); speak('هدّي السرعة، الحد ' + arab(np.max)); speak('وانت ' + arab(Math.round(speed / 5) * 5)); }
   [500, 100].forEach(th => {
     const key = k + ':' + th;
     if (dNext <= th && !n.spoken[key]){ n.spoken[key] = 1; if (dNext > th * 0.6 && st.type !== 'arrive') speak('بعد ' + (th === 500 ? 'خمسمية' : 'مية') + ' متر ' + instrOf(st)); }
@@ -1925,6 +1929,24 @@ $('nreport').onclick = () => { const h = $('rpt').hidden; hideSheets(); $('rpt')
 const MINOR = {bump:1, signal:1};                 // تنبيه قصير قبلها بحوالي ٩ ثواني، ومن غير ما تخبّي رادار بعدها
 const minorLead = spd => Math.min(400, Math.max(150, spd / 3.6 * 9));
 const distWord = d => d < 125 ? 'مية متر' : d < 175 ? 'ميت وخمسين متر' : Math.round(d / 50) * 50 + ' متر';
+/* "خلي بالك قدامك": حاجة مفاجئة مش ثابتة على الخريطة (بلاغ من حد تاني، أو TomTom) */
+const SUDDEN = {checkpoint:1, accident:1, jam:1, block:1, closed:1, mradar:1};
+function poiSay(q, txt, first){ if (first && q && (q.src === 'shared' || q.src === 'tt') && SUDDEN[q.kind]) speak('خلي بالك قدامك'); speak(txt); }
+/* تنبيه السرعة: الحد من TomTom (القيادة بطريق) أو من آخر رادار بحد عدّيت عليه (لحد ٣ كم و١٠ دقايق). بزيادة واضحة لـ ٤ ثواني، ومرة في الدقيقة */
+let limMem = null, overSince = 0, overSaid = 0;
+function speedLimitNow(me, here){
+  if (nav && !nav.free && nav.lims && here != null){ const x = nav.lims.find(l => here >= l.a && here < l.b); if (x) return x.max; }
+  if (limMem && me && hav(limMem, me) < 3000 && Date.now() - limMem.t < 600000) return limMem.max;
+  return 0;
+}
+function speedWarn(me, spd, here, radar){
+  if (radar && radar.max) limMem = {lat:radar.lat, lon:radar.lon, max:radar.max, t:Date.now()};
+  const lim = speedLimitNow(me, here);
+  if (!lim || spd <= lim + Math.max(8, lim * 0.1)){ overSince = 0; return false; }
+  const now = Date.now(); if (!overSince) overSince = now;
+  if (now - overSince > 4000 && now - overSaid > 60000){ overSaid = now; speak('هدّي، انت فوق الحد'); speak('الحد ' + arab(lim)); }
+  return true;
+}
 function slowAsk(spd, expected){                   // أي تهدية واضحة: من 45+ لأقل من نصها، أو لأقل من 20
   const now = Date.now(), H = nav.spdHist || (nav.spdHist = []);
   H.push([now, spd]); while (H.length && now - H[0][0] > 60000) H.shift();
@@ -1934,11 +1956,11 @@ function slowAsk(spd, expected){                   // أي تهدية واضحة
   if (was < 45 || !(spd < 20 || spd < was * 0.5)) return;
   if (expected || now - nav.lastAsk < 120000) return;   // رادار/كارتة/مطب/إشارة قدامك = التهدية مفهومة
   nav.lastAsk = now; nav.spdHist = [];
-  speak('هدّيت ليه؟ في حاجة؟', () => voiceReport(true));
+  speak('هدّيت ليه؟ في حاجة؟', () => voiceReport(true), {listen:true});
 }
 function askWhy(){
   nav.lastAsk = Date.now(); hideSheets(); $('ask').hidden = false;
-  speak('واقفين ليه؟ قول كارتة أو لجنة أو زحمة أو حادثة', () => voiceReport());
+  speak('واقفين ليه؟ قول كارتة أو لجنة أو زحمة أو حادثة', () => voiceReport(), {listen:true});
   setTimeout(() => { if (nav) $('ask').hidden = true; }, 20000);
 }
 async function voiceReport(free){
@@ -1972,7 +1994,7 @@ async function ttFetch(url, init){
 }
 async function ttRoutes(a, b, pts){                // pts = الطريق الحالي ([lon,lat]) عشان نعرف وقته بالزحمة ونجيب بدائل أحسن منه
   const k = tkey(); if (!k) return null;
-  const q = `key=${encodeURIComponent(k)}&traffic=true&travelMode=car&routeType=fastest&computeTravelTimeFor=all&sectionType=traffic&routeRepresentation=polyline&maxAlternatives=2`
+  const q = `key=${encodeURIComponent(k)}&traffic=true&travelMode=car&routeType=fastest&computeTravelTimeFor=all&sectionType=traffic&sectionType=speedLimit&routeRepresentation=polyline&maxAlternatives=2`
     + (pts ? '&alternativeType=betterRoute&minDeviationTime=120&minDeviationDistance=500' : '');
   const url = `${TT}/routing/1/calculateRoute/${a.lat.toFixed(6)},${a.lon.toFixed(6)}:${b.lat.toFixed(6)},${b.lon.toFixed(6)}/json?${q}`;
   const j = await ttFetch(url, pts ? {method:'POST', headers:{'Content-Type':'application/json'},
@@ -1981,7 +2003,8 @@ async function ttRoutes(a, b, pts){                // pts = الطريق الح�
   return j.routes.map(x => {
     const P = x.legs.flatMap(l => l.points).map(p => ({lat:p.latitude, lon:p.longitude})), S = x.summary;
     return {P, live:S.travelTimeInSeconds, free:S.noTrafficTravelTimeInSeconds || S.travelTimeInSeconds, delay:Math.max(0, S.trafficDelayInSeconds || 0), len:S.lengthInMeters,
-      jams:(x.sections || []).filter(s => s.sectionType === 'TRAFFIC').map(s => ({i:s.startPointIndex, j:s.endPointIndex, delay:s.delayInSeconds || 0}))};
+      jams:(x.sections || []).filter(s => s.sectionType === 'TRAFFIC').map(s => ({i:s.startPointIndex, j:s.endPointIndex, delay:s.delayInSeconds || 0})),
+      lims:(x.sections || []).filter(s => s.sectionType === 'SPEED_LIMIT' && s.maxSpeedLimitInKmh).map(s => ({i:s.startPointIndex, j:s.endPointIndex, max:Math.round(s.maxSpeedLimitInKmh)}))};
   });
 }
 async function osrmVia(a, v, b){                   // طريق OSRM (بتعليمات اللفّات) ماشي على نفس طريق TomTom
@@ -2042,17 +2065,21 @@ async function ttTick(){                           // بيتنادى من navUpd
     if (nav !== n) return;
     (inc || []).forEach(x => {
       const d = x.at - here; if (d < 150 || !ttOnce(x.id, 1800000)) return;
-      speak(TT_AR[x.kind] + ' ' + kmTxt(d));
+      speak('خلي بالك قدامك'); speak(TT_AR[x.kind] + ' ' + kmTxt(d));
       if (x.kind === 'closed' && !blocks.some(b => hav(b, x) < 60)){ blocks.push({lat:x.lat, lon:x.lon, until:Date.now() + 3600e3, src:'tt'}); save(); drawMarks(); }
     });
     if (!rs || !rs.length) return;
     const cur = rs[0];
     if (cur.live) n.ttEta = Date.now() + cur.live * 1000;
+    if (cur.lims && cur.lims.length){               // حدود السرعة على الباقي من الطريق، بمسافتها من أوله
+      const cd = [0]; for (let i = 1; i < cur.P.length; i++) cd.push(cd[i - 1] + hav(cur.P[i - 1], cur.P[i]));
+      n.lims = cur.lims.map(l => ({a:here + (cd[l.i] || 0), b:here + (cd[l.j] != null ? cd[l.j] : cd[cd.length - 1]), max:l.max}));
+    }
     const jam = cur.jams.find(s => s.delay >= 90);
     let jd = 0;
     if (jam){ for (let i = 1; i <= jam.i && i < cur.P.length; i++) jd += hav(cur.P[i-1], cur.P[i]);
       const jp = cur.P[jam.i] || cur.P[0];
-      if (ttOnce('jam' + jp.lat.toFixed(3) + jp.lon.toFixed(3), 900000)) speak('زحمة ' + kmTxt(jd)); }
+      if (ttOnce('jam' + jp.lat.toFixed(3) + jp.lon.toFixed(3), 900000)){ speak('خلي بالك قدامك'); speak('زحمة ' + kmTxt(jd)); } }
     const better = rs.slice(1).filter(r => cur.live - r.live >= 180).sort((x, y) => x.live - y.live)[0];
     if (!better || !ttOnce('alt', 600000)) return;
     const r = await osrmVia(lastPos, better.P[Math.floor(better.P.length / 2)], dest);

@@ -26,7 +26,6 @@ import android.view.Gravity;
 import android.view.MotionEvent;
 import android.view.View;
 import android.view.WindowManager;
-import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
@@ -51,7 +50,7 @@ public class BubblePlugin extends Plugin {
     private WindowManager wm;
     private WindowManager.LayoutParams lp;
     private LinearLayout root, menu;
-    private ImageView head;
+    private TextView head;
     private TextView pill, muteBtn;
     private boolean muted;
 
@@ -296,6 +295,7 @@ public class BubblePlugin extends Plugin {
     @PluginMethod
     public void play(final PluginCall call) {
         final String file = call.getString("file", "");
+        final boolean listen = Boolean.TRUE.equals(call.getBoolean("listen", false));
         main.post(() -> {
             try {
                 if (player != null) { try { player.release(); } catch (Exception ignored) { } player = null; }
@@ -314,7 +314,12 @@ public class BubblePlugin extends Plugin {
                     try { mp.release(); } catch (Exception ignored) { }
                     if (player == mp) player = null;
                 };
-                mp.setOnCompletionListener(p -> { done.run(); call.resolve(); });
+                mp.setOnCompletionListener(p -> {
+                    done.run();
+                    JSObject r = new JSObject();
+                    if (listen) { try { startVoice(); r.put("listening", true); } catch (Exception ignored) { } }
+                    call.resolve(r);
+                });
                 mp.setOnErrorListener((p, what, extra) -> { done.run(); call.reject("play error " + what); return true; });
                 mp.prepare();
                 mp.start();
@@ -393,6 +398,7 @@ public class BubblePlugin extends Plugin {
     private void applyTheme() {
         if (root == null) return;
         ((GradientDrawable) head.getBackground()).setColor(Color.parseColor(night ? "#202124" : "#FFFFFF"));
+        head.setTextColor(Color.parseColor(night ? "#5FD3A0" : "#0B7A6B"));
         ((GradientDrawable) menu.getBackground()).setColor(Color.parseColor(night ? "#F2202124" : "#F7FFFFFF"));
         for (TextView t : buttons) {
             ((GradientDrawable) t.getBackground()).setColor(Color.parseColor(night ? "#303134" : "#E8F0FE"));
@@ -421,16 +427,21 @@ public class BubblePlugin extends Plugin {
         LinearLayout top = new LinearLayout(app());
         top.setOrientation(LinearLayout.HORIZONTAL);
         top.setGravity(Gravity.CENTER_VERTICAL);
-        head = new ImageView(app());
-        head.setImageResource(app().getApplicationInfo().icon);
+        // The word "سكّتي" itself (not the logo), in the app's teal: stands apart from Google's blue route and the yellow/red alerts.
+        head = new TextView(app());
+        head.setText("سكّتي");
+        head.setTextSize(TypedValue.COMPLEX_UNIT_SP, 17);
+        head.setTypeface(android.graphics.Typeface.DEFAULT_BOLD);
+        head.setGravity(Gravity.CENTER);
+        head.setIncludeFontPadding(false);
         GradientDrawable ring = new GradientDrawable();
-        ring.setShape(GradientDrawable.OVAL);
-        ring.setColor(Color.parseColor("#050506"));
-        ring.setStroke(dp(3), Color.parseColor("#5FD3A0"));
+        ring.setCornerRadius(dp(24));
+        ring.setColor(Color.parseColor("#FFFFFF"));
+        ring.setStroke(dp(3), Color.parseColor("#1A73E8"));
         head.setBackground(ring);
-        head.setPadding(dp(4), dp(4), dp(4), dp(4));
+        head.setPadding(dp(14), 0, dp(14), 0);
         head.setElevation(dp(6));
-        top.addView(head, new LinearLayout.LayoutParams(dp(52), dp(52)));
+        top.addView(head, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, dp(46)));
         pill = new TextView(app());
         pill.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
         pill.setPadding(dp(12), dp(8), dp(12), dp(8));
