@@ -58,7 +58,7 @@ public class BubblePlugin extends Plugin {
     private static int lastX = -1, lastY = -1;
 
     @Override
-    public void load() { self = this; }
+    public void load() { self = this; hud = new HudOverlay(app()); }
 
     /** Called by VoiceActivity with the recognised text (or null plus a reason). */
     static void deliverVoice(String text, String error) {
@@ -366,13 +366,31 @@ public class BubblePlugin extends Plugin {
 
     @PluginMethod
     public void hide(PluginCall call) {
-        main.post(this::remove);
+        main.post(() -> { remove(); hud.hide(); });
+        call.resolve();
+    }
+
+    /** The see-through strip + mini radar over Google Maps (HudOverlay). */
+    private HudOverlay hud;
+
+    @PluginMethod
+    public void hud(PluginCall call) {
+        final boolean on = Boolean.TRUE.equals(call.getBoolean("on", true));
+        final String text = call.getString("text", "");
+        final boolean over = Boolean.TRUE.equals(call.getBoolean("over", false));
+        final boolean showRadar = !Boolean.FALSE.equals(call.getBoolean("radar", true));
+        final Boolean nightArg = call.getBoolean("night");
+        final com.getcapacitor.JSArray items = call.getArray("items", new com.getcapacitor.JSArray());
+        main.post(() -> {
+            if (!on || !allowed()) { hud.hide(); return; }
+            hud.show(text, over, items, nightArg != null ? nightArg : systemNight(), showRadar);
+        });
         call.resolve();
     }
 
     @Override
     protected void handleOnDestroy() {
-        main.post(this::remove);
+        main.post(() -> { remove(); hud.hide(); });
     }
 
     private int dp(int v) {

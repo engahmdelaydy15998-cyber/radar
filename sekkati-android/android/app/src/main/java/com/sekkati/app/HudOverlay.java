@@ -1,0 +1,131 @@
+package com.sekkati.app;
+
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Color;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.PixelFormat;
+import android.graphics.Typeface;
+import android.graphics.drawable.GradientDrawable;
+import android.os.Build;
+import android.util.TypedValue;
+import android.view.Gravity;
+import android.view.View;
+import android.view.WindowManager;
+import android.widget.TextView;
+
+import org.json.JSONArray;
+import org.json.JSONObject;
+
+/**
+ * The see-through layer over Google Maps: a strip with what's coming and how far ("📷 ٤٠٠ م · 🚦 ٢٠٠ م"),
+ * and a small round radar that places the icons around the car, turned to the driving direction (car always points up).
+ * Both windows ignore touches, so Google Maps underneath keeps working normally. Drawn only — nothing is read from Google's screen.
+ */
+class HudOverlay {
+    private final Context ctx;
+    private WindowManager wm;
+    private TextView strip;
+    private RadarView radar;
+    private boolean night;
+
+    HudOverlay(Context c) { ctx = c; }
+
+    private int dp(float v) { return (int) TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, v, ctx.getResources().getDisplayMetrics()); }
+
+    private WindowManager.LayoutParams params(int gravity, int x, int y) {
+        int type = Build.VERSION.SDK_INT >= Build.VERSION_CODES.O
+                ? WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY : WindowManager.LayoutParams.TYPE_PHONE;
+        WindowManager.LayoutParams p = new WindowManager.LayoutParams(
+                WindowManager.LayoutParams.WRAP_CONTENT, WindowManager.LayoutParams.WRAP_CONTENT, type,
+                WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE | WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE
+                        | WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS, PixelFormat.TRANSLUCENT);
+        p.gravity = gravity; p.x = x; p.y = y;
+        return p;
+    }
+
+    /** strip: text (empty = hide the strip); over: speeding (red strip); items: [{ic, d (m), a (deg, 0 = ahead)}]. */
+    void show(String text, boolean over, JSONArray items, boolean isNight, boolean showRadar) {
+        night = isNight;
+        if (wm == null) wm = (WindowManager) ctx.getSystemService(Context.WINDOW_SERVICE);
+        if (strip == null) {
+            strip = new TextView(ctx);
+            strip.setTextSize(TypedValue.COMPLEX_UNIT_SP, 17);
+            strip.setTypeface(Typeface.DEFAULT_BOLD);
+            strip.setPadding(dp(14), dp(7), dp(14), dp(7));
+            strip.setGravity(Gravity.CENTER);
+            GradientDrawable g = new GradientDrawable();
+            g.setCornerRadius(dp(20));
+            strip.setBackground(g);
+            // فوق شريط جوجل اللي تحت (الوقت والمسافة)، وفي النص
+            try { wm.addView(strip, params(Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL, 0, dp(118))); } catch (Exception e) { strip = null; }
+        }
+        if (strip != null) {
+            strip.setVisibility(text == null || text.isEmpty() ? View.GONE : View.VISIBLE);
+            strip.setText(text);
+            GradientDrawable g = (GradientDrawable) strip.getBackground();
+            g.setColor(over ? Color.parseColor("#E6D93025") : Color.parseColor(night ? "#CC202124" : "#D9FFFFFF"));
+            g.setStroke(dp(1), Color.parseColor(over ? "#FFFF8A80" : night ? "#665FD3A0" : "#330B7A6B"));
+            strip.setTextColor(over ? Color.WHITE : Color.parseColor(night ? "#E8EAED" : "#202124"));
+        }
+        if (showRadar && radar == null) {
+            radar = new RadarView(ctx);
+            // على الشمال في النص، بعيد عن زراير جوجل اللي على اليمين وعن تعليمات اللفّة اللي فوق
+            try { wm.addView(radar, params(Gravity.START | Gravity.CENTER_VERTICAL, dp(6), dp(40))); } catch (Exception e) { radar = null; }
+        } else if (!showRadar && radar != null) {
+            try { wm.removeView(radar); } catch (Exception ignored) { }
+            radar = null;
+        }
+        if (radar != null) { radar.items = items; radar.invalidate(); }
+    }
+
+    void hide() {
+        if (wm == null) return;
+        if (strip != null) { try { wm.removeView(strip); } catch (Exception ignored) { } strip = null; }
+        if (radar != null) { try { wm.removeView(radar); } catch (Exception ignored) { } radar = null; }
+    }
+
+    private class RadarView extends View {
+        JSONArray items = new JSONArray();
+        private final Paint fill = new Paint(Paint.ANTI_ALIAS_FLAG), line = new Paint(Paint.ANTI_ALIAS_FLAG),
+                car = new Paint(Paint.ANTI_ALIAS_FLAG), ic = new Paint(Paint.ANTI_ALIAS_FLAG);
+        private static final float RANGE = 600f;   // متر: حافة الدايرة
+
+        RadarView(Context c) {
+            super(c);
+            line.setStyle(Paint.Style.STROKE);
+            ic.setTextAlign(Paint.Align.CENTER);
+        }
+
+        @Override
+        protected void onMeasure(int w, int h) { int s = dp(132); setMeasuredDimension(s, s); }
+
+        @Override
+        protected void onDraw(Canvas cv) {
+            float s = getWidth(), cx = s / 2f, cy = s / 2f, R = s / 2f - dp(3);
+            fill.setColor(Color.parseColor(night ? "#99202124" : "#99FFFFFF"));
+            cv.drawCircle(cx, cy, R, fill);
+            line.setStrokeWidth(dp(1.5f));
+            line.setColor(Color.parseColor(night ? "#995FD3A0" : "#990B7A6B"));
+            cv.drawCircle(cx, cy, R, line);
+            line.setStrokeWidth(dp(1));
+            line.setColor(Color.parseColor(night ? "#4DE8EAED" : "#4D202124"));
+            cv.drawCircle(cx, cy, R * 300f / RANGE, line);   // دايرة ٣٠٠ م
+            // العربية: سهم أزرق زي جوجل، دايماً لفوق
+            car.setColor(Color.parseColor(night ? "#8AB4F8" : "#1A73E8"));
+            Path p = new Path();
+            p.moveTo(cx, cy - dp(10)); p.lineTo(cx + dp(7), cy + dp(8)); p.lineTo(cx, cy + dp(4)); p.lineTo(cx - dp(7), cy + dp(8)); p.close();
+            cv.drawPath(p, car);
+            ic.setTextSize(dp(17));
+            for (int i = 0; items != null && i < items.length(); i++) {
+                JSONObject o = items.optJSONObject(i);
+                if (o == null) continue;
+                double d = Math.min(RANGE, o.optDouble("d", 0)), a = Math.toRadians(o.optDouble("a", 0));
+                float r = (float) (d / RANGE) * (R - dp(10));
+                float x = cx + (float) (Math.sin(a) * r), y = cy - (float) (Math.cos(a) * r);
+                cv.drawText(o.optString("ic", "•"), x, y + dp(6), ic);
+            }
+        }
+    }
+}

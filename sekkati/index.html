@@ -298,6 +298,8 @@ body.mapfull #mapBig,body.nav #mapBack{display:none}
     <h2>🔈 صوت التنبيهات</h2>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="gemv" style="width:20px;height:20px"> 🎙️ صوت Gemini العربي (أوضح)</label>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="onev" style="width:20px;height:20px"> 🔇 صوت واحد بس (من غير صوت الموبايل)</label>
+    <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="hudv" style="width:20px;height:20px"> 🪟 شريط شفاف فوق جوجل مابس باللي جاي قدامك</label>
+    <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="hudr" style="width:20px;height:20px"> 🎯 رادار صغير شفاف (الحاجات اللي حواليك على اتجاهك)</label>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="mosqv" style="width:20px;height:20px"> 🕌 قولّي على المساجد اللي قدامي وقت الصلاة</label>
     <div class="note" id="gemvNote" style="margin-bottom:8px"></div>
     <select id="vsel"></select>
@@ -613,6 +615,25 @@ function overlaySet(text, level){                  // آخر محتوى للفق
   if (k === overlayShown) return;
   overlayShown = k;
   if (k) NP.Bubble.show({...overlayWant, muted:!voiceOn, night}).catch(() => {}); else NP.Bubble.hide().catch(() => {});
+}
+/* الشريط الشفاف + الرادار الصغير فوق جوجل مابس (HudOverlay في الأندرويد): بيترسموا بس، ومش بيقروا حاجة من شاشة جوجل */
+let hudOn = load('hud', true), hudRadar = load('hudradar', true);
+function hudTick(me, spd, here){
+  if (!NATIVE || !NP.Bubble || !NP.Bubble.hud || appActive || !overlayShown || !me) return;
+  if (!hudOn && !hudRadar) return;
+  const ahead = [], around = [];
+  allPois().forEach(q => {
+    const ic = POI_IC[q.kind]; if (!ic || q.kind === 'spot') return;
+    const d = hav(me, q); if (d > 1000) return;
+    const a = ((brg(me, q) - heading + 540) % 360) - 180;
+    if (d <= 600) around.push({ic, d:Math.round(d), a:Math.round(a)});
+    if (Math.abs(a) < 40 && d > 20 && d <= (MINOR[q.kind] ? 400 : 1000) && facesMe(q, heading)) ahead.push({ic, d});
+  });
+  ahead.sort((x, y) => x.d - y.d);
+  const lim = speedLimitNow(me, here), over = !!(lim && spd > lim + Math.max(8, lim * 0.1));
+  const parts = ahead.slice(0, 3).map(x => x.ic + ' ' + fmtD(Math.round(x.d / 10) * 10));
+  if (over) parts.unshift('هدّي ' + arab(Math.round(spd)) + ' / ' + arab(lim));
+  NP.Bubble.hud({on:true, text:hudOn ? parts.join('  ·  ') : '', over, radar:hudRadar, items:around.slice(0, 25), night:isNight()}).catch(() => {});
 }
 function overlayAction(id){                        // أزرار الفقاعة اللي فوق جوجل مابس
   if (id === 'radar' || id === 'toll' || id === 'checkpoint'){ if (!lastPos) speak('لسه مستني الموقع'); else handleReport(id); }
@@ -1411,6 +1432,8 @@ function voiceInfo(){
   $('gemvNote').textContent = n ? `${arab(n)} جملة وحتة متسجلة بصوت Gemini جوه التطبيق، والباقي بيتسجّل كل يوم. مع "صوت واحد بس" اللي مش متسجل بيبان على الشاشة بس.` : 'صوت Gemini لسه بيتجهز، وهييجي مع التحديث الجاي. لحد كده بنستخدم صوت الموبايل.';
 }
 $('gemv').onchange = () => { gemVoice = $('gemv').checked; put('gemvoice', gemVoice); };
+$('hudv').checked = hudOn; $('hudv').onchange = () => { hudOn = $('hudv').checked; put('hud', hudOn); };
+$('hudr').checked = hudRadar; $('hudr').onchange = () => { hudRadar = $('hudr').checked; put('hudradar', hudRadar); };
 $('onev').checked = oneVoice; $('onev').onchange = () => { oneVoice = $('onev').checked; put('onevoice', oneVoice); };
 voiceInfo();
 let voiceList = [], voicePick = null;            // التطبيق: رقم الصوت في قايمة المحرك؛ المتصفح: اسمه
@@ -1767,6 +1790,7 @@ function freeUpdate(p){
     else if (Date.now() - nav.slowSince > 25000 && Date.now() - nav.lastAsk > 180000 && r.dist > 80) askWhy();
   } else nav.slowSince = 0;
   if (speedWarn(me, spd, null, np && kind === 'radar' && dp < 300 ? np : null)) $('nspdc').classList.add('over');
+  hudTick(me, spd, null);
   slowAsk(spd, (np && dp < 400) || (nb && db < 220));
 }
 function navUpdate(p){
@@ -1791,6 +1815,7 @@ function navUpdate(p){
     else if (Date.now() - nav.slowSince > 25000 && Date.now() - nav.lastAsk > 180000 && here > 80 && rem > 200) askWhy();
   } else nav.slowSince = 0;
   if (rem > 200) slowAsk(spd, nav.pois.some(q => q.at > here - 50 && q.at - here < 400));
+  hudTick(me, spd, here);
   ttTick();
 }
 function navRender(speed, off){
