@@ -627,7 +627,7 @@ function hudTick(me, spd, here){
     const d = hav(me, q); if (d > 1000) return;
     const a = ((brg(me, q) - heading + 540) % 360) - 180;
     if (d <= 600) around.push({ic, d:Math.round(d), a:Math.round(a)});
-    if (Math.abs(a) < 40 && d > 20 && d <= (MINOR[q.kind] ? 400 : 1000) && facesMe(q, heading)) ahead.push({ic, d});
+    if (Math.abs(a) < 40 && d > 20 && d <= (MINOR[q.kind] ? 650 : 1000) && facesMe(q, heading)) ahead.push({ic, d});
   });
   ahead.sort((x, y) => x.d - y.d);
   const lim = speedLimitNow(me, here), over = !!(lim && spd > lim + Math.max(8, lim * 0.1));
@@ -1951,8 +1951,8 @@ fillSheet('rptg', true); fillSheet('askg', true);
 function hideSheets(){ ['ask', 'rpt', 'cl'].forEach(i => $(i).hidden = true); }
 $('nreport').onclick = () => { const h = $('rpt').hidden; hideSheets(); $('rpt').hidden = !h; };
 /* هدّيت فجأة من سرعة عالية؟ نسألك ونسمعك مرة واحدة، بدل ما المايك يفضل فاتح طول الطريق */
-const MINOR = {bump:1, signal:1};                 // تنبيه قصير قبلها بحوالي ٩ ثواني، ومن غير ما تخبّي رادار بعدها
-const minorLead = spd => Math.min(400, Math.max(150, spd / 3.6 * 9));
+const MINOR = {bump:1, signal:1};                 // تنبيه قصير قبلها بحوالي ١٥ ثانية، ومن غير ما تخبّي رادار بعدها
+const minorLead = spd => Math.min(650, Math.max(200, spd / 3.6 * 15));   // v60: ١٥ ثانية بدل ٩ (المستخدم: "٩ ثواني ممكن ما ألحقش")
 const distWord = d => d < 125 ? 'مية متر' : d < 175 ? 'ميت وخمسين متر' : Math.round(d / 50) * 50 + ' متر';
 /* "خلي بالك قدامك": حاجة مفاجئة مش ثابتة على الخريطة (بلاغ من حد تاني، أو TomTom) */
 const SUDDEN = {checkpoint:1, accident:1, jam:1, block:1, closed:1, mradar:1};
