@@ -297,6 +297,7 @@ body.mapfull #mapBig,body.nav #mapBack{display:none}
   <div class="card">
     <h2>🔈 صوت التنبيهات</h2>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="gemv" style="width:20px;height:20px"> 🎙️ صوت Gemini العربي (أوضح)</label>
+    <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="onev" style="width:20px;height:20px"> 🔇 صوت واحد بس (من غير صوت الموبايل)</label>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="mosqv" style="width:20px;height:20px"> 🕌 قولّي على المساجد اللي قدامي وقت الصلاة</label>
     <div class="note" id="gemvNote" style="margin-bottom:8px"></div>
     <select id="vsel"></select>
@@ -521,8 +522,10 @@ function scoreRoute(r, ctx){
   const turnSec = info ? info.turns * 6 + info.left * 8 + info.uturn * 30 : 0;
   const blocked = ctx.blocks.some(b => D.some(p => hav(p, b) < 40));
   // رادارات وكارتات على الطريق (أقل من 30م من خط الطريق)
-  let pois = [];
+  let pois = [], la0 = 90, la1 = -90, lo0 = 180, lo1 = -180;
+  D.forEach(q => { if (q.lat < la0) la0 = q.lat; if (q.lat > la1) la1 = q.lat; if (q.lon < lo0) lo0 = q.lon; if (q.lon > lo1) lo1 = q.lon; });
   ctx.pois.forEach(p => {
+    if (p.lat < la0 - 0.0005 || p.lat > la1 + 0.0005 || p.lon < lo0 - 0.0005 || p.lon > lo1 + 0.0005) return;
     let bi = -1, bd = 30;
     for (let i = 0; i < D.length; i++){ const d = hav(D[i], p); if (d < bd){ bd = d; bi = i; } }
     if (bi >= 0 && p.dir != null && D.length > 1){ const j = Math.min(D.length - 1, bi + 1), i0 = j - 1; if (!facesMe(p, brg(D[i0], D[j]))) bi = -1; }
@@ -533,7 +536,7 @@ function scoreRoute(r, ctx){
   const tolls = pois.filter(p => p.kind === 'toll').length;
   const myUturns = pois.filter(p => p.kind === 'uturn').length;   // ملفات علّمها السواق بنفسه، فوق اللي OSRM شايفها
   const checks = pois.filter(p => p.kind === 'checkpoint').length;
-  const extraSec = pois.reduce((a, p) => a + (EXTRA_SEC[p.kind] || 0), 0);   // مطبات وإشارات وطرق مكسرة من بلاغاتك
+  const extraSec = pois.reduce((a, p) => a + (p.kind === 'signal' && p.src === 'osm' ? 25 : EXTRA_SEC[p.kind] || 0), 0);   // مطبات وإشارات وطرق مكسرة من بلاغاتك
   // بلاغات زحمة وحوادث قريبة من الطريق
   const jamHit = ctx.jams.filter(j => D.some(p => hav(p, j) < 60));
   const jamSec = jamHit.reduce((s, j) => s + (j.kind === 'accident' ? ACC_SEC : JAM_SEC), 0);
@@ -682,7 +685,25 @@ function ensureLayers(){
     if (!map.getLayer('route')) map.addLayer({id:'route', type:'line', source:'routes', layout:{'line-cap':'round', 'line-join':'round'}, paint:{'line-color':['get', 'c'], 'line-width':['get', 'w']}});
   } catch(e){}
 }
-map.on('style.load', () => { themeMap(); paintMap(); ensureLayers(); });
+map.on('style.load', () => { themeMap(); paintMap(); ensureLayers(); drawSignals(); });
+/* 🚦 إشارات المرور على الخريطة (من OSM، جوه التطبيق): أيقونة صغيرة بتبان من زوم ١٤ */
+function sigIcon(){
+  const c = document.createElement('canvas'), k = 2; c.width = 14 * k; c.height = 30 * k; const g = c.getContext('2d'); g.scale(k, k);
+  g.fillStyle = '#202124'; g.strokeStyle = '#fff'; g.lineWidth = 1.5; g.beginPath(); g.roundRect(1, 1, 12, 28, 4); g.fill(); g.stroke();
+  ['#ea4335', '#fbbc04', '#34a853'].forEach((col, i) => { g.fillStyle = col; g.beginPath(); g.arc(7, 7 + i * 8, 3, 0, 7); g.fill(); });
+  return {width:c.width, height:c.height, data:new Uint8Array(g.getImageData(0, 0, c.width, c.height).data.buffer)};
+}
+function drawSignals(){
+  try {
+    if (!map.isStyleLoaded || !map.getStyle()) return;
+    if (!map.hasImage('sig')) map.addImage('sig', sigIcon(), {pixelRatio:2});
+    const data = {type:'FeatureCollection', features:sigPois.map(q => ({type:'Feature', properties:{}, geometry:{type:'Point', coordinates:[q.lon, q.lat]}}))};
+    const src = map.getSource('signals');
+    if (src) return src.setData(data);
+    map.addSource('signals', {type:'geojson', data});
+    map.addLayer({id:'signals', type:'symbol', source:'signals', minzoom:14, layout:{'icon-image':'sig', 'icon-size':['interpolate', ['linear'], ['zoom'], 14, 0.7, 17, 1.1], 'icon-allow-overlap':true}});
+  } catch(e){}
+}
 function cssVar(n){ return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); }
 const isDark = () => document.documentElement.dataset.theme !== 'light';
 function themeMap(){                               // لابلات عربي بس (بدل إنجليزي فوق عربي)؛ ألوان الخريطة نفسها زي ما هي فاقعة
@@ -1011,7 +1032,8 @@ sheetObs.observe($('res'), {childList:true, characterData:true, subtree:true});
 
 /* الاقتراح: رادارات وكارتات OSM + المسارات + التقييم */
 let spots = load('spots');
-const allPois = () => myPois.map(p => ({...p, src:'me'})).concat(osmPois, sharedPois, spots.filter(x => x.n >= 2).map(x => ({lat:x.lat, lon:x.lon, kind:'spot', max:0, src:'learn'})));
+let sigPois = [];                                  // إشارات المرور من OSM: في الذاكرة بس (كتير، وما ينفعش تزحم مساحة الرحلات)
+const allPois = () => myPois.map(p => ({...p, src:'me'})).concat(osmPois, sigPois, sharedPois, spots.filter(x => x.n >= 2).map(x => ({lat:x.lat, lon:x.lon, kind:'spot', max:0, src:'learn'})));
 /* 📡 بلاغات مشتركة بين السواقين (سيرفر سكّتي على Cloudflare): من غير حساب ولا اسم، بس "إيه وفين".
    أي بلاغ بتعمله بيروح للسيرفر، وكل ٣ دقايق وانت سايق بنجيب اللي بلّغ عنه غيرك حواليك. */
 let SRV = '', sharedPois = load('shared', []), outbox = load('outbox', []), nearAt = null, nearT = 0;
@@ -1081,9 +1103,16 @@ function camDir(v){                               // OSM direction: درجات �
 }
 const angDiff = (a, b) => Math.abs((a - b + 540) % 360 - 180);
 const facesMe = (q, hd) => q.dir == null || hd == null || angDiff(q.dir, hd) <= 60;   // رادار الاتجاه التاني من الطريق ما يتقالش
-const POI_KIND = {r:'radar', t:'toll', c:'checkpoint', b:'bump'};
+const POI_KIND = {r:'radar', t:'toll', c:'checkpoint', b:'bump', s:'signal'};
+let osmKeys = null;                                // شبكة ~٤٠ م عشان التكرار يتشاف بسرعة (الإشارات خلّت العدد كبير)
+const osmKey = (kind, la, lo) => kind + Math.round(la / 0.0004) + ',' + Math.round(lo / 0.0004);
 function addOsmPoi(lat, lon, kind, max, dir){      // من غير تكرار: نفس النوع في نطاق ~٤٠ م
-  if (osmPois.some(q => q.kind === kind && Math.abs(q.lat - lat) < 0.0004 && Math.abs(q.lon - lon) < 0.0004)) return false;
+  if (!osmKeys){ osmKeys = new Set(); osmPois.forEach(q => osmKeys.add(osmKey(q.kind, q.lat, q.lon))); }
+  const r = Math.round(lat / 0.0004), c = Math.round(lon / 0.0004);
+  for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) if (osmKeys.has(kind + (r + i) + ',' + (c + j))){
+    if (osmPois.some(q => q.kind === kind && Math.abs(q.lat - lat) < 0.0004 && Math.abs(q.lon - lon) < 0.0004)) return false;
+  }
+  osmKeys.add(kind + r + ',' + c);
   osmPois.push({lat, lon, kind, max:max || 0, dir:dir == null ? null : dir, src:'osm'}); return true;
 }
 async function fetchPois(bb){
@@ -1099,8 +1128,11 @@ async function fetchPois(bb){
 async function loadEgPois(){
   try {
     const j = await (await fetch('eg-pois.json', {cache:'no-cache'})).json();
-    if (!j || !Array.isArray(j.p) || load('egAt', 0) === j.at) return;
-    j.p.forEach(([lat, lon, k, max, dir]) => addOsmPoi(lat, lon, POI_KIND[k] || 'radar', max, dir));
+    if (!j || !Array.isArray(j.p)) return;
+    sigPois = j.p.filter(x => x[2] === 's').map(([lat, lon, , , dir]) => ({lat, lon, kind:'signal', max:0, dir:dir == null ? null : dir, src:'osm'}));
+    drawSignals();
+    if (load('egAt', 0) === j.at) return;
+    j.p.forEach(([lat, lon, k, max, dir]) => { if (k !== 's') addOsmPoi(lat, lon, POI_KIND[k] || 'radar', max, dir); });
     put('osmpois', osmPois); put('egAt', j.at);
   } catch(e){}
 }
@@ -1271,7 +1303,7 @@ function speak(t, done){
   sayQ.push({t, done, at:Date.now()}); if (!saying) sayNext();
 }
 function sayNext(){
-  while (sayQ.length && Date.now() - sayQ[0].at > 12000 && sayQ.length > 1) sayQ.shift();   // القديم اللي فات وقته
+  while (sayQ.length && Date.now() - sayQ[0].at > 7000 && sayQ.length > 1) sayQ.shift();   // القديم اللي فات وقته
   const it = sayQ.shift(); if (!it){ saying = false; return; }
   saying = true; let fin = false;
   const next = () => { if (fin) return; fin = true; clearTimeout(guard); if (it.done) it.done(); sayNext(); };
@@ -1283,16 +1315,42 @@ function sayNext(){
 let CLIPS = {}, gemVoice = load('gemvoice', true);
 fetch('voice/index.json').then(r => r.json()).then(j => { CLIPS = (j && j.clips) || {}; voiceInfo(); }).catch(() => {});
 function clipFor(t){
+  t = String(t || '').trim().replace(/[.،]+$/, '');
+  return CLIPS[t] || null;
+}
+/* الجملة كلها بصوت واحد: لو مش متسجلة كاملة بنركّبها من حتت متسجلة ("رادار" + "بعد خمسمية متر" + "الحد ستين") */
+function clipSeq(t){
   t = String(t || '').trim();
-  return CLIPS[t] || CLIPS[t.replace(/ على .+$/, '')] || null;     // في التعليمات: اسم الشارع بيفضل على الشاشة
+  const whole = clipFor(t) || clipFor(t.replace(/ على (?!اليمين|الشمال).+$/, ''));     // في التعليمات: اسم الشارع بيفضل على الشاشة
+  if (whole) return [whole];
+  const out = [];
+  for (let part of t.split(/[،.]\s*/)){
+    part = part.trim(); if (!part) continue;
+    const c = clipFor(part) || clipFor(part.replace(/ على (?!اليمين|الشمال).+$/, ''));
+    if (c){ out.push(c); continue; }
+    const m = part.match(/^(.*?)\s*(بعد \S+(?: و\S+)? متر)\s*(.*)$/);
+    if (!m) return null;
+    for (const x of [m[1], m[2], m[3]]){
+      if (!x.trim()) continue;
+      const cx = clipFor(x) || clipFor(x.replace(/^على (?!اليمين|الشمال).+$/, '')) || clipFor(x.replace(/ على (?!اليمين|الشمال).+$/, ''));
+      if (!cx) return null; out.push(cx);
+    }
+  }
+  return out.length ? out : null;
 }
 function playClip(f, done, fallback){
   if (NATIVE && NP.Bubble && NP.Bubble.play) { NP.Bubble.play({file:'voice/' + f}).then(done, fallback); return; }
   try { const a = new Audio('voice/' + f); a.onended = done; a.onerror = fallback; a.play().catch(fallback); } catch(e){ fallback(); }
 }
+let oneVoice = load('onevoice', true);         // صوت واحد بس: اللي مش متسجل بصوت Gemini يبان على الشاشة بس، من غير صوت الموبايل
 function sayRaw(t, done){
-  const clip = voiceOn && gemVoice ? clipFor(t) : null;
-  if (clip){ let fb = false; playClip(clip, done, () => { if (fb) return; fb = true; sayTTS(t, done); }); return; }
+  const seq = voiceOn && gemVoice ? clipSeq(t) : null;
+  if (seq){
+    let i = 0, fb = false;
+    const step = () => { if (i >= seq.length) return done && done(); playClip(seq[i++], step, () => { if (fb) return; fb = true; sayTTS(t, done); }); };
+    return step();
+  }
+  if (voiceOn && gemVoice && oneVoice && Object.keys(CLIPS).length){ if (done) setTimeout(done, 300); return; }
   sayTTS(t, done);
 }
 function sayTTS(t, done){
@@ -1315,12 +1373,13 @@ function sayTTS(t, done){
 function voiceInfo(){
   const n = Object.keys(CLIPS).length;
   $('gemv').checked = gemVoice;
-  $('gemvNote').textContent = n ? `${arab(n)} جملة متسجلة بصوت Gemini جوه التطبيق. أي حاجة تانية (زي أسماء الشوارع) بتتقال بصوت الموبايل اللي تحت.` : 'صوت Gemini لسه بيتجهز، وهييجي مع التحديث الجاي. لحد كده بنستخدم صوت الموبايل.';
+  $('gemvNote').textContent = n ? `${arab(n)} جملة وحتة متسجلة بصوت Gemini جوه التطبيق، والباقي بيتسجّل كل يوم. مع "صوت واحد بس" اللي مش متسجل بيبان على الشاشة بس.` : 'صوت Gemini لسه بيتجهز، وهييجي مع التحديث الجاي. لحد كده بنستخدم صوت الموبايل.';
 }
 $('gemv').onchange = () => { gemVoice = $('gemv').checked; put('gemvoice', gemVoice); };
+$('onev').checked = oneVoice; $('onev').onchange = () => { oneVoice = $('onev').checked; put('onevoice', oneVoice); };
 voiceInfo();
 let voiceList = [], voicePick = null;            // التطبيق: رقم الصوت في قايمة المحرك؛ المتصفح: اسمه
-const voiceScore = v => (/male|shakir|hamed|naayf|majed/i.test(v.name) && !/female/i.test(v.name) ? 40 : 0) + (/arz|-eg/i.test(v.name + ' ' + v.lang) ? 30 : 0) + (v.net ? 20 : 0) + (/network|neural|wavenet|natural/i.test(v.name) ? 10 : 0);
+const voiceScore = v => (/female|zariyah|salma|hoda|amina|fatima/i.test(v.name) ? 40 : 0) + (/arz|-eg/i.test(v.name + ' ' + v.lang) ? 30 : 0) + (v.net ? 20 : 0) + (/network|neural|wavenet|natural/i.test(v.name) ? 10 : 0);
 function fillVoices(){
   let saved = null; try { saved = localStorage.getItem('voice'); } catch(e){}
   const best = voiceList.slice().sort((a, b) => voiceScore(b) - voiceScore(a))[0];
@@ -1644,13 +1703,14 @@ function freeUpdate(p){
   ghostTick(me, p.timestamp || Date.now()); poisAround(me); syncNear(me);
   if (autoArrive(me, spd, r.dist)) return;
   mosqueTick(me, spd);
-  let np = null, dp = 2000, nb = null, db = 220;      // أقرب حاجة قدامك على نفس خط سيرك؛ المطبات لوحدها عشان ما تخبّيش رادار بعدها
+  const lead = minorLead(spd);
+  let np = null, dp = 2000, nb = null, db = lead + 80;   // أقرب حاجة قدامك على نفس خط سيرك؛ المطبات والإشارات لوحدها عشان ما تخبّيش رادار بعدها
   if (spd > 5) allPois().forEach(q => {
-    const d = hav(me, q), bump = q.kind === 'bump'; if (d >= (bump ? db : dp)) return;
+    const d = hav(me, q), minor = MINOR[q.kind]; if (d >= (minor ? db : dp)) return;
     const a = ((brg(me, q) - heading + 540) % 360 - 180) * Math.PI / 180;
-    if (Math.cos(a) > 0.5 && Math.abs(d * Math.sin(a)) < (bump ? 20 : 35) && facesMe(q, heading)){ if (bump){ nb = q; db = d; } else { np = q; dp = d; } }
+    if (Math.cos(a) > 0.5 && Math.abs(d * Math.sin(a)) < (minor ? 25 : 35) && facesMe(q, heading)){ if (minor){ nb = q; db = d; } else { np = q; dp = d; } }
   });
-  if (nb && spd > 25){ const k = 'b' + nb.lat.toFixed(4) + nb.lon.toFixed(4); if (db <= 150 && db > 50 && !nav.spoken[k]){ nav.spoken[k] = 1; speak('مطب بعد ميت وخمسين متر'); } }
+  if (nb && spd > 20){ const k = 'b' + nb.lat.toFixed(4) + nb.lon.toFixed(4); if (db <= lead && db > 30 && !nav.spoken[k]){ nav.spoken[k] = 1; speak(POI_AR[nb.kind] + ' بعد ' + distWord(db)); } }
   const kind = np ? (np.kind || 'radar') : '', over = np && kind === 'radar' && np.max && spd > np.max + 3;
   $('nspdc').classList.toggle('over', !!over);
   $('nrad').hidden = !np;
@@ -1693,6 +1753,7 @@ function navUpdate(p){
     if (!nav.slowSince) nav.slowSince = Date.now();
     else if (Date.now() - nav.slowSince > 25000 && Date.now() - nav.lastAsk > 180000 && here > 80 && rem > 200) askWhy();
   } else nav.slowSince = 0;
+  if (rem > 200) slowAsk(spd, nav.pois.some(q => q.at > here - 50 && q.at - here < 400));
 }
 function navRender(speed, off){
   const n = nav, here = n.cum[n.last], rem = Math.max(0, n.total - here);
@@ -1709,9 +1770,9 @@ function navRender(speed, off){
   $('neta').textContent = eta.toLocaleTimeString('ar-EG', {hour:'2-digit', minute:'2-digit'});
   $('nrem').textContent = arab(Math.max(1, Math.round(remSec / 60))) + ' د';
   $('nremkm').textContent = fmtD(rem);
-  const nbp = n.pois.find(r => r.at > here && r.kind === 'bump');
-  if (nbp && speed > 25 && nbp.at - here <= 150 && nbp.at - here > 50 && !n.spoken['b' + Math.round(nbp.at)]){ n.spoken['b' + Math.round(nbp.at)] = 1; speak('مطب بعد ميت وخمسين متر'); }
-  const np = n.pois.find(r => r.at > here && r.kind !== 'bump'), dp = np ? np.at - here : 0, over = np && np.kind === 'radar' && np.max && speed > np.max + 3;
+  const nbp = n.pois.find(r => r.at > here && MINOR[r.kind]), lead = minorLead(speed);
+  if (nbp && speed > 20 && nbp.at - here <= lead && nbp.at - here > 30 && !n.spoken['b' + Math.round(nbp.at)]){ n.spoken['b' + Math.round(nbp.at)] = 1; speak(POI_AR[nbp.kind] + ' بعد ' + distWord(nbp.at - here)); }
+  const np = n.pois.find(r => r.at > here && !MINOR[r.kind]), dp = np ? np.at - here : 0, over = np && np.kind === 'radar' && np.max && speed > np.max + 3;
   $('nspdc').classList.toggle('over', !!over);
   $('nrad').hidden = !(np && dp <= 2000);
   overlaySet(np && dp <= 2000 ? POI_IC[np.kind] + ' ' + POI_AR[np.kind] + ' بعد ' + fmtD(dp) : arrowOf(st) + ' ' + fmtD(dNext) + ' · ' + instrOf(st), np && dp <= 2000 ? (over ? 'danger' : 'warn') : 'info');
@@ -1826,17 +1887,19 @@ fillSheet('rptg', true); fillSheet('askg', true);
 function hideSheets(){ ['ask', 'rpt', 'cl'].forEach(i => $(i).hidden = true); }
 $('nreport').onclick = () => { const h = $('rpt').hidden; hideSheets(); $('rpt').hidden = !h; };
 /* هدّيت فجأة من سرعة عالية؟ نسألك ونسمعك مرة واحدة، بدل ما المايك يفضل فاتح طول الطريق */
-function slowAsk(spd, expected){
-  const now = Date.now();
-  if (spd > 50){ if (!nav.fastSince) nav.fastSince = now; nav.fastLast = now; return; }
-  if (spd > 30) return;
-  const wasFast = nav.fastSince && nav.fastLast - nav.fastSince > 30000 && now - nav.fastLast < 25000;
-  if (spd < 25 && wasFast){
-    nav.fastSince = 0;                              // سؤال واحد لكل تهدية
-    if (expected || now - nav.lastAsk < 180000) return;   // رادار/كارتة/مطب قدامك = التهدية مفهومة
-    nav.lastAsk = now;
-    speak('هدّيت ليه؟ في حاجة؟', () => voiceReport(true));
-  } else if (now - nav.fastLast > 25000) nav.fastSince = 0;
+const MINOR = {bump:1, signal:1};                 // تنبيه قصير قبلها بحوالي ٩ ثواني، ومن غير ما تخبّي رادار بعدها
+const minorLead = spd => Math.min(400, Math.max(150, spd / 3.6 * 9));
+const distWord = d => d < 125 ? 'مية متر' : d < 175 ? 'ميت وخمسين متر' : Math.round(d / 50) * 50 + ' متر';
+function slowAsk(spd, expected){                   // أي تهدية واضحة: من 45+ لأقل من نصها، أو لأقل من 20
+  const now = Date.now(), H = nav.spdHist || (nav.spdHist = []);
+  H.push([now, spd]); while (H.length && now - H[0][0] > 60000) H.shift();
+  const before = H.filter(h => now - h[0] > 15000 && now - h[0] < 45000).map(h => h[1]);
+  if (before.length < 4) return;
+  const was = before.reduce((a, b) => a + b, 0) / before.length;
+  if (was < 45 || !(spd < 20 || spd < was * 0.5)) return;
+  if (expected || now - nav.lastAsk < 120000) return;   // رادار/كارتة/مطب/إشارة قدامك = التهدية مفهومة
+  nav.lastAsk = now; nav.spdHist = [];
+  speak('هدّيت ليه؟ في حاجة؟', () => voiceReport(true));
 }
 function askWhy(){
   nav.lastAsk = Date.now(); hideSheets(); $('ask').hidden = false;

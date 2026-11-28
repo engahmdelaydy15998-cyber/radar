@@ -6,13 +6,13 @@ reliable than the Overpass API, which timed out on a country-wide query. Cameras
 enforcement=maxspeed (not only highway=speed_camera), which the first version missed.
 
 Format: {"at": epoch_ms, "src": "...", "p": [[lat, lon, kind, maxspeed, direction|null], ...]}
-kind: r=radar, b=bump, t=toll, c=checkpoint.  Data © OpenStreetMap contributors (ODbL)."""
+kind: r=radar, b=bump, t=toll, c=checkpoint, s=traffic signal (one per ~40 m, so a junction is one point).  Data © OpenStreetMap contributors (ODbL)."""
 import json, os, re, subprocess, sys, time, urllib.request
 
 PBF = "egypt.osm.pbf"
 URL = "https://download.geofabrik.de/africa/egypt-latest.osm.pbf"
 FILTERS = ["nwr/highway=speed_camera", "nwr/enforcement=maxspeed,average_speed", "nwr/traffic_calming", "nwr/highway=speed_bump",
-           "nwr/barrier=toll_booth", "n/highway=toll_gantry", "nwr/barrier=checkpoint", "nwr/police=checkpoint", "nwr/military=checkpoint"]
+           "nwr/barrier=toll_booth", "n/highway=toll_gantry", "nwr/barrier=checkpoint", "nwr/police=checkpoint", "nwr/military=checkpoint", "n/highway=traffic_signals"]
 BUMPS = {"bump", "hump", "table", "cushion", "yes", "dip", "rumble_strip", "speed_bump"}
 CARD = {"N": 0, "NNE": 22, "NE": 45, "ENE": 67, "E": 90, "ESE": 112, "SE": 135, "SSE": 157, "S": 180,
         "SSW": 202, "SW": 225, "WSW": 247, "W": 270, "WNW": 292, "NW": 315, "NNW": 337}
@@ -44,6 +44,8 @@ def kind(t):
         return "c"
     if t.get("traffic_calming") in BUMPS or t.get("highway") == "speed_bump":
         return "b"
+    if t.get("highway") == "traffic_signals":
+        return "s"
     return None
 
 
@@ -63,7 +65,7 @@ def main():
     subprocess.run(["osmium", "tags-filter", PBF] + FILTERS + ["-o", "f.pbf", "--overwrite"], check=True)
     subprocess.run(["osmium", "export", "f.pbf", "-f", "geojsonseq", "-o", "f.geojsonseq", "--overwrite",
                     "--geometry-types=point,linestring,polygon"], check=True)
-    out, seen, cnt = [], set(), {"r": 0, "b": 0, "t": 0, "c": 0}
+    out, seen, cnt = [], set(), {"r": 0, "b": 0, "t": 0, "c": 0, "s": 0}
     for line in open("f.geojsonseq", encoding="utf-8"):
         line = line.strip().lstrip("\x1e")
         if not line:
@@ -74,15 +76,18 @@ def main():
         if not k or not f.get("geometry"):
             continue
         lat, lon = center(f["geometry"])
-        key = (k, round(lat, 4), round(lon, 4))
+        key = (k, round(lat / 0.0004), round(lon / 0.0004)) if k == "s" else (k, round(lat, 4), round(lon, 4))
         if key in seen:
             continue
         seen.add(key)
         cnt[k] += 1
-        out.append([round(lat, 6), round(lon, 6), k, maxspeed(t.get("maxspeed")),
-                    direction(t.get("direction") or t.get("camera:direction"))])
+        if k == "s":
+            out.append([round(lat, 5), round(lon, 5), k, 0, None])
+        else:
+            out.append([round(lat, 6), round(lon, 6), k, maxspeed(t.get("maxspeed")),
+                        direction(t.get("direction") or t.get("camera:direction"))])
     out.sort(key=lambda x: (x[0], x[1], x[2]))
-    print("radars %(r)d, bumps %(b)d, tolls %(t)d, checkpoints %(c)d" % cnt)
+    print("radars %(r)d, bumps %(b)d, tolls %(t)d, checkpoints %(c)d, signals %(s)d" % cnt)
     print("radars with a speed limit:", sum(1 for x in out if x[2] == "r" and x[3]))
     if cnt["r"] + cnt["t"] + cnt["c"] < 50:
         print("suspiciously little data; keeping the old file")
