@@ -1,0 +1,50 @@
+name: sekkati-sim
+
+# رحلة وهمية في التطبيق الحقيقي (طريق OSRM + رادارات OSM) وبتكتب sekkati/ai-review/sim/report.md + صور.
+# شغّلها بـ workflow_dispatch، أو push لملف sekkati/ai-review/sim-*.txt.
+on:
+  push:
+    paths:
+      - "sekkati/ai-review/sim-*.txt"
+      - "tools/sekkati_sim.js"
+  workflow_dispatch:
+    inputs:
+      from: { description: "lat,lon البداية", required: false, default: "" }
+      to: { description: "lat,lon الوجهة", required: false, default: "" }
+      km: { description: "أقصى كيلومترات تتمشي", required: false, default: "14" }
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sekkati-sim
+  cancel-in-progress: true
+
+jobs:
+  sim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright
+        run: |
+          npm init -y >/dev/null
+          npm i playwright@1.49.1
+          npx playwright install --with-deps chromium
+          fc-list | grep -i -c arab || sudo apt-get install -y fonts-noto-core fonts-noto-ui-core >/dev/null
+      - name: Drive
+        env:
+          SIM_FROM: ${{ github.event.inputs.from }}
+          SIM_TO: ${{ github.event.inputs.to }}
+          SIM_KM: ${{ github.event.inputs.km || '14' }}
+        run: node tools/sekkati_sim.js
+      - name: Commit
+        run: |
+          git config user.name "Claude"; git config user.email "noreply@anthropic.com"
+          git add sekkati/ai-review/sim
+          git diff --cached --quiet && exit 0
+          git commit -m "sekkati: simulated drive report"
+          for i in 1 2 3; do git pull --rebase origin ${GITHUB_REF_NAME} && git push origin HEAD:${GITHUB_REF_NAME} && break; sleep 5; done
