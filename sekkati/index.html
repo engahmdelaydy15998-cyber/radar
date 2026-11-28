@@ -438,6 +438,35 @@ const CELL = 0.0002;    // حجم خلية الفهرس (~22م)
 const TOLL_SEC = 30;    // وقت تقديري للكارتة
 const CHECK_SEC = 60;   // وقت تقديري للجنة/الكمين
 const EXTRA_SEC = {bump:10, signal:40, badroad:45, ulong:90, longroad:120};   // تقديرات مبدئية تتظبط من مشاويرك
+/* بتتظبط لوحدها من رحلاتك: كل ما تعدّي على كارتة/لجنة/إشارة/مطب، بنحسب الوقت اللي ضاع حواليه (±١٥٠ م) مقارنة بسرعتك العادية في نفس الرحلة.
+   بعد ٣ مرات، الرقم المتعلّم بيحل محل التقدير الثابت في ترتيب الطرق */
+let DELAYS = load('delays', {});
+const delayOf = (k, def) => DELAYS[k] && DELAYS[k].n >= 3 ? DELAYS[k].v : def;
+function learnDelays(T, passed){
+  if (T.length < 20) return;
+  const v = []; for (let i = 1; i < T.length; i++){ const dt = (T[i].t - T[i - 1].t) / 1000; if (dt > 0 && dt < 30){ const s = hav(T[i - 1], T[i]) / dt; if (s > 3 && s < 55) v.push(s); } }
+  if (v.length < 20) return;
+  v.sort((a, b) => a - b); const cruise = v[Math.floor(v.length * 0.6)];
+  passed.forEach(q => {
+    const k = q.kind || 'radar'; if (!{toll:1, checkpoint:1, signal:1, bump:1}[k]) return;
+    let c = -1, bd = 40; T.forEach((p, i) => { const d = hav(p, q); if (d < bd){ bd = d; c = i; } }); if (c < 0) return;
+    let a = c, b = c; while (a > 0 && hav(T[a - 1], q) < 150) a--; while (b < T.length - 1 && hav(T[b + 1], q) < 150) b++;
+    if (a === c || b === c) return;
+    let dist = 0; for (let i = a + 1; i <= b; i++) dist += hav(T[i - 1], T[i]);
+    const delay = Math.max(0, Math.min(900, (T[b].t - T[a].t) / 1000 - dist / cruise)), D = DELAYS[k] || {v:0, n:0};
+    D.v = D.n ? D.v * 0.8 + delay * 0.2 : delay; D.n++; DELAYS[k] = D;
+  });
+  put('delays', DELAYS);
+}
+setTimeout(() => {                                 // مرة واحدة: نتعلّم من الرحلات اللي اتسجلت قبل الميزة دي
+  if (load('delaysinit', false)) return; put('delaysinit', true);
+  try { trips.slice(0, 30).forEach(t => {
+    const T = unpack(t.pts).filter(p => !p.acc || p.acc <= 50); if (T.length < 20) return;
+    let s = 90, n = -90, w = 180, e = -180; T.forEach(p => { s = Math.min(s, p.lat); n = Math.max(n, p.lat); w = Math.min(w, p.lon); e = Math.max(e, p.lon); });
+    const box = allPois().filter(q => q.lat > s - .001 && q.lat < n + .001 && q.lon > w - .001 && q.lon < e + .001);
+    learnDelays(T, box.filter(q => T.some(p => hav(p, q) < 40)));
+  }); } catch(e){}
+}, 15000);
 const JAM_SEC = 420, ACC_SEC = 600;
 
 function hav(a, b){
@@ -553,7 +582,7 @@ function scoreRoute(r, ctx){
   const tolls = pois.filter(p => p.kind === 'toll').length;
   const myUturns = pois.filter(p => p.kind === 'uturn').length;   // ملفات علّمها السواق بنفسه، فوق اللي OSRM شايفها
   const checks = pois.filter(p => p.kind === 'checkpoint').length;
-  const extraSec = pois.reduce((a, p) => a + (p.kind === 'signal' && p.src === 'osm' ? 25 : EXTRA_SEC[p.kind] || 0), 0);   // مطبات وإشارات وطرق مكسرة من بلاغاتك
+  const extraSec = pois.reduce((a, p) => a + (p.kind === 'signal' ? delayOf('signal', p.src === 'osm' ? 25 : EXTRA_SEC.signal) : p.kind === 'bump' ? delayOf('bump', EXTRA_SEC.bump) : EXTRA_SEC[p.kind] || 0), 0);   // مطبات وإشارات وطرق مكسرة من بلاغاتك
   // بلاغات زحمة وحوادث قريبة من الطريق
   const jamHit = ctx.jams.filter(j => D.some(p => hav(p, j) < 60));
   const jamSec = jamHit.reduce((s, j) => s + (j.kind === 'accident' ? ACC_SEC : JAM_SEC), 0);
@@ -563,8 +592,8 @@ function scoreRoute(r, ctx){
     observed = true; adj = mean(t => t.res.dur) + jamSec + (tt ? tt.delay : 0); expStops = mean(t => t.res.stops);
   } else if (tt){
     const sigSec = pois.reduce((a, p) => a + (p.kind === 'signal' && p.src === 'osm' ? 25 : 0), 0);
-    adj = tt.live + myUturns * 30 + tolls * TOLL_SEC + checks * CHECK_SEC + extraSec - sigSec + jamSec;
-  } else adj = r.duration * FF + stopSec + turnSec + myUturns * 30 + tolls * TOLL_SEC + checks * CHECK_SEC + extraSec + jamSec;
+    adj = tt.live + myUturns * 30 + tolls * delayOf('toll', TOLL_SEC) + checks * delayOf('checkpoint', CHECK_SEC) + extraSec - sigSec + jamSec;
+  } else adj = r.duration * FF + stopSec + turnSec + myUturns * 30 + tolls * delayOf('toll', TOLL_SEC) + checks * delayOf('checkpoint', CHECK_SEC) + extraSec + jamSec;
   return {adj, osrm:r.duration, live:tt ? tt.live : null, delay:tt ? tt.delay : null, dist:total, info:info || null, pois, tolls, uturns:myUturns, checks, jams:jamHit.length,
           coverage:total ? covered/total : 0, expStops, observed, nTrips:used.length,
           sameTime:sameTime.length > 0, blocked, rank:adj + (blocked ? 1e6 : 0)};
@@ -2300,13 +2329,28 @@ function sensWhere(){                              // آخر موقع GPS + ال
   if (dir != null && d > 1){ const r = Math.PI / 180; p = {lat:b.lat + d * Math.cos(dir * r) / 111320, lon:b.lon + d * Math.sin(dir * r) / (111320 * Math.cos(b.lat * r))}; }
   return {p, kmh:spd * 3.6};
 }
+/* الحساس بيتظبط لوحده على الموبايل ده (من غير ما حد يعمل حاجة):
+   - كل ما تعدّي على مطب معروف (OSM أو متأكد)، بنسجّل قوة الخبطة اللي الموبايل حسها. بعد ٥ مطبات، العتبة = ٦٠٪ من الوسيط
+     (الحامل والعربية والموبايل بيفرقوا كتير، فالأرقام الثابتة كانت تخمين).
+   - الاهتزاز العادي على طريق كويس (بعيد عن أي مطب/طريق مكسر معروف) بيتحسب متوسطه، والطريق المكسر = أكتر من ضعفه. */
+let sensCal = load('senscal', {bumps:[], base:0, n:0});
+const median = a => { const b = a.slice().sort((x, y) => x - y); return b.length ? b[b.length >> 1] : 0; };
+function bumpThr(kmh){ return sensCal.bumps.length >= 5 ? Math.min(9, Math.max(3, median(sensCal.bumps) * 0.6)) : 4.5 + kmh / 40; }
+function roughThr(){ return sensCal.n >= 200 ? Math.min(4, Math.max(1.6, sensCal.base * 2.2)) : 2.2; }
+function knownNear(p, kinds, r){ const ok = q => kinds[q.kind] && hav(q, p) < r; return myPois.some(q => q.src !== 'sensor' && ok(q)) || osmPois.some(ok) || sigPois.some(ok) || sharedPois.some(ok); }   // من غير اللي الحساس نفسه عمله، عشان ما يتعلمش من غلطه
 function onMotion(e){
   if (watchId === null || !load('sensor', true)) return;
   const w = sensWhere(); if (!w) return;
-  if (e.type === 'peak'){ if (w.kmh >= 15 && e.v >= 4.5 + w.kmh / 40) sensHit(w.p, 'bump'); return; }
+  if (e.type === 'peak'){
+    if (w.kmh >= 15 && knownNear(w.p, {bump:1}, 30)){ sensCal.bumps.push(+e.v.toFixed(2)); if (sensCal.bumps.length > 40) sensCal.bumps.shift(); put('senscal', sensCal); }
+    if (w.kmh >= 15 && e.v >= bumpThr(w.kmh)) sensHit(w.p, 'bump');
+    return;
+  }
   if (w.kmh < 20){ rmsRun = []; return; }
+  if (e.v < 3 && !knownNear(w.p, {bump:1, badroad:1}, 80)){ sensCal.n++; sensCal.base += (e.v - sensCal.base) / Math.min(sensCal.n, 300); if (sensCal.n % 50 === 0) put('senscal', sensCal); }
   rmsRun.push({v:e.v, p:w.p}); if (rmsRun.length > 3) rmsRun.shift();
-  if (rmsRun.length === 3 && rmsRun.every(x => x.v > 2.2)){ sensHit(rmsRun[1].p, 'badroad'); rmsRun = []; }
+  const thr = roughThr();
+  if (rmsRun.length === 3 && rmsRun.every(x => x.v > thr)){ sensHit(rmsRun[1].p, 'badroad'); rmsRun = []; }
 }
 function sensHit(p, kind){
   const now = Date.now(), R = kind === 'badroad' ? 60 : 30;
@@ -2403,6 +2447,7 @@ async function analyzeTrip(t, announce){
   const P = unpack(t.pts), r = analyze(P); if (P.length < 5) return;
   const T = P.filter(p => !p.acc || p.acc <= 50), a = P[0], b = P[P.length - 1];
   const passed = allPois().filter(q => T.some(p => hav(p, q) < 40)), cnt = k => passed.filter(q => (q.kind || 'radar') === k).length;
+  if (announce) learnDelays(T, passed);           // مرة واحدة لكل رحلة (لما تخلص)
   const an = {dist:r.dist, dur:r.dur, stops:r.stops, stopTime:r.stopTime, crawl:r.crawl, moveAvg:r.moveAvg, max:r.max * 3.6,
               radar:cnt('radar'), toll:cnt('toll'), check:cnt('checkpoint'), alt:null, onBest:false,
               notes:notes.filter(n => n.t >= P[0].t && n.t <= P[P.length - 1].t + 120000).map(n => n.text)};
