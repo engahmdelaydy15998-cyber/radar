@@ -1398,7 +1398,9 @@ function playClip(f, done, fallback, listen){
   if (NATIVE && NP.Bubble && NP.Bubble.play) { NP.Bubble.play({file:'voice/' + f, listen:!!listen}).then(r => { if (r && r.listening) micAt = Date.now(); done(); }, fallback); return; }
   try { const a = new Audio('voice/' + f); a.onended = done; a.onerror = fallback; a.play().catch(fallback); } catch(e){ fallback(); }
 }
-let oneVoice = load('onevoice', true);         // صوت واحد بس: اللي مش متسجل بصوت Gemini يبان على الشاشة بس، من غير صوت الموبايل
+let oneVoice = load('onevoice', true);
+const SAY_ALT = {'هدّي، انت فوق الحد':'هدّي السرعة', 'هدّي انت فوق الحد':'هدّي السرعة',
+  'ده طريق مشيته قبل كده، هقولك انت أسرع ولا أبطأ من المرة اللي فاتت':'تمام، هنمشي نفس الطريق، وهقولك انت أسرع ولا أبطأ من المرة اللي فاتت'};   // لحد ما الكليب يتسجل         // صوت واحد بس: اللي مش متسجل بصوت Gemini يبان على الشاشة بس، من غير صوت الموبايل
 function sayRaw(t, done, listen){
   const seq = voiceOn && gemVoice ? clipSeq(t) : null;
   if (seq){
@@ -1406,7 +1408,11 @@ function sayRaw(t, done, listen){
     const step = () => { if (i >= seq.length) return done && done(); playClip(seq[i++], step, () => { if (fb) return; fb = true; sayTTS(t, done); }, listen && i === seq.length); };
     return step();
   }
-  if (voiceOn && gemVoice && oneVoice && Object.keys(CLIPS).length){ if (done) setTimeout(done, 300); return; }
+  if (voiceOn && gemVoice && oneVoice && Object.keys(CLIPS).length){
+    const alt = SAY_ALT[String(t).trim().replace(/[.،]+$/, '')], c = alt && clipSeq(alt);
+    if (c){ let i = 0; const step = () => i >= c.length ? done && done() : playClip(c[i++], step, () => done && done(), listen && i === c.length); return step(); }
+    if (done) setTimeout(done, 300); return;
+  }
   sayTTS(t, done);
 }
 function sayTTS(t, done){
@@ -1665,7 +1671,11 @@ function ghostTick(me, ts){
   const scan = (a, b) => { for (let i = a; i < b; i++){ const d = hav(g.P[i], me); if (d < bd){ bd = d; bi = i; } } };
   scan(g.i, Math.min(g.P.length, g.i + 300));
   if (bd > 80) scan(0, g.P.length);
-  if (bd > 80){ if (++g.off === 4){ g.txt = 'خرجت عن طريق المرة اللي فاتت'; $('ntext').textContent = '🔁 ' + g.txt; } return; }
+  if (bd > 80){
+    if (++g.off === 4){ g.txt = 'خرجت عن طريق المرة اللي فاتت'; $('ntext').textContent = '🔁 ' + g.txt; }
+    if (g.auto && g.off >= 15 && nav){ (nav.agSkip || (nav.agSkip = {}))[g.id] = 1; ghost = null; nav.agAt = 0; drawRoutes([]); $('narrow').textContent = '🚗'; $('ntext').textContent = 'قيادة حرة: بسجّل الطريق وبنبّهك قبل الرادارات والكارتات'; $('ntext').style.color = ''; }
+    return;
+  }
   if (g.off >= 4) $('narrow').textContent = '🔁';
   g.off = 0; if (bi >= g.i) g.i = bi;              // بنمشي لقدّام بس على الطريق القديم
   const delta = (ts - t0) / 1000 - (g.P[g.i].t - g.t0) / 1000, left = g.total - g.cum[g.i];   // موجب = متأخر
@@ -1681,6 +1691,27 @@ function ghostTick(me, ts){
   if (Math.abs(delta) >= 60 && (now - g.lastSay > 180000 || Math.abs(delta - g.lastDelta) >= 120)){
     g.lastSay = now; g.lastDelta = delta;
     speak('انت ' + (delta < 0 ? 'أسرع' : 'أبطأ') + ' من المرة اللي فاتت بـ ' + minTxt(Math.abs(delta)));
+  }
+}
+/* 🔁 التعلّم أوتوماتيك (من غير زرار "امشيها تاني"): في القيادة الحرة، لو اللي مشيته لحد دلوقتي (١.٥ كم أو أكتر) ≥ ٨٠٪ منه
+   على طريق رحلة قديمة بتعدّي على نقطة بدايتك، الرحلة دي بتبقى "المرة اللي فاتت" لوحدها والمقارنة بتشتغل.
+   لو خرجت عن طريقها كتير، بنسيبها وندوّر على رحلة تانية */
+function autoGhost(dist){
+  if (ghost || !nav || !nav.free || dist < 1500 || !trips.length) return;
+  const now = Date.now(); if (now - (nav.agAt || 0) < 45000) return; nav.agAt = now;
+  const P = pts.filter(p => !p.acc || p.acc <= 50); if (P.length < 20) return;
+  const a = P[0], skip = nav.agSkip || (nav.agSkip = {});
+  for (const t of trips.slice(0, 150)){                       // الأحدث الأول = "المرة اللي فاتت"
+    if (skip[t.id]) continue;
+    const g = ghostOf(t); if (!g || g.total < 1500){ skip[t.id] = 1; continue; }
+    let j = -1, bd = 150; g.P.forEach((q, i) => { const d = hav(q, a); if (d < bd){ bd = d; j = i; } });
+    if (j < 0 || g.total - g.cum[j] < 1000){ skip[t.id] = 1; continue; }
+    if (overlap(P, g.P.slice(j)) < 0.8) continue;              // ممكن تطابق بعدين، فما بنعلّمهاش skip
+    g.i = j; g.t0 = g.P[j].t; g.auto = true; ghost = g;
+    drawRoutes([{coords:g.P.slice(j).map(p => [p.lon, p.lat]), c:'#f5c451', w:6}]);
+    $('narrow').textContent = '🔁'; $('ntext').textContent = '🔁 ده طريق مشيته قبل كده (' + t.name + '): هقولك انت متقدم ولا متأخر';
+    speak('ده طريق مشيته قبل كده، هقولك انت أسرع ولا أبطأ من المرة اللي فاتت');
+    return;
   }
 }
 /* إنهاء لوحده: وصلت للوجهة (أو البيت/الشغل) ووقفت، أو العربية واقفة في مكانها 12 دقيقة. مش لازم "إنهاء وحفظ" */
@@ -1759,7 +1790,7 @@ function freeUpdate(p){
   $('nrem').textContent = fmtT((Date.now() - t0) / 1000);
   $('neta').textContent = arab(r.stops);
   $('nremkm').textContent = fmtD(r.dist);
-  ghostTick(me, p.timestamp || Date.now()); poisAround(me); syncNear(me);
+  autoGhost(r.dist); ghostTick(me, p.timestamp || Date.now()); poisAround(me); syncNear(me);
   if (autoArrive(me, spd, r.dist)) return;
   mosqueTick(me, spd);
   const lead = minorLead(spd);
@@ -1781,9 +1812,9 @@ function freeUpdate(p){
     const id = kind + np.lat.toFixed(4) + np.lon.toFixed(4);
     [500, 150].forEach(th => {
       const key = id + ':' + th;
-      if (dp <= th && !nav.spoken[key]){ nav.spoken[key] = 1; if (dp > th * 0.6) poiSay(np, POI_AR[kind] + ' بعد ' + (th === 500 ? 'خمسمية' : 'ميت وخمسين') + ' متر' + (np.max ? '، الحد ' + arab(np.max) : ''), th === 500); }
+      if (dp <= th && !nav.spoken[key]){ nav.spoken[key] = 1; if (dp > th * 0.6) poiSay(np, POI_AR[kind] + ' بعد ' + (th === 500 ? 'خمسمية' : 'ميت وخمسين') + ' متر' + (np.max && (th === 500 || !(nav.spoken[id + ':500'] || nav.spoken['o' + id])) ? '، الحد ' + arab(np.max) : ''), th === 500); }
     });
-    if (over && dp < 300 && !nav.spoken['o' + id]){ nav.spoken['o' + id] = 1; overSaid = Date.now(); speak('هدّي السرعة، الحد ' + arab(np.max)); speak('وانت ' + arab(Math.round(spd / 5) * 5)); }
+    if (over && dp < 300 && !nav.spoken['o' + id] && Date.now() - overSaid > 15000){ nav.spoken['o' + id] = 1; overSaid = Date.now(); speak('هدّي السرعة، الحد ' + arab(np.max)); speak('وانت ' + arab(Math.round(spd / 5) * 5)); }
   }
   if (spd < 6){
     if (!nav.slowSince) nav.slowSince = Date.now();
@@ -1844,9 +1875,9 @@ function navRender(speed, off){
   if (speedWarn(lastPos, speed, here, np && np.kind === 'radar' && dp < 300 ? np : null)) $('nspdc').classList.add('over');
   if (np) [500, 150].forEach(th => {
     const key = 'p' + Math.round(np.at) + ':' + th;
-    if (dp <= th && !n.spoken[key]){ n.spoken[key] = 1; if (dp > th * 0.6) poiSay(np, POI_AR[np.kind] + ' بعد ' + (th === 500 ? 'خمسمية' : 'ميت وخمسين') + ' متر' + (np.max ? '، الحد ' + arab(np.max) : ''), th === 500); }
+    if (dp <= th && !n.spoken[key]){ n.spoken[key] = 1; if (dp > th * 0.6) poiSay(np, POI_AR[np.kind] + ' بعد ' + (th === 500 ? 'خمسمية' : 'ميت وخمسين') + ' متر' + (np.max && (th === 500 || !(n.spoken['p' + Math.round(np.at) + ':500'] || n.spoken['o' + Math.round(np.at)])) ? '، الحد ' + arab(np.max) : ''), th === 500); }
   });
-  if (over && dp < 300 && !n.spoken['o' + Math.round(np.at)]){ n.spoken['o' + Math.round(np.at)] = 1; overSaid = Date.now(); speak('هدّي السرعة، الحد ' + arab(np.max)); speak('وانت ' + arab(Math.round(speed / 5) * 5)); }
+  if (over && dp < 300 && !n.spoken['o' + Math.round(np.at)] && Date.now() - overSaid > 15000){ n.spoken['o' + Math.round(np.at)] = 1; overSaid = Date.now(); speak('هدّي السرعة، الحد ' + arab(np.max)); speak('وانت ' + arab(Math.round(speed / 5) * 5)); }
   [500, 100].forEach(th => {
     const key = k + ':' + th;
     if (dNext <= th && !n.spoken[key]){ n.spoken[key] = 1; if (dNext > th * 0.6 && st.type !== 'arrive') speak('بعد ' + (th === 500 ? 'خمسمية' : 'مية') + ' متر ' + instrOf(st)); }
@@ -1953,7 +1984,12 @@ $('nreport').onclick = () => { const h = $('rpt').hidden; hideSheets(); $('rpt')
 /* هدّيت فجأة من سرعة عالية؟ نسألك ونسمعك مرة واحدة، بدل ما المايك يفضل فاتح طول الطريق */
 const MINOR = {bump:1, signal:1};                 // تنبيه قصير قبلها بحوالي ١٥ ثانية، ومن غير ما تخبّي رادار بعدها
 const minorLead = spd => Math.min(650, Math.max(200, spd / 3.6 * 15));   // v60: ١٥ ثانية بدل ٩ (المستخدم: "٩ ثواني ممكن ما ألحقش")
-const distWord = d => d < 125 ? 'مية متر' : d < 175 ? 'ميت وخمسين متر' : Math.round(d / 50) * 50 + ' متر';
+const distWord = d => {                            // بس المسافات اللي متسجلة بصوت Gemini (لو مش متسجلة بنقرّب لأقل، الجهة الأأمن)
+  const w = m => m <= 100 ? 'مية متر' : m === 150 ? 'ميت وخمسين متر' : egWords(m) + ' متر';
+  let m = d < 125 ? 100 : d < 175 ? 150 : Math.round(d / 50) * 50;
+  if (gemVoice && oneVoice && Object.keys(CLIPS).length) while (m > 100 && !clipFor('بعد ' + w(m))) m -= 50;
+  return w(m);
+};
 /* "خلي بالك قدامك": حاجة مفاجئة مش ثابتة على الخريطة (بلاغ من حد تاني، أو TomTom) */
 const SUDDEN = {checkpoint:1, accident:1, jam:1, block:1, closed:1, mradar:1};
 function poiSay(q, txt, first){ if (first && q && (q.src === 'shared' || q.src === 'tt') && SUDDEN[q.kind]) speak('خلي بالك قدامك'); speak(txt); }
@@ -2354,7 +2390,8 @@ function sameRoute(t){
   const P = unpack(t.pts); if (P.length < 5) return [];
   const a = P[0], b = P[P.length - 1];
   return trips.filter(x => x.id !== t.id && x.start < t.start).map(x => ({t:x, Q:unpack(x.pts)}))
-    .filter(x => x.Q.length >= 5 && hav(x.Q[0], a) < 400 && hav(x.Q[x.Q.length - 1], b) < 400)
+    .filter(x => x.Q.length >= 5 && ((hav(x.Q[0], a) < 400 && hav(x.Q[x.Q.length - 1], b) < 400) ||
+                                     (hav(x.Q[0], a) < 1500 && hav(x.Q[x.Q.length - 1], b) < 1500 && overlap(P, x.Q) >= 0.8 && overlap(x.Q, P) >= 0.8)))
     .map(x => ({t:x.t, r:analyze(x.Q)})).filter(x => x.r.dur > 60).sort((x, y) => y.t.start - x.t.start);
 }
 const hhmm = ms => new Date(ms).toLocaleTimeString('ar-EG', {hour:'numeric', minute:'2-digit'});
