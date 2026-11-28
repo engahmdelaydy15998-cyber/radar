@@ -462,7 +462,7 @@ function analyze(all){
     if (dt > 60){ flush(); continue; }
     let d = hav(a, b); if (d < 3) d = 0;
     const v = d / dt;
-    if (v > 70) continue;
+    if (v > 55) continue;                            // قفزة GPS (أكتر من ٢٠٠ كم/س): رحلة ٢٣/١١ كان فيها قفزات لـ ٣٥٥
     dist += d; if (v > max) max = v;
     if (v < STOP_V){ if (!run) runPt = a; run += dt; } else { flush(); move += dt; if (v < 2.8) crawl += dt; }   // زحف أقل من ١٠ كم/س = زحمة
   }
@@ -1651,7 +1651,9 @@ async function startFree(quiet){                    // قيادة من غير و
 let ghost = null;
 const minTxt = sec => { const m = Math.max(1, Math.round(sec / 60)); return m === 1 ? 'دقيقة' : m === 2 ? 'دقيقتين' : arab(m) + (m <= 10 ? ' دقايق' : ' دقيقة'); };
 function ghostOf(t){
-  const P = unpack(t.pts).filter(p => !p.acc || p.acc <= 50); if (P.length < 5) return null;
+  const P = [];                                    // من غير نقط دقتها وحشة أو قفزات GPS، عشان المسافة والمقارنة تبقى مظبوطة
+  unpack(t.pts).forEach(p => { if (p.acc && p.acc > 50) return; const q = P[P.length - 1]; if (q && p.t > q.t && hav(q, p) / ((p.t - q.t) / 1000) > 55) return; P.push(p); });
+  if (P.length < 5) return null;
   const cum = [0]; for (let i = 1; i < P.length; i++) cum.push(cum[i - 1] + hav(P[i - 1], P[i]));
   return {id:t.id, name:t.name, P, cum, t0:P[0].t, total:cum[cum.length - 1], i:0, off:0, lastSay:Date.now(), lastDelta:0, txt:'', done:false};
 }
