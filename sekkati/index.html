@@ -2066,6 +2066,14 @@ function handleReport(kind){
   hideSheets();
   if (kind === 'none' || !lastPos) return;
   const p = {lat:lastPos.lat, lon:lastPos.lon};
+  /* البلاغ بالكلام ساعات بيتقال بعد ما تعدّي بـ ٢٠-٣٠ ثانية. لو فيه حاجة معروفة من نفس النوع على الطريق اللي لسه ماشيه
+     (آخر ٦٠ ثانية)، يبقى ده تأكيد ليها، وما بنعملش نقطة جديدة في مكان غلط */
+  if ({toll:1, radar:1, checkpoint:1, bump:1, signal:1, badroad:1}[kind]){
+    const now = pts.length ? pts[pts.length - 1].t : Date.now(), back = pts.filter(q => now - q.t < 60000).concat([p]);
+    const same = q => (q.kind || 'radar') === kind && back.some(b => hav(b, q) < 50);
+    const hit = myPois.find(q => q.src !== 'sensor' && same(q)) || osmPois.find(same) || sigPois.find(same) || sharedPois.find(same);
+    if (hit){ hit.ok = (hit.ok || 0) + 1; if (myPois.includes(hit)) save(); speak('تمام'); return; }
+  }
   shareReport(kind === 'block' ? 'closed' : kind, p.lat, p.lon, kind === 'radar' || kind === 'mradar' ? {dir:Math.round(heading)} : null);
   if (kind === 'mradar'){ speak('تمام، سجلت رادار متحرك هنا'); return; }
   if (kind === 'toll' || kind === 'radar' || kind === 'checkpoint' || EXTRA_SEC[kind]){ myPois.push({...p, kind}); save(); drawMarks(); speak('تمام، سجلت ' + POI_AR[kind] + ' هنا'); }
