@@ -4,6 +4,10 @@ import android.annotation.SuppressLint;
 import android.content.Context;
 import android.content.Intent;
 import android.graphics.Color;
+import android.hardware.Sensor;
+import android.hardware.SensorEvent;
+import android.hardware.SensorEventListener;
+import android.hardware.SensorManager;
 import android.graphics.PixelFormat;
 import android.graphics.drawable.GradientDrawable;
 import android.net.Uri;
@@ -133,7 +137,46 @@ public class BubblePlugin extends Plugin {
         boolean on = Boolean.TRUE.equals(call.getBoolean("on", false));
         DriveReceiver.prefs(app()).edit().putBoolean("rec", on).apply();
         if (on) DriveReceiver.cancel(app());
+        motion(on && !Boolean.FALSE.equals(call.getBoolean("motion", true)));
         call.resolve();
+    }
+
+    /* Bumps and broken roads from the accelerometer while a trip is recorded (keeps working in the background,
+       because the GPS foreground service keeps the app alive). Sends "motion" events to the web layer:
+       {type:"peak", v} for a vertical jolt (m/s²), and {type:"rms", v} every 2 s for the vibration level. */
+    private SensorEventListener motionL;
+    private final float[] grav = new float[3];
+    private double sumSq; private int nSq; private long winStart, lastPeak;
+    private void motion(boolean on) {
+        SensorManager sm = (SensorManager) app().getSystemService(Context.SENSOR_SERVICE);
+        if (sm == null) return;
+        if (motionL != null) { sm.unregisterListener(motionL); motionL = null; }
+        if (!on) return;
+        Sensor acc = sm.getDefaultSensor(Sensor.TYPE_ACCELEROMETER);
+        if (acc == null) return;
+        grav[0] = 0; grav[1] = 0; grav[2] = 0; sumSq = 0; nSq = 0; winStart = 0; lastPeak = 0;
+        motionL = new SensorEventListener() {
+            @Override public void onSensorChanged(SensorEvent e) {
+                long t = System.currentTimeMillis();
+                for (int i = 0; i < 3; i++) grav[i] = grav[i] == 0 ? e.values[i] : grav[i] * 0.95f + e.values[i] * 0.05f;
+                double g = Math.sqrt(grav[0] * grav[0] + grav[1] * grav[1] + grav[2] * grav[2]);
+                if (g < 5) return;
+                double v = (e.values[0] * grav[0] + e.values[1] * grav[1] + e.values[2] * grav[2]) / g - g;   // vertical, gravity removed
+                sumSq += v * v; nSq++;
+                if (winStart == 0) winStart = t;
+                if (t - winStart >= 2000) {
+                    JSObject d = new JSObject(); d.put("type", "rms"); d.put("v", Math.sqrt(sumSq / Math.max(1, nSq)));
+                    notifyListeners("motion", d); sumSq = 0; nSq = 0; winStart = t;
+                }
+                if (Math.abs(v) > 4.0 && t - lastPeak > 800) {
+                    lastPeak = t;
+                    JSObject d = new JSObject(); d.put("type", "peak"); d.put("v", Math.abs(v));
+                    notifyListeners("motion", d);
+                }
+            }
+            @Override public void onAccuracyChanged(Sensor s, int a) {}
+        };
+        sm.registerListener(motionL, acc, SensorManager.SENSOR_DELAY_GAME);
     }
 
     /** Opens the voice-input dialog over the current screen (works on top of Google Maps). */

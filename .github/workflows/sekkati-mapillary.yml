@@ -1,0 +1,33 @@
+name: sekkati-mapillary
+
+# Builds sekkati/eg-mly.json (traffic lights, bump and broken-road signs from Mapillary street photos) for سكّتي.
+# Needs the MAPILLARY_TOKEN secret (free client token from mapillary.com/dashboard/developers); without it nothing happens.
+on:
+  push:
+    paths:
+      - "tools/sekkati_mapillary.py"
+      - ".github/workflows/sekkati-mapillary.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mapillary map features
+        env:
+          MAPILLARY_TOKEN: ${{ secrets.MAPILLARY_TOKEN }}
+        run: |
+          pip install -q mapbox-vector-tile
+          python3 tools/sekkati_mapillary.py
+      - name: Commit
+        run: |
+          git config user.name "Claude"; git config user.email "noreply@anthropic.com"
+          git add $(ls sekkati/eg-mly.json 2>/dev/null)
+          git diff --cached --quiet && exit 0
+          git commit -m "sekkati: Mapillary signals and bumps"
+          for i in 1 2 3; do git pull --rebase origin ${GITHUB_REF_NAME} && git push origin HEAD:${GITHUB_REF_NAME} && break; sleep 5; done

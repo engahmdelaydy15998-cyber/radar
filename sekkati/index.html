@@ -315,6 +315,21 @@ body.mapfull #mapBig,body.nav #mapBack{display:none}
   </div>
 
   <div class="card">
+    <h2>〰️ المطبات والحفر من الحساس</h2>
+    <label style="display:flex;gap:8px;align-items:center;font-size:15px"><input type="checkbox" id="sensor" style="width:20px;height:20px"> اكتشفها من حساس الموبايل وأنا بسجّل</label>
+    <div class="note" style="margin-top:6px">الخبطة = مطب أو حفرة، والاهتزاز المستمر = طريق مكسر. بتتعلّم لما تتكرر في مشوارين، وبعدها بينبّهك عليها قبلها. الموبايل يكون في الحامل أحسن.</div>
+    <div class="note" id="sensNote" style="margin-top:6px"></div>
+  </div>
+
+  <div class="card">
+    <h2>🚦 الزحمة الحية (TomTom)</h2>
+    <input id="tkey" type="password" placeholder="مفتاح TomTom API" autocomplete="off" style="direction:ltr">
+    <div class="row"><button class="sec" id="tkeySave">حفظ المفتاح</button><button class="sec" id="tkeyClear">مسح</button></div>
+    <div class="note" id="tkeyNote" style="margin-top:6px"></div>
+    <div class="note" style="margin-top:6px">اعمل حساب ببلاش في developer.tomtom.com وانسخ الـ API Key هنا. بيتخزن على موبايلك بس. بيرتّب الطرق بالزحمة دلوقتي، وفي القيادة بيسأل كل ٣ دقايق وينبّهك على الزحمة والحوادث والطرق المقفولة ويقولك لو في طريق أسرع.</div>
+  </div>
+
+  <div class="card">
     <h2>مساعد Claude (اختياري)</h2>
     <input id="akey" type="password" placeholder="مفتاح Anthropic API (sk-ant-...)" autocomplete="off" style="direction:ltr">
     <div class="row"><button class="sec" id="akeySave">حفظ المفتاح</button><button class="sec" id="akeyClear">مسح</button></div>
@@ -532,7 +547,7 @@ function scoreRoute(r, ctx){
     if (bi >= 0) pois.push({at:cumD[bi], lat:p.lat, lon:p.lon, kind:p.kind || 'radar', max:p.max || 0, src:p.src || ''});
   });
   pois.sort((a, b) => a.at - b.at);
-  pois = pois.filter((p, i) => !pois.slice(0, i).some(q => q.kind === p.kind && Math.abs(p.at - q.at) < 120));
+  pois = pois.filter((p, i) => !pois.slice(0, i).some(q => q.kind === p.kind && Math.abs(p.at - q.at) < (p.kind === 'badroad' ? 400 : 120)));   // الطريق المكسر نقط كل ١٥٠ م: الحتة المتصلة مرة واحدة
   const tolls = pois.filter(p => p.kind === 'toll').length;
   const myUturns = pois.filter(p => p.kind === 'uturn').length;   // ملفات علّمها السواق بنفسه، فوق اللي OSRM شايفها
   const checks = pois.filter(p => p.kind === 'checkpoint').length;
@@ -541,10 +556,14 @@ function scoreRoute(r, ctx){
   const jamHit = ctx.jams.filter(j => D.some(p => hav(p, j) < 60));
   const jamSec = jamHit.reduce((s, j) => s + (j.kind === 'accident' ? ACC_SEC : JAM_SEC), 0);
   let adj, observed = false;
+  const tt = r.tt || null;                         // TomTom: الوقت بالزحمة دلوقتي (فيه الإشارات واللفّات بتاعته)
   if (used.length){
-    observed = true; adj = mean(t => t.res.dur) + jamSec; expStops = mean(t => t.res.stops);
+    observed = true; adj = mean(t => t.res.dur) + jamSec + (tt ? tt.delay : 0); expStops = mean(t => t.res.stops);
+  } else if (tt){
+    const sigSec = pois.reduce((a, p) => a + (p.kind === 'signal' && p.src === 'osm' ? 25 : 0), 0);
+    adj = tt.live + myUturns * 30 + tolls * TOLL_SEC + checks * CHECK_SEC + extraSec - sigSec + jamSec;
   } else adj = r.duration * FF + stopSec + turnSec + myUturns * 30 + tolls * TOLL_SEC + checks * CHECK_SEC + extraSec + jamSec;
-  return {adj, osrm:r.duration, dist:total, info:info || null, pois, tolls, uturns:myUturns, checks, jams:jamHit.length,
+  return {adj, osrm:r.duration, live:tt ? tt.live : null, delay:tt ? tt.delay : null, dist:total, info:info || null, pois, tolls, uturns:myUturns, checks, jams:jamHit.length,
           coverage:total ? covered/total : 0, expStops, observed, nTrips:used.length,
           sameTime:sameTime.length > 0, blocked, rank:adj + (blocked ? 1e6 : 0)};
 }
@@ -1103,7 +1122,7 @@ function camDir(v){                               // OSM direction: درجات �
 }
 const angDiff = (a, b) => Math.abs((a - b + 540) % 360 - 180);
 const facesMe = (q, hd) => q.dir == null || hd == null || angDiff(q.dir, hd) <= 60;   // رادار الاتجاه التاني من الطريق ما يتقالش
-const POI_KIND = {r:'radar', t:'toll', c:'checkpoint', b:'bump', s:'signal'};
+const POI_KIND = {r:'radar', t:'toll', c:'checkpoint', b:'bump', s:'signal', x:'badroad'};
 let osmKeys = null;                                // شبكة ~٤٠ م عشان التكرار يتشاف بسرعة (الإشارات خلّت العدد كبير)
 const osmKey = (kind, la, lo) => kind + Math.round(la / 0.0004) + ',' + Math.round(lo / 0.0004);
 function addOsmPoi(lat, lon, kind, max, dir){      // من غير تكرار: نفس النوع في نطاق ~٤٠ م
@@ -1131,9 +1150,20 @@ async function loadEgPois(){
     if (!j || !Array.isArray(j.p)) return;
     sigPois = j.p.filter(x => x[2] === 's').map(([lat, lon, , , dir]) => ({lat, lon, kind:'signal', max:0, dir:dir == null ? null : dir, src:'osm'}));
     drawSignals();
-    if (load('egAt', 0) === j.at) return;
-    j.p.forEach(([lat, lon, k, max, dir]) => { if (k !== 's') addOsmPoi(lat, lon, POI_KIND[k] || 'radar', max, dir); });
-    put('osmpois', osmPois); put('egAt', j.at);
+    if (load('egAt', 0) !== j.at){
+      j.p.forEach(([lat, lon, k, max, dir]) => { if (k !== 's') addOsmPoi(lat, lon, POI_KIND[k] || 'radar', max, dir); });
+      put('osmpois', osmPois); put('egAt', j.at);
+    }
+  } catch(e){}
+  try {                                            // إشارات ومطبات من صور شوارع Mapillary (بيتبني بـ sekkati-mapillary لو فيه توكن)
+    const m = await (await fetch('eg-mly.json', {cache:'no-cache'})).json();
+    if (!m || !Array.isArray(m.p)) return;
+    const S = new Set(sigPois.map(q => Math.round(q.lat / 0.0004) + ',' + Math.round(q.lon / 0.0004)));
+    m.p.forEach(([lat, lon, k]) => { if (k === 's' && !S.has(Math.round(lat / 0.0004) + ',' + Math.round(lon / 0.0004))) sigPois.push({lat, lon, kind:'signal', max:0, dir:null, src:'osm'}); });
+    drawSignals();
+    if (load('mlyAt', 0) === m.at) return;
+    m.p.forEach(([lat, lon, k]) => { if (k !== 's') addOsmPoi(lat, lon, POI_KIND[k], 0, null); });
+    put('osmpois', osmPois); put('mlyAt', m.at);
   } catch(e){}
 }
 /* القيادة الحرة: بنجيب اللي حواليك (~١٣ كم) كل ما تبعد ١٠ كم، عشان التنبيه يشتغل من غير ما تخطط طريق */
@@ -1196,6 +1226,7 @@ async function computeRoutes(a, b){
   const u = `${base}/${a.lon},${a.lat};${b.lon},${b.lat}?alternatives=3&overview=full&geometries=geojson&steps=true`;
   const via = pickHistoricalVia(a, b);        // تأكيد ظهور طريق مشيته فعلاً حتى لو OSRM ما رشّحوش
   const u2 = via ? `${base}/${a.lon},${a.lat};${via.lon},${via.lat};${b.lon},${b.lat}?overview=full&geometries=geojson&steps=true` : null;
+  const ttP = ttRoutes(a, b);                 // الزحمة الحية لو فيه مفتاح TomTom (بيتسأل مع OSRM في نفس الوقت)
   const [j, j2] = await Promise.all([
     (async () => (await fetch(u)).json())(),
     u2 ? (async () => { try { return await (await fetch(u2)).json(); } catch(e){ return null; } })() : Promise.resolve(null)
@@ -1203,12 +1234,14 @@ async function computeRoutes(a, b){
   if (!j.routes || !j.routes.length) throw new Error('no route');
   let routes = j.routes.slice().concat((j2 && j2.routes) || []);
   routes = dedupeRoutes(routes);
+  const tt = await ttP;
+  if (tt && tt.length) routes = await ttMerge(routes, tt, a, b);
   const all = routes.flatMap(r => r.geometry.coordinates);
   const bb = {s:Math.min(...all.map(c => c[1])) - 0.001, n:Math.max(...all.map(c => c[1])) + 0.001, w:Math.min(...all.map(c => c[0])) - 0.001, e:Math.max(...all.map(c => c[0])) + 0.001};
   try { await Promise.race([fetchPois(bb), new Promise((_, no) => setTimeout(no, 5000))]); } catch(e){}
   const ctx = buildCtx();
   return routes.map((r, i) => {
-    const steps = routeSteps(r), rr = {coords:r.geometry.coordinates, duration:r.duration, info:routeInfo(r), steps, via:viaOf(steps)};
+    const steps = routeSteps(r), rr = {coords:r.geometry.coordinates, duration:r.duration, info:routeInfo(r), steps, via:viaOf(steps), tt:r.tt || null};
     return {i, r:rr, s:scoreRoute(rr, ctx)};
   }).sort((a, b) => a.s.rank - b.s.rank);
 }
@@ -1229,7 +1262,8 @@ function why(x, k){
   if (s.blocked) return '<span class="w">⚠ فيه مكان إنت معلّمه مقفول</span>';
   if (s.observed) parts.push(`مشيته ${s.nTrips} ${s.nTrips > 2 ? 'مرات' : 'مرة'}${s.sameTime ? ' في نفس الوقت تقريباً' : ''}، والزمن من رحلاتك الفعلية`);
   else if (s.coverage > 0.3) parts.push(`مشيت حوالي ${Math.round(s.coverage*100)}% منه`);
-  else parts.push('جديد عليك، التقدير تقريبي');
+  else if (s.live == null) parts.push('جديد عليك، التقدير تقريبي');
+  if (s.live != null) parts.push(s.delay >= 60 ? `🚦 زحمة دلوقتي: +${arab(Math.round(s.delay / 60))} د` : '🚦 مفيش زحمة دلوقتي');
   if (k === 0 && x !== fastest){ const dk = (s.dist - fastest.s.dist) / 1000;
     parts.push(`${dk > 0.2 ? 'أطول ' + dk.toFixed(1) + ' كم لكن ' : ''}متوقع يكون أسهل وأسرع فعلياً من الطريق "الأقصر"`); }
   return parts.join(' · ');
@@ -1263,7 +1297,7 @@ function showRoutes(sel){
     <div class="h"><span class="t${sel === 0 ? ' best' : ''}">${arab(mins(s.adj))} د <span class="k">(${arab(s.dist/1000)} كم)</span></span>${sel === 0 ? '<span class="tag">★ الأفضل ليك</span>' : ''}</div>
     ${x.r.via ? `<div class="via">عن طريق ${esc(x.r.via)}</div>` : ''}
     <div class="m">${why(x, sel)}</div>
-    <div class="m">${facts}${s.observed ? '' : ' · تقدير'}</div></div>
+    <div class="m">${facts}${s.observed || s.live != null ? '' : ' · تقدير'}</div></div>
     <div class="act"><button id="startNav"><svg viewBox="0 0 24 24"><path d="M12 2L4.5 20.29l.71.71L12 18l6.79 3 .71-.71z"/></svg>ابدأ القيادة</button><button id="gfollow">جوجل + سجّل</button></div>` +
     results.map((y, k) => k === sel ? '' : `<div class="rt alt" data-k="${k}"><span><b>${arab(mins(y.s.adj))} د</b> <span class="k">${y.r.via ? 'عن طريق ' + esc(y.r.via) : 'بديل'}</span></span><span class="k">${arab(y.s.dist/1000)} كم</span></div>`).join('');
   $('res').querySelectorAll('.rt.alt').forEach(d => d.onclick = () => showRoutes(+d.dataset.k));
@@ -1328,7 +1362,7 @@ function clipSeq(t){
     part = part.trim(); if (!part) continue;
     const c = clipFor(part) || clipFor(part.replace(/ على (?!اليمين|الشمال).+$/, ''));
     if (c){ out.push(c); continue; }
-    const m = part.match(/^(.*?)\s*(بعد \S+(?: و\S+)? متر)\s*(.*)$/);
+    const m = part.match(/^(.*?)\s*(بعد (?:كيلو|\S+(?: و\S+)? (?:متر|كيلو)))\s*(.*)$/);
     if (!m) return null;
     for (const x of [m[1], m[2], m[3]]){
       if (!x.trim()) continue;
@@ -1710,7 +1744,7 @@ function freeUpdate(p){
     const a = ((brg(me, q) - heading + 540) % 360 - 180) * Math.PI / 180;
     if (Math.cos(a) > 0.5 && Math.abs(d * Math.sin(a)) < (minor ? 25 : 35) && facesMe(q, heading)){ if (minor){ nb = q; db = d; } else { np = q; dp = d; } }
   });
-  if (nb && spd > 20){ const k = 'b' + nb.lat.toFixed(4) + nb.lon.toFixed(4); if (db <= lead && db > 30 && !nav.spoken[k]){ nav.spoken[k] = 1; speak(POI_AR[nb.kind] + ' بعد ' + distWord(db)); } }
+  if (nb && spd > 20){ const k = 'b' + nb.lat.toFixed(4) + nb.lon.toFixed(4); if (db <= lead && db > 30 && !nav.spoken[k]){ nav.spoken[k] = 1; if (nb.kind !== 'badroad' || Date.now() - (nav.badAt || 0) > 90000){ if (nb.kind === 'badroad') nav.badAt = Date.now(); speak(POI_AR[nb.kind] + ' بعد ' + distWord(db)); } } }
   const kind = np ? (np.kind || 'radar') : '', over = np && kind === 'radar' && np.max && spd > np.max + 3;
   $('nspdc').classList.toggle('over', !!over);
   $('nrad').hidden = !np;
@@ -1754,6 +1788,7 @@ function navUpdate(p){
     else if (Date.now() - nav.slowSince > 25000 && Date.now() - nav.lastAsk > 180000 && here > 80 && rem > 200) askWhy();
   } else nav.slowSince = 0;
   if (rem > 200) slowAsk(spd, nav.pois.some(q => q.at > here - 50 && q.at - here < 400));
+  ttTick();
 }
 function navRender(speed, off){
   const n = nav, here = n.cum[n.last], rem = Math.max(0, n.total - here);
@@ -1923,6 +1958,120 @@ function handleReport(kind){
   else if (kind === 'jam' || kind === 'accident'){ jams.push({...p, kind, until:Date.now() + 2 * 3600e3}); save(); speak('تمام، سجلت البلاغ'); suggestAlt(false); }
   else if (kind === 'block'){ blocks.push({...p, until:Date.now() + 864e5}); save(); drawMarks(); speak('تمام، سجلت إن الطريق مقفول'); suggestAlt(false); }
 }
+/* الزحمة الحية من TomTom (مفتاح المستخدم على موبايله بس، localStorage sekkati-tkey).
+   في التخطيط: طلب واحد مع OSRM. في القيادة: طلب كل ٣ دقايق للباقي من الطريق + بدائل أسرع + الحوادث القريبة. الحصة المجانية ~٢٥٠٠ طلب في اليوم. */
+var TT = 'https://api.tomtom.com', ttErr = 0, ttLast = 0, ttBusy = false;
+const tkey = () => { try { return localStorage.getItem('sekkati-tkey') || ''; } catch(e){ return ''; } };
+async function ttFetch(url, init){
+  const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), 9000);
+  try {
+    const r = await fetch(url, {...(init || {}), signal:ctl.signal});
+    ttErr = r.ok ? 0 : r.status; ttStatus();
+    return r.ok ? await r.json() : null;
+  } catch(e){ return null; } finally { clearTimeout(to); }
+}
+async function ttRoutes(a, b, pts){                // pts = الطريق الحالي ([lon,lat]) عشان نعرف وقته بالزحمة ونجيب بدائل أحسن منه
+  const k = tkey(); if (!k) return null;
+  const q = `key=${encodeURIComponent(k)}&traffic=true&travelMode=car&routeType=fastest&computeTravelTimeFor=all&sectionType=traffic&routeRepresentation=polyline&maxAlternatives=2`
+    + (pts ? '&alternativeType=betterRoute&minDeviationTime=120&minDeviationDistance=500' : '');
+  const url = `${TT}/routing/1/calculateRoute/${a.lat.toFixed(6)},${a.lon.toFixed(6)}:${b.lat.toFixed(6)},${b.lon.toFixed(6)}/json?${q}`;
+  const j = await ttFetch(url, pts ? {method:'POST', headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({supportingPoints:pts.map(([lo, la]) => ({latitude:la, longitude:lo}))})} : null);
+  if (!j || !j.routes) return null;
+  return j.routes.map(x => {
+    const P = x.legs.flatMap(l => l.points).map(p => ({lat:p.latitude, lon:p.longitude})), S = x.summary;
+    return {P, live:S.travelTimeInSeconds, free:S.noTrafficTravelTimeInSeconds || S.travelTimeInSeconds, delay:Math.max(0, S.trafficDelayInSeconds || 0), len:S.lengthInMeters,
+      jams:(x.sections || []).filter(s => s.sectionType === 'TRAFFIC').map(s => ({i:s.startPointIndex, j:s.endPointIndex, delay:s.delayInSeconds || 0}))};
+  });
+}
+async function osrmVia(a, v, b){                   // طريق OSRM (بتعليمات اللفّات) ماشي على نفس طريق TomTom
+  try {
+    const j = await (await fetch(`https://router.project-osrm.org/route/v1/driving/${a.lon},${a.lat};${v.lon},${v.lat};${b.lon},${b.lat}?overview=full&geometries=geojson&steps=true`)).json();
+    return j.routes && j.routes[0] ? j.routes[0] : null;
+  } catch(e){ return null; }
+}
+async function ttMerge(routes, tt, a, b){
+  const Ds = routes.map(r => densify(r.geometry.coordinates.map(([lo, la]) => ({lat:la, lon:lo})), 20));
+  const Ts = tt.map(t => densify(t.P, 20)), sim = (x, y) => Math.min(overlap(x, y), overlap(y, x));
+  // بديل TomTom مش موجود في OSRM (غالباً عشان الزحمة): نجيبه من OSRM بنقطة في نصه
+  const extra = await Promise.all(Ts.map((T, k) => Ds.some(D => sim(D, T) > 0.8) || k > 2 ? null : osrmVia(a, tt[k].P[Math.floor(tt[k].P.length / 2)], b)));
+  extra.forEach(r => { if (r){ const D = densify(r.geometry.coordinates.map(([lo, la]) => ({lat:la, lon:lo})), 20); if (!Ds.some(x => sim(x, D) > 0.85)){ routes.push(r); Ds.push(D); } } });
+  routes.forEach((r, i) => {
+    let best = null, bs = 0.8;
+    Ts.forEach((T, k) => { const v = sim(Ds[i], T); if (v > bs){ bs = v; best = tt[k]; } });
+    if (best) r.tt = {live:best.live, delay:best.delay, free:best.free};
+  });
+  return routes;
+}
+function ttStatus(){
+  const el = $('tkeyNote'); if (!el) return;
+  el.textContent = !tkey() ? 'مفيش مفتاح: الترتيب من رحلاتك وبلاغاتك بس.' : ttErr === 403 || ttErr === 401 ? '⚠ TomTom رفض المفتاح. اتأكد إنك نسخته صح.' : ttErr === 429 ? '⚠ الحصة المجانية خلصت النهارده، هيرجع بكره.' : ttErr ? '⚠ TomTom مش بيرد دلوقتي.' : '✓ الزحمة الحية شغالة.';
+}
+const kmTxt = d => { const k = Math.round(d / 1000); return d < 950 ? 'بعد ' + Math.max(200, Math.round(d / 50) * 50) + ' متر' : k === 1 ? 'بعد كيلو' : 'بعد ' + (k > 15 ? Math.min(30, Math.round(k / 5) * 5) : k) + ' كيلو'; };
+const TT_INC = {1:'accident', 7:'works', 8:'closed', 9:'works', 14:'broken'}, TT_AR = {accident:'حادثة', works:'أشغال', closed:'طريق مقفول', broken:'عربية عطلانة'};
+async function ttIncidents(n, here){
+  const k = tkey(); if (!k) return null;
+  let i1 = n.last; while (i1 < n.D.length - 1 && n.cum[i1] - here < 15000) i1++;
+  const A = n.D.slice(n.last, i1 + 1); if (A.length < 2) return null;
+  const s = Math.min(...A.map(p => p.lat)) - 0.003, nn = Math.max(...A.map(p => p.lat)) + 0.003, w = Math.min(...A.map(p => p.lon)) - 0.003, e = Math.max(...A.map(p => p.lon)) + 0.003;
+  const f = encodeURIComponent('{incidents{type,geometry{type,coordinates},properties{id,iconCategory,magnitudeOfDelay,delay}}}');
+  const j = await ttFetch(`${TT}/traffic/services/5/incidentDetails?key=${encodeURIComponent(k)}&bbox=${w.toFixed(5)},${s.toFixed(5)},${e.toFixed(5)},${nn.toFixed(5)}&fields=${f}&language=en-GB&timeValidityFilter=present`);
+  if (!j || !j.incidents) return null;
+  const out = [];
+  j.incidents.forEach(x => {
+    const kind = TT_INC[x.properties && x.properties.iconCategory]; if (!kind || !x.geometry) return;
+    const G = x.geometry.type === 'Point' ? [x.geometry.coordinates] : x.geometry.coordinates;
+    for (let gi = 0; gi < G.length; gi++){
+      const q = {lat:G[gi][1], lon:G[gi][0]};
+      for (let i = n.last; i <= i1; i += 2) if (hav(n.D[i], q) < 40){ out.push({id:x.properties.id || kind + q.lat.toFixed(4) + q.lon.toFixed(4), kind, at:n.cum[i], lat:q.lat, lon:q.lon}); return; }
+    }
+  });
+  return out.sort((x, y) => x.at - y.at);
+}
+var ttSaid = new Map();                          // اللي اتقال (حادثة/زحمة) ما يتكررش كل ٣ دقايق
+function ttOnce(id, ms){ const t = ttSaid.get(id); if (t && Date.now() - t < ms) return false; ttSaid.set(id, Date.now()); return true; }
+async function ttTick(){                           // بيتنادى من navUpdate؛ مرة كل ٣ دقايق بس
+  if (!nav || nav.free || !lastPos || !dest || !tkey() || ttBusy || Date.now() - ttLast < 180000) return;
+  const n = nav, here = n.cum[n.last], rem = n.total - here;
+  if (rem < 2000) return;
+  ttBusy = true; ttLast = Date.now();
+  try {
+    const R = n.D.slice(n.last), st = Math.ceil(R.length / 150);
+    const pts = R.filter((_, i) => i % st === 0 || i === R.length - 1).map(p => [p.lon, p.lat]); pts[0] = [lastPos.lon, lastPos.lat];
+    const [rs, inc] = await Promise.all([ttRoutes(lastPos, dest, pts), ttIncidents(n, here)]);
+    if (nav !== n) return;
+    (inc || []).forEach(x => {
+      const d = x.at - here; if (d < 150 || !ttOnce(x.id, 1800000)) return;
+      speak(TT_AR[x.kind] + ' ' + kmTxt(d));
+      if (x.kind === 'closed' && !blocks.some(b => hav(b, x) < 60)){ blocks.push({lat:x.lat, lon:x.lon, until:Date.now() + 3600e3, src:'tt'}); save(); drawMarks(); }
+    });
+    if (!rs || !rs.length) return;
+    const cur = rs[0];
+    if (cur.live) n.ttEta = Date.now() + cur.live * 1000;
+    const jam = cur.jams.find(s => s.delay >= 90);
+    let jd = 0;
+    if (jam){ for (let i = 1; i <= jam.i && i < cur.P.length; i++) jd += hav(cur.P[i-1], cur.P[i]);
+      const jp = cur.P[jam.i] || cur.P[0];
+      if (ttOnce('jam' + jp.lat.toFixed(3) + jp.lon.toFixed(3), 900000)) speak('زحمة ' + kmTxt(jd)); }
+    const better = rs.slice(1).filter(r => cur.live - r.live >= 180).sort((x, y) => x.live - y.live)[0];
+    if (!better || !ttOnce('alt', 600000)) return;
+    const r = await osrmVia(lastPos, better.P[Math.floor(better.P.length / 2)], dest);
+    if (!r || nav !== n) return;
+    r.tt = {live:better.live, delay:better.delay, free:better.free};
+    const steps = routeSteps(r), rr = {coords:r.geometry.coordinates, duration:r.duration, info:routeInfo(r), steps, via:viaOf(steps), tt:r.tt};
+    altCand = {i:0, r:rr, s:scoreRoute(rr, buildCtx())};
+    const m = Math.round((cur.live - better.live) / 60);
+    $('altYes').style.display = ''; $('alt').hidden = false;
+    $('alttxt').textContent = `${jam ? 'زحمة قدامك ' + kmTxt(jd) + '. ' : ''}في طريق أسرع بحوالي ${arab(m)} د${rr.via ? ' عن طريق ' + rr.via : ''}. تغيّر؟`;
+    speak(`في طريق أسرع بحوالي ${Math.min(30, m)} دقيقة. تغيّر؟`);
+  } finally { ttBusy = false; }
+}
+$('tkey').value = tkey();
+$('tkeySave').onclick = () => { try { localStorage.setItem('sekkati-tkey', $('tkey').value.trim()); } catch(e){} ttErr = 0; ttStatus();
+  if (tkey()) ttRoutes({lat:30.0444, lon:31.2357}, {lat:30.0626, lon:31.2497}).then(r => { if (r) ttStatus(); }); };
+$('tkeyClear').onclick = () => { try { localStorage.removeItem('sekkati-tkey'); } catch(e){} $('tkey').value = ''; ttErr = 0; ttStatus(); };
+ttStatus();
+
 /* اقتراح طريق بديل: نقارن الباقي من الطريق الحالي ببدائل من مكانك */
 let altCand = null;
 async function suggestAlt(force){
@@ -2030,7 +2179,69 @@ function onFix(p){
   if (navOn) navUpdate(p);
   else { const ll = [p.coords.longitude, p.coords.latitude]; if (mMe) mMe.setLngLat(ll); else mMe = addMk(mkEl('', 'me'), ll[0], ll[1]); try { map.easeTo({center:ll, duration:500}); } catch(e){} }
 }
-function recNative(on){ if (NATIVE && NP.Bubble && NP.Bubble.recState) NP.Bubble.recState({on}).catch(() => {}); }   // ما يسألش "أسجّل؟" وهو بيسجّل
+function recNative(on){ sensWeb(on); if (NATIVE && NP.Bubble && NP.Bubble.recState) NP.Bubble.recState({on, motion:on && load('sensor', true)}).catch(() => {}); }   // ما يسألش "أسجّل؟" وهو بيسجّل
+/* المطبات والطرق المكسرة من حساس الحركة وانت بتسجّل: خبطة رأسية = مطب/حفرة، واهتزاز مستمر = طريق مكسر.
+   بيتعلّم المكان بعد ما يتكرر في مرتين مختلفتين (بينهم ١٠ دقايق على الأقل)، عشان مسكة الموبايل ما تتحسبش.
+   في الأندرويد الحساس شغال من الـ Java (BubblePlugin.motion) وبيكمّل في الخلفية؛ في المتصفح devicemotion والشاشة مفتوحة بس. */
+var sensHits = load('senshits', []), rmsRun = [], sensG = null, sensSum = 0, sensN = 0, sensW = 0, sensPk = 0, sensL = null;
+function sensWeb(on){
+  if (NATIVE || !('DeviceMotionEvent' in window)) return;
+  if (sensL){ window.removeEventListener('devicemotion', sensL); sensL = null; }
+  if (!on || !load('sensor', true)) return;
+  sensG = null; sensSum = 0; sensN = 0; sensW = 0;
+  sensL = e => {
+    const a = e.accelerationIncludingGravity; if (!a || a.x == null) return;
+    const t = Date.now(), v3 = [a.x, a.y, a.z];
+    sensG = sensG ? sensG.map((g, i) => g * 0.95 + v3[i] * 0.05) : v3.slice();
+    const g = Math.hypot(...sensG); if (g < 5) return;
+    const v = (v3[0] * sensG[0] + v3[1] * sensG[1] + v3[2] * sensG[2]) / g - g;
+    sensSum += v * v; sensN++; if (!sensW) sensW = t;
+    if (t - sensW >= 2000){ onMotion({type:'rms', v:Math.sqrt(sensSum / sensN)}); sensSum = 0; sensN = 0; sensW = t; }
+    if (Math.abs(v) > 4 && t - sensPk > 800){ sensPk = t; onMotion({type:'peak', v:Math.abs(v)}); }
+  };
+  window.addEventListener('devicemotion', sensL);
+}
+function sensWhere(){                              // آخر موقع GPS + اللي اتمشى من ساعتها (لحد ثانيتين)
+  const b = pts[pts.length - 1], a = pts[pts.length - 2]; if (!b || Date.now() - b.t > 5000) return null;
+  let spd = b.v != null && !isNaN(b.v) ? b.v : 0, dir = null;
+  if (a && b.t > a.t){ if (!spd) spd = hav(a, b) / ((b.t - a.t) / 1000); if (hav(a, b) > 2) dir = brg(a, b); }
+  const dt = Math.min(2, (Date.now() - b.t) / 1000), d = spd * dt;
+  let p = {lat:b.lat, lon:b.lon};
+  if (dir != null && d > 1){ const r = Math.PI / 180; p = {lat:b.lat + d * Math.cos(dir * r) / 111320, lon:b.lon + d * Math.sin(dir * r) / (111320 * Math.cos(b.lat * r))}; }
+  return {p, kmh:spd * 3.6};
+}
+function onMotion(e){
+  if (watchId === null || !load('sensor', true)) return;
+  const w = sensWhere(); if (!w) return;
+  if (e.type === 'peak'){ if (w.kmh >= 15 && e.v >= 4.5 + w.kmh / 40) sensHit(w.p, 'bump'); return; }
+  if (w.kmh < 20){ rmsRun = []; return; }
+  rmsRun.push({v:e.v, p:w.p}); if (rmsRun.length > 3) rmsRun.shift();
+  if (rmsRun.length === 3 && rmsRun.every(x => x.v > 2.2)){ sensHit(rmsRun[1].p, 'badroad'); rmsRun = []; }
+}
+function sensHit(p, kind){
+  const now = Date.now(), R = kind === 'badroad' ? 60 : 30;
+  let h = sensHits.find(x => x.kind === kind && hav(x, p) < R);
+  if (!h) sensHits.push(h = {lat:+p.lat.toFixed(6), lon:+p.lon.toFixed(6), kind, n:1, t:now});
+  else if (now - h.t > 600000){
+    h.n++; h.t = now; h.lat = +((h.lat * (h.n - 1) + p.lat) / h.n).toFixed(6); h.lon = +((h.lon * (h.n - 1) + p.lon) / h.n).toFixed(6);
+    if (h.n >= 2 && !h.done){
+      h.done = 1;
+      const known = myPois.concat(osmPois).some(q => (q.kind === kind || (kind === 'bump' && q.kind === 'badroad')) && hav(q, h) < 40);
+      if (!known){ myPois.push({lat:h.lat, lon:h.lon, kind, src:'sensor'}); save(); drawMarks(); }
+    }
+  } else return;
+  if (sensHits.length > 3000) sensHits = sensHits.filter(x => x.done || now - x.t < 60 * 864e5).slice(-3000);
+  put('senshits', sensHits); sensStat();
+}
+function sensStat(){
+  const el = $('sensNote'); if (!el) return;
+  const b = myPois.filter(q => q.src === 'sensor' && q.kind === 'bump').length, r = myPois.filter(q => q.src === 'sensor' && q.kind === 'badroad').length, c = sensHits.filter(x => !x.done).length;
+  el.textContent = `اتعلّم لحد دلوقتي: ${arab(b)} مطب و${arab(r)} طريق مكسر` + (c ? ` · و${arab(c)} مستنيين يتأكدوا في مشوار تاني` : '');
+}
+if (NATIVE && NP.Bubble) NP.Bubble.addListener('motion', onMotion);
+$('sensor').checked = load('sensor', true);
+$('sensor').onchange = () => { put('sensor', $('sensor').checked); if (watchId !== null) recNative(true); };
+sensStat();
 async function startRec(){
   if (!NATIVE && !('geolocation' in navigator)){ $('msg').textContent = 'المتصفح ده مش بيدعم GPS.'; return; }
   $('msg').textContent = ''; pts = []; t0 = Date.now();
