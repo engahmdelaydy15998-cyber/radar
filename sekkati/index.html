@@ -267,7 +267,7 @@ body.mapfull #mapBig,body.nav #mapBack{display:none}
     <h2>رحلاتي <span id="cnt"></span></h2>
     <div id="list"></div>
     <div class="row"><button class="sec" id="exp">⬇️ نزّل نسخة احتياطية</button><button class="sec" id="impf">📂 ارجع نسخة من ملف</button></div>
-    <div class="row" style="margin-top:6px"><button class="sec" id="exp2">تصدير كنص</button><button class="sec" id="imp">استيراد من النص</button></div>
+    <div class="row" style="margin-top:6px"><button class="sec" id="exp2">تصدير كنص</button><button class="sec" id="expc">📤 رحلاتي لـ Claude</button><button class="sec" id="imp">استيراد من النص</button></div>
     <input id="iof" type="file" accept="application/json" hidden>
     <textarea id="io" hidden style="margin-top:8px;min-height:90px;direction:ltr;font-size:12px" placeholder="الصق بيانات التصدير هنا واضغط استيراد."></textarea>
   </div>
@@ -2554,6 +2554,31 @@ $('iof').onchange = () => {
 $('exp2').onclick = () => {
   const io = $('io'), txt = JSON.stringify(backupData()); io.hidden = false; io.value = txt; io.select();
   const ok = () => { $('exp2').textContent = '✔ اتنسخ، الصقه في واتساب أو الملاحظات'; setTimeout(() => $('exp2').textContent = 'تصدير كنص', 4000); };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(ok, () => { try { if (document.execCommand('copy')) ok(); } catch(e){} });
+  else try { if (document.execCommand('copy')) ok(); } catch(e){}
+};
+/* 📤 رحلاتي لـ Claude: نص قصير (نقطة كل ٨ ثواني، فروق بس) يتنسخ ويتلصق في الشات من غير ملفات.
+   الشكل: SKT1 وبعدها سطر لكل رحلة: البداية بالثواني|الاسم|dt,dlat,dlon;... (الإحداثيات × ١٠٠٠٠٠). بيتفك بـ tools/sekkati_trips_decode.py */
+function tripsCompact(){
+  const out = ['SKT1'];
+  trips.forEach(t => {
+    const P = unpack(t.pts).filter(p => !p.acc || p.acc <= 50); if (P.length < 2) return;
+    let pt = Math.round(P[0].t / 1000), la = Math.round(P[0].lat * 1e5), lo = Math.round(P[0].lon * 1e5), last = null;
+    const seg = [[0, la, lo].join(',')];
+    P.forEach((p, i) => {
+      if (!i) { last = p; return; }
+      const dt = (p.t - last.t) / 1000; if (dt < 8 && i < P.length - 1) return;
+      if (dt > 0 && hav(last, p) / dt > 55) return;             // قفزة GPS
+      const T = Math.round(p.t / 1000), A = Math.round(p.lat * 1e5), O = Math.round(p.lon * 1e5);
+      seg.push([T - pt, A - la, O - lo].join(',')); pt = T; la = A; lo = O; last = p;
+    });
+    out.push(Math.round(P[0].t / 1000) + '|' + String(t.name || '').replace(/[|\n]/g, ' ') + '|' + seg.join(';'));
+  });
+  return out.join('\n');
+}
+$('expc').onclick = () => {
+  const io = $('io'), txt = tripsCompact(); io.hidden = false; io.value = txt; io.select();
+  const ok = () => { $('expc').textContent = '✔ اتنسخ (' + arab(Math.round(txt.length / 1000)) + ' ألف حرف)، الصقه في شات Claude'; setTimeout(() => $('expc').textContent = '📤 رحلاتي لـ Claude', 6000); };
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(ok, () => { try { if (document.execCommand('copy')) ok(); } catch(e){} });
   else try { if (document.execCommand('copy')) ok(); } catch(e){}
 };
