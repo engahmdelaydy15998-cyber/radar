@@ -1,7 +1,150 @@
 {
- "updated": "2026-11-28T23:38:41Z",
+ "updated": "2026-11-29T07:21:00Z",
  "demo": false,
  "items": [
+  {
+   "id": "yt-jANWHIfoXFE",
+   "cat": "agents",
+   "src": "YouTube",
+   "ts": "2026-11-29T05:59:45Z",
+   "t": "Bonsai 2.5 27B IS INSANE! Opus Level BUT ONLY 6GB & That Runs on ONE GPU! (Fully Tested)",
+   "s": "👉 Try SerpApi for free with 250 search credits: https://serpapi.com/worldofainov26 The first 50 viewers to sign up through my link will receive an ad…",
+   "tags": [
+    "WorldofAI"
+   ],
+   "url": "https://www.youtube.com/watch?v=jANWHIfoXFE",
+   "ta": "بونساي 2.5 27B مجنون! مستوى Opus ولكن فقط 6 جيجابايت ويعمل على وحدة معالجة رسومات واحدة! (تم اختباره بالكامل)",
+   "sa": "👉 جرّب SerpApi مجانًا مع 250 رصيد بحث: https://serpapi.com/worldofainov26 سيحصل أول 50 مشاهدًا يقومون بالتسجيل من خلال الرابط الخاص بي على إعلان...",
+   "h": "موديل Bonsai الجديد بقوة جبارة وكارت شاشة صغير",
+   "x": "موديل ذكاء اصطناعي قوي جداً بيشتغل على GPU واحدة وبإمكانيات مذهلة لمشاريعك الهندسية.",
+   "tg": [
+    "AI",
+    "GPU",
+    "Bonsai"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "yt-IsWEWB-Ownk",
+   "cat": "long",
+   "src": "YouTube",
+   "ts": "2026-11-29T05:27:58Z",
+   "t": "Watch My AI Software Factory Ship Your Ideas LIVE",
+   "s": "My AI software factory takes an idea all the way from a rough request to working software running live, planning it, breaking it into pieces, buildin…",
+   "tags": [
+    "Cole Medin"
+   ],
+   "url": "https://www.youtube.com/watch?v=IsWEWB-Ownk",
+   "ta": "شاهد My AI Software Factory وهو ينقل أفكارك مباشرةً",
+   "sa": "يأخذ مصنع برمجيات الذكاء الاصطناعي الخاص بي فكرة على طول الطريق بدءًا من الطلب التقريبي وحتى تشغيل البرامج بشكل مباشر، والتخطيط لها، وتقسيمها إلى أجزاء، وبناءها...",
+   "h": "مصنع برمجيات AI يحول فكرتك لسوفتوير شغّال",
+   "x": "تابع ازاي تقدر تستخدم الـ AI agents عشان تبني السوفتوير والكود خطوة بخطوة Live.",
+   "tg": [
+    "AI",
+    "Software",
+    "Agents"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "hn-50685105",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T04:52:21Z",
+   "t": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+   "s": "21 نقطة، 5 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://github.com/petabyt/clanker-rkqemu",
+   "url2": "https://news.ycombinator.com/item?id=50685105",
+   "ta": "إظهار محاكي HN: RK3588 QEMU الذي يقوم بتشغيل صور Armbian غير المعدلة",
+   "h": "محاكي RK3588 لتشغيل صور Armbian بكل سهولة",
+   "x": "محاكي QEMU لتشغيل صور Armbian بدون تعديل على هاردوير RK3588.",
+   "tg": [
+    "QEMU",
+    "Armbian",
+    "Linux"
+   ],
+   "tp": "oss"
+  },
+  {
+   "id": "hn-50685061",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T04:43:45Z",
+   "t": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+   "s": "15 نقطة، 16 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://news.ycombinator.com/item?id=50685061",
+   "url2": "",
+   "ta": "أخبر HN: لا تستخدم الذكاء الاصطناعي لكتابة تعليقاتك وإلا سيتم قتلهم تلقائيًا"
+  },
+  {
+   "id": "gn-egmofarchitectureforgenerativemofcrystals",
+   "cat": "arch",
+   "src": "CASRAI",
+   "ts": "2026-11-29T03:08:06Z",
+   "t": "EGMOF Architecture for Generative MOF Crystals",
+   "s": "",
+   "tags": [
+    "AI + AEC"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGJUSmo5MFRZdTNfeGx6WUQ2cVlHMWU2Vkl0TWRocGxDSm53c2UxUElzXzhDSXpqQzBWZXRRWDVEVzJhMk9UNGdmTmRNNlk5c3JwVnlxRkMtVnB4bkV4ZkQ5dFRwQzZlYnV3WjZ4RE1yZXpBSEJ2X3N6RGM1d21jRWhTV1BTb1JobFVTWC1YRkJzYl94UUVTWFdaZnRFQUFQcHRjYjRB?oc=5",
+   "ta": "بنية EGMOF لبلورات MOF التوليدية"
+  },
+  {
+   "id": "hn-50684534",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T02:49:46Z",
+   "t": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+   "s": "23 نقطة، 7 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+   "url2": "https://news.ycombinator.com/item?id=50684534",
+   "ta": "يقوم عشاق الذكاء الاصطناعي بحذف Linux لنظام تشغيل يبلغ سعته 24 كيلو بايت ويتم تشغيله خلال 74 مللي ثانية",
+   "h": "نظام تشغيل خارق بحجم 24KB وبدون لينكس",
+   "x": "الاستغناء عن لينكس لصالح نظام تشغيل خفيف جداً بحجم 24KB وسريع في الإقلاع.",
+   "tg": [
+    "OS",
+    "Linux",
+    "Boot"
+   ],
+   "tp": "oss"
+  },
+  {
+   "id": "hn-50683945",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T01:10:45Z",
+   "t": "Cryptography Incident Review Group",
+   "s": "55 نقطة، 20 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://cirg.org/",
+   "url2": "https://news.ycombinator.com/item?id=50683945",
+   "ta": "مجموعة مراجعة حوادث التشفير"
+  },
+  {
+   "id": "hn-50683483",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-28T23:57:58Z",
+   "t": "Patients sue surgeons over 'smart' knees implanted without consent",
+   "s": "49 نقطة، 13 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.beckersspine.com/orthopedic/2-patients-sue-surgeons-over-smart-knees-implanted-without-consent/",
+   "url2": "https://news.ycombinator.com/item?id=50683483",
+   "ta": "مرضى يقاضون الجراحين بسبب ركبهم \"الذكية\" المزروعة دون موافقتهم"
+  },
   {
    "id": "gn-4jobsihandtoclaudecodethathavenothingtodowithwritingsoftware",
    "cat": "agents",
@@ -41,6 +184,33 @@
     "AI"
    ],
    "tp": "news"
+  },
+  {
+   "id": "hn-50682432",
+   "cat": "agents",
+   "src": "Hacker News",
+   "ts": "2026-11-28T21:47:13Z",
+   "t": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+   "s": "48 نقطة، 20 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://trost.co/venndetta/",
+   "url2": "https://news.ycombinator.com/item?id=50682432",
+   "ta": "عرض HN: Venndetta، ألغاز مخطط Venn اليومية حول بيانات العالم الحقيقي"
+  },
+  {
+   "id": "hn-50682381",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-28T21:41:36Z",
+   "t": "The importance of understanding what the fuck is going on",
+   "s": "308 نقطة، 185 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://blog.jsbarretto.com/post/understanding",
+   "url2": "https://news.ycombinator.com/item?id=50682381"
   },
   {
    "id": "hn-50682132",
@@ -118,6 +288,19 @@
    "url": "https://www.theguardian.com/us-news/2026/nov/27/jared-kushner-interview-peril-putin-corporate-rival",
    "url2": "https://news.ycombinator.com/item?id=50681860",
    "ta": "تكشف مقابلة جاريد كوشنر عن تحيز ساذج في التعامل مع عدوان بوتين"
+  },
+  {
+   "id": "hn-50681776",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-28T20:36:31Z",
+   "t": "Patient lawsuit alleges smart knee tracking implant installed without consent",
+   "s": "16 نقطة، 1 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://consumerrights.wiki/w/Persona_IQ_smart_knee_implant_consent_lawsuits",
+   "url2": "https://news.ycombinator.com/item?id=50681776"
   },
   {
    "id": "hn-50681616",
@@ -203,6 +386,18 @@
    "tp": "agents"
   },
   {
+   "id": "gh-1475783446",
+   "cat": "arch",
+   "src": "GitHub",
+   "ts": "2026-11-28T16:36:55Z",
+   "t": "RamirezVadim18/grass-valley-edius-11-pro: Grass Valley Edius 11 Pro for Windows 10/11. Edits multicam footage in real time, mixes f…",
+   "s": "35 نجمة، لغة Rust",
+   "tags": [
+    "أداة مفتوحة المصدر"
+   ],
+   "url": "https://github.com/RamirezVadim18/grass-valley-edius-11-pro"
+  },
+  {
    "id": "gh-1475774477",
    "cat": "arch",
    "src": "GitHub",
@@ -235,7 +430,15 @@
    ],
    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
    "url2": "https://news.ycombinator.com/item?id=50678901",
-   "ta": "إن الحط من قدرات النموذج بصمت يعد بمثابة تخريب"
+   "ta": "إن الحط من قدرات النموذج بصمت يعد بمثابة تخريب",
+   "h": "تقليل كفاءة نماذج الذكاء الاصطناعي سرا تخريب",
+   "x": "تخفيض قدرات الـ Models بشكل صامت يؤثر سلبا على تطبيقات الكود والـ AI agents.",
+   "tg": [
+    "AI",
+    "Sabotage",
+    "Models"
+   ],
+   "tp": "news"
   },
   {
    "id": "hn-50678273",
@@ -270,7 +473,15 @@
    ],
    "url": "https://www.youtube.com/watch?v=a0yvIwUbiBY",
    "ta": "تعلم Reactjs #37 - تغيير الأنماط بناءً على الحالة",
-   "sa": "تغيير الأنماط بناءً على دروس الحالة والواجبات: https://elzero.org/courses/reactjs الدورة النصية: https://elzero.org/text-courses/reactjs"
+   "sa": "تغيير الأنماط بناءً على دروس الحالة والواجبات: https://elzero.org/courses/reactjs الدورة النصية: https://elzero.org/text-courses/reactjs",
+   "h": "درس جديد في ReactJS لتغيير التصميم حسب الـ State",
+   "x": "مفيد لو بتطور واجهات ويب لأدوات هندسية أو برمجيات مخصصة للـ BIM.",
+   "tg": [
+    "ReactJS",
+    "Frontend",
+    "Web"
+   ],
+   "tp": "courses"
   },
   {
    "id": "hn-50677822",
@@ -570,7 +781,15 @@
     "مدونة"
    ],
    "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-   "ta": "مخططات مجموعة البيانات 0.1a0"
+   "ta": "مخططات مجموعة البيانات 0.1a0",
+   "h": "إضافة datasette-charts-pie لعرض البيانات",
+   "x": "أداة سريعة لتمثيل بيانات مشاريعك وهندستك في رسوم بيانية دائرية بسهولة.",
+   "tg": [
+    "Datasette",
+    "Python",
+    "Data"
+   ],
+   "tp": "addins"
   },
   {
    "id": "hn-50675069",
@@ -843,7 +1062,14 @@
    ],
    "url": "https://www.youtube.com/watch?v=3tZ0L758Fl8",
    "ta": "تعلم Reactjs #36 - تبديل وصف الدورة التدريبية مع الحالة",
-   "sa": "تبديل وصف الدورة التدريبية مع دروس الحالة والواجبات: https://elzero.org/courses/reactjs الدورة النصية: https://elzero.org/text-courses/reactjs"
+   "sa": "تبديل وصف الدورة التدريبية مع دروس الحالة والواجبات: https://elzero.org/courses/reactjs الدورة النصية: https://elzero.org/text-courses/reactjs",
+   "h": "درس جديد في كورس Reactjs: التحكم في الـ State",
+   "x": "شرح عملي لتغيير حالة وصف الكورس باستخدام الـ State وتطبيقاتها في الواجهات.",
+   "tg": [
+    "React",
+    "Frontend"
+   ],
+   "tp": "courses"
   },
   {
    "id": "hn-50671651",
@@ -1042,6 +1268,26 @@
    "url": "https://www.pbs.org/newshour/nation/nvidia-ceos-comeback-fuels-debate-over-misogyny-and-impunity-for-the-rich-and-powerful",
    "url2": "https://news.ycombinator.com/item?id=50668828",
    "ta": "تثير عودة الرئيس التنفيذي لشركة Nvidia الجدل حول كراهية النساء أو الإفلات من العقاب للأثرياء والأقوياء"
+  },
+  {
+   "id": "gn-solanaputsanaicodingagentinsideitsbrowserbasedplayground",
+   "cat": "agents",
+   "src": "BigGo Finance",
+   "ts": "2026-11-27T16:35:00Z",
+   "t": "Solana puts an AI coding agent inside its browser-based Playground",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50TGxpREszTlYzSDR6VFhmR05VcHVCYy1rV0dsWHRnLXpqMWotX01lOWxmZ0pxZC1ld3ZsT1gyQnF0WHZoaFhmQXIzb1N3andhUVhFLVNkSE9DdU9yU01ZeEdMLWJQQ251aEV1Ym8xMk9kSW9KN0E?oc=5",
+   "h": "أجنت برمجة ذكي داخل متصفح Solana Playground",
+   "x": "دمج coding agent داخل بيئة التطوير لتسهيل كتابة الكود واختباره مباشرة.",
+   "tg": [
+    "AI",
+    "Agents",
+    "Solana"
+   ],
+   "tp": "agents"
   },
   {
    "id": "gh-1474658681",
@@ -1592,6 +1838,18 @@
    "tp": "agents"
   },
   {
+   "id": "gh-1473769186",
+   "cat": "code",
+   "src": "GitHub",
+   "ts": "2026-11-26T23:24:29Z",
+   "t": "Ndarrr07/pro-llm-api-hub: Pro LLM API Hub: Structured Dataset of Large Language Model Interfaces",
+   "s": "211 نجمة، لغة HTML",
+   "tags": [
+    "مشروع جديد"
+   ],
+   "url": "https://github.com/Ndarrr07/pro-llm-api-hub"
+  },
+  {
    "id": "gn-isclaudecodefreefreewaystouseitin2026",
    "cat": "agents",
    "src": "Fello AI",
@@ -1610,6 +1868,18 @@
     "Coding"
    ],
    "tp": "agents"
+  },
+  {
+   "id": "gh-1473746908",
+   "cat": "code",
+   "src": "GitHub",
+   "ts": "2026-11-26T22:49:29Z",
+   "t": "titisseptian-SS/omniroute-explorer: OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
+   "s": "212 نجمة، لغة HTML",
+   "tags": [
+    "مشروع جديد"
+   ],
+   "url": "https://github.com/titisseptian-SS/omniroute-explorer"
   },
   {
    "id": "yt-jHnQycWHW-s",
@@ -1947,6 +2217,18 @@
     "Career"
    ],
    "tp": "news"
+  },
+  {
+   "id": "gh-1473475459",
+   "cat": "agents",
+   "src": "GitHub",
+   "ts": "2026-11-26T17:28:47Z",
+   "t": "sol1560/Captae: Local media downloader and library for macOS, Windows and Linux, with a browser extension…",
+   "s": "849 نجمة، لغة Rust",
+   "tags": [
+    "MCP"
+   ],
+   "url": "https://github.com/sol1560/Captae"
   },
   {
    "id": "hn-50657392",
@@ -5467,6 +5749,18 @@
    "ta": "عرض HN: Synth Patch Hero"
   },
   {
+   "id": "gh-1469563197",
+   "cat": "code",
+   "src": "GitHub",
+   "ts": "2026-11-24T02:39:01Z",
+   "t": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning: Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recording…",
+   "s": "260 نجمة، لغة Python",
+   "tags": [
+    "مشروع جديد"
+   ],
+   "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning"
+  },
+  {
    "id": "hn-50622809",
    "cat": "arch",
    "src": "Hacker News",
@@ -5749,352 +6043,6 @@
    ],
    "tp": "oss",
    "ta": "إصدار ألفا الأول من Ladybird"
-  },
-  {
-   "id": "hn-50619630",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-11-23T21:30:41Z",
-   "t": "Shirudo: OpenAI and Cisco's open-source runtime for shielding unpatched Linux",
-   "s": "83 نقطة، 25 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://openai.com/index/introducing-shirudo/",
-   "url2": "https://news.ycombinator.com/item?id=50619630",
-   "h": "Shirudo: حماية أنظمة Linux من الثغرات بذكاء",
-   "x": "مشروع Open Source من OpenAI و Cisco لحماية الـ Runtime وتأمين الأنظمة غير المحدثة ضد الثغرات.",
-   "tg": [
-    "Security",
-    "Linux",
-    "OpenSource"
-   ],
-   "tp": "oss",
-   "ta": "Shirudo: وقت تشغيل OpenAI وCisco مفتوح المصدر لحماية Linux غير المصحّح"
-  },
-  {
-   "id": "gn-structureddesignoperationsexpandarchitecturalattributedivers",
-   "cat": "arch",
-   "src": "Bioengineer.org",
-   "ts": "2026-11-23T21:24:30Z",
-   "t": "Structured Design Operations Expand Architectural Attribute Diversity in Artificial Intelligence Models",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS3JEQ3d6ZDJZZG45a0lVYXVCcHVkUzNNeU9Ic09POVlPZnU4dTdZM2VlODFQNU5tU0R1SU9Bb0wzYzRyanpGbExPNldwbXh3QUlPYjFCUEVGZXgwUGl3M2NTNE15RUUtUjF6OW1EQUJxR2tBQWYtUEZWRTNzS0l5NDB1VnRpV0kxb19uQzY1QVFGcnF0ZE5JQ1JGVFBKd3UtYm44MEV1S19MeVJEMDdUdlFtcGw1TlhaeEZBODJJckR1N1hqR0M4?oc=5",
-   "h": "الذكاء الاصطناعي وتنوع التصميم المعماري",
-   "x": "دراسة توضح كيف يمكن لعمليات التصميم المهيكلة تحسين مخرجات الـ AI في المشاريع المعمارية.",
-   "tg": [
-    "AI",
-    "Architecture",
-    "Design"
-   ],
-   "tp": "arch",
-   "ta": "تعمل عمليات التصميم المنظم على توسيع تنوع السمات المعمارية في نماذج الذكاء الاصطناعي"
-  },
-  {
-   "id": "yt-u1ozwejEwBo",
-   "cat": "reels",
-   "src": "YouTube",
-   "ts": "2026-11-23T21:09:34Z",
-   "t": "Believe it or not, this ISN’T AI",
-   "s": "I've never seen a robot look THIS realistic before... #AI #futuretech",
-   "tags": [
-    "Matt Wolfe"
-   ],
-   "url": "https://www.youtube.com/shorts/u1ozwejEwBo",
-   "h": "روبوت واقعي جداً بدون ذكاء اصطناعي",
-   "x": "استعراض لهندسة ميكانيكية متطورة تتفوق في الواقعية على الكثير من نماذج الـ AI الحالية.",
-   "tg": [
-    "Robotics",
-    "Engineering"
-   ],
-   "tp": "news",
-   "ta": "صدق أو لا تصدق، هذا ليس الذكاء الاصطناعي",
-   "sa": "لم أرى روبوتًا يبدو بهذه الواقعية من قبل... #AI #futuretech"
-  },
-  {
-   "id": "yt-0wr3zk5gPRM",
-   "cat": "reels",
-   "src": "YouTube",
-   "ts": "2026-11-23T20:52:13Z",
-   "t": "The Complete LangChain Ecosystem Explained",
-   "s": "LangChain shipped in October 2022 as an open-source project for chaining prompts and PDFs, and it now covers the whole agent development lifecycle. L…",
-   "tags": [
-    "LangChain"
-   ],
-   "url": "https://www.youtube.com/shorts/0wr3zk5gPRM",
-   "h": "دليلك الشامل لمنظومة LangChain",
-   "x": "شرح كامل لدورة حياة الـ agents وكيفية بناء تطبيقات ذكية متكاملة باستخدام LangChain.",
-   "tg": [
-    "LangChain",
-    "Agents",
-    "LLM"
-   ],
-   "tp": "agents",
-   "ta": "شرح النظام البيئي LangChain الكامل",
-   "sa": "تم شحن LangChain في أكتوبر 2022 كمشروع مفتوح المصدر لتسلسل المطالبات وملفات PDF، وهو يغطي الآن دورة حياة تطوير الوكيل بالكامل. ل…"
-  },
-  {
-   "id": "hn-50619073",
-   "cat": "agents",
-   "src": "Hacker News",
-   "ts": "2026-11-23T20:50:20Z",
-   "t": "The undocumented 249-file limit for Googlebot rendering",
-   "s": "40 نقطة، 16 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.fullstackoptimization.com/a/googlebot-249-file-rendering-limit",
-   "url2": "https://news.ycombinator.com/item?id=50619073",
-   "ta": "الحد غير الموثق لعرض Googlebot هو 249 ملفًا"
-  },
-  {
-   "id": "hn-50618513",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-11-23T20:14:18Z",
-   "t": "Claude Ship",
-   "s": "86 نقطة، 32 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://claude.com/resources/articles/introducing-claude-ship",
-   "url2": "https://news.ycombinator.com/item?id=50618513",
-   "ta": "كلود شيب",
-   "h": "Claude Ship: أداة جديدة لتطوير البرمجيات",
-   "x": "أداة جديدة تساعدك في إدارة مشاريع الكود وتطويرها بشكل أسرع باستخدام قدرات Claude.",
-   "tg": [
-    "Claude",
-    "AI",
-    "Development"
-   ],
-   "tp": "agents"
-  },
-  {
-   "id": "yt-w-ltt0Np2cY",
-   "cat": "reels",
-   "src": "YouTube",
-   "ts": "2026-11-23T20:03:11Z",
-   "t": "Investigating Linux Vulnerabilities with GPT-6 Cyber",
-   "s": "AI can help security teams move faster from finding vulnerabilities to getting fixes into the software people rely on. In one run, GPT-6 Cyber helped…",
-   "tags": [
-    "OpenAI"
-   ],
-   "url": "https://www.youtube.com/shorts/w-ltt0Np2cY",
-   "h": "تأمين البرمجيات باستخدام GPT-6 Cyber",
-   "x": "كيف يساعد الـ AI في اكتشاف الثغرات الأمنية في أنظمة Linux وتسريع عملية الإصلاح.",
-   "tg": [
-    "Cybersecurity",
-    "AI"
-   ],
-   "tp": "news",
-   "ta": "التحقيق في ثغرات Linux باستخدام GPT-6 Cyber",
-   "sa": "يمكن أن يساعد الذكاء الاصطناعي فرق الأمان على التحرك بشكل أسرع من العثور على الثغرات الأمنية إلى الحصول على إصلاحات في البرامج التي يعتمد عليها الأشخاص. في جولة واحدة، ساعد GPT-6 Cyber..."
-  },
-  {
-   "id": "yt-MpsO8Ds8uyo",
-   "cat": "co",
-   "src": "YouTube",
-   "ts": "2026-11-23T20:02:15Z",
-   "t": "Investigating Linux Vulnerabilities with GPT-6 Cyber",
-   "s": "AI can help security teams move faster from finding vulnerabilities to getting fixes into the software people rely on. In one run, GPT-6 Cyber helped…",
-   "tags": [
-    "OpenAI"
-   ],
-   "url": "https://www.youtube.com/watch?v=MpsO8Ds8uyo",
-   "ta": "التحقيق في ثغرات Linux باستخدام GPT-6 Cyber",
-   "sa": "يمكن أن يساعد الذكاء الاصطناعي فرق الأمان على التحرك بشكل أسرع من العثور على الثغرات الأمنية إلى الحصول على إصلاحات في البرامج التي يعتمد عليها الأشخاص. في جولة واحدة، ساعد GPT-6 Cyber...",
-   "h": "الذكاء الاصطناعي في كشف ثغرات Linux",
-   "x": "استكشاف كيف يمكن للـ AI تسريع عملية اكتشاف وإصلاح الثغرات الأمنية في أنظمة التشغيل.",
-   "tg": [
-    "Security",
-    "Linux",
-    "AI"
-   ],
-   "tp": "news"
-  },
-  {
-   "id": "gn-ollamaclitutoriallearnhowtouseollamaintheterminal",
-   "cat": "agents",
-   "src": "Hostinger",
-   "ts": "2026-11-23T19:49:05Z",
-   "t": "Ollama CLI tutorial: Learn how to use Ollama in the terminal",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtOVE5OURGaVpZZjFsRElMN2k4SUQtV0VZVUVGdzF0NHZrYjZ4bFZseG51Zmt5UXlIWnNFNThQbjV6c3RBRlJkVTcwOWpwV3laNHRLVWR0b1VMYXA0aDFDRE40bmxTVjV1ZGV3?oc=5",
-   "h": "شرح استخدام Ollama عبر الـ Terminal",
-   "x": "تعلم كيفية تشغيل نماذج الـ LLMs محلياً على جهازك باستخدام Ollama لتعزيز سير عملك.",
-   "tg": [
-    "Ollama",
-    "LLM",
-    "CLI"
-   ],
-   "tp": "agents",
-   "ta": "البرنامج التعليمي لـ Ollama CLI: تعرف على كيفية استخدام Ollama في الوحدة الطرفية"
-  },
-  {
-   "id": "yt-jP9yjEDlc4k",
-   "cat": "long",
-   "src": "YouTube",
-   "ts": "2026-11-23T19:14:30Z",
-   "t": "Opus just lost to the last company you'd expect...",
-   "s": "Railway is the smoothest way to deploy software: https://railway.com/?referralCode=fireship Google just dropped Gemini 4 Neon, a mid tier model that…",
-   "tags": [
-    "Fireship"
-   ],
-   "url": "https://www.youtube.com/watch?v=jP9yjEDlc4k",
-   "h": "مفاجأة في أداء نماذج الـ AI",
-   "x": "تحليل لأداء Gemini 4 Neon وكيف تنافس النماذج المتوسطة في كفاءة الأداء.",
-   "tg": [
-    "AI",
-    "LLM"
-   ],
-   "tp": "news",
-   "ta": "لقد خسرت Opus أمام آخر شركة تتوقعها...",
-   "sa": "السكك الحديدية هي الطريقة الأسهل لنشر البرامج: https://railway.com/?referralCode=fireship قامت Google للتو بإسقاط Gemini 4 Neon، وهو نموذج من الطبقة المتوسطة..."
-  },
-  {
-   "id": "gh-1469172784",
-   "cat": "agents",
-   "src": "GitHub",
-   "ts": "2026-11-23T18:46:31Z",
-   "t": "duzhenxun/pop-agent: PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a c…",
-   "s": "146 نجمة، لغة TypeScript",
-   "tags": [
-    "جديد كلياً"
-   ],
-   "url": "https://github.com/duzhenxun/pop-agent",
-   "ta": "duzhenxun/pop-agent: واجهة مستخدم الويب المحلية لـ PopAgent لوكلاء البرمجة لديك: شاهد تدفق الاستدلال، مقطوعًا باستخدام c..."
-  },
-  {
-   "id": "yt-fMA3UavzbLo",
-   "cat": "reels",
-   "src": "YouTube",
-   "ts": "2026-11-23T18:25:57Z",
-   "t": "Who's Your Agent Acting For? Managed Deep Agents in Under 65 Seconds",
-   "s": "Victor Moreira, Product Manager at LangChain, explains how Managed Deep Agents lets you define an agent's access control by the channel it is called…",
-   "tags": [
-    "LangChain"
-   ],
-   "url": "https://www.youtube.com/shorts/fMA3UavzbLo",
-   "h": "التحكم في صلاحيات الـ Managed Deep Agents",
-   "x": "كيفية إدارة صلاحيات الـ agents والتحكم في وصولها للبيانات عبر قنوات التواصل.",
-   "tg": [
-    "Agents",
-    "LangChain"
-   ],
-   "tp": "agents",
-   "ta": "من هو وكيل أعمالك؟ إدارة الوكلاء العميقين في أقل من 65 ثانية",
-   "sa": "يشرح فيكتور موريرا، مدير المنتج في LangChain، كيف تتيح لك Managed Deep Agents تحديد التحكم في وصول الوكيل من خلال القناة التي يطلق عليها..."
-  },
-  {
-   "id": "yt-emId9_O2sU8",
-   "cat": "co",
-   "src": "YouTube",
-   "ts": "2026-11-23T18:17:47Z",
-   "t": "We Open Sourced Our Design Brain",
-   "s": "Content Studio is the design agent LangChain runs in Slack, and it's now open source. It has made over 3,000 assets for us, including work for some o…",
-   "tags": [
-    "LangChain"
-   ],
-   "url": "https://www.youtube.com/watch?v=emId9_O2sU8",
-   "ta": "نحن نفتح المصدر لعقلنا التصميمي",
-   "sa": "Content Studio هو وكيل التصميم الذي يديره LangChain في Slack، وهو الآن مفتوح المصدر. لقد صنعت لنا أكثر من 3000 أصل، بما في ذلك العمل لبعض ...",
-   "h": "إطلاق Content Studio كـ Open Source",
-   "x": "الآن يمكنك استخدام وتطوير الـ design agent الخاص بـ LangChain الذي أنتج آلاف التصاميم.",
-   "tg": [
-    "OpenSource",
-    "Design",
-    "Agents"
-   ],
-   "tp": "oss"
-  },
-  {
-   "id": "yt-YCvKoOE0X1w",
-   "cat": "agents",
-   "src": "YouTube",
-   "ts": "2026-11-23T18:08:32Z",
-   "t": "Can AI Predict the Unpredictable? (the black swan event)",
-   "s": "Can AI Predict the Unpredictable? (the black swan event) Get early access: https://www.siktintelligence.com/ 🐦‍⬛ Tomorrow’s headlines, before they ha…",
-   "tags": [
-    "All About AI"
-   ],
-   "url": "https://www.youtube.com/watch?v=YCvKoOE0X1w",
-   "ta": "هل يستطيع الذكاء الاصطناعي التنبؤ بما لا يمكن التنبؤ به؟ (حدث البجعة السوداء)",
-   "sa": "هل يستطيع الذكاء الاصطناعي التنبؤ بما لا يمكن التنبؤ به؟ (حدث البجعة السوداء) احصل على وصول مبكر: https://www.siktintelligence.com/ 🐦‍⬛ عناوين الغد، قبل أن تنتهي...",
-   "h": "هل يمكن للذكاء الاصطناعي توقع الأحداث غير المتوقعة؟",
-   "x": "استكشاف قدرة الـ AI على التنبؤ بـ Black Swan events وتأثير ذلك على اتخاذ القرارات في المشاريع.",
-   "tg": [
-    "AI",
-    "Prediction"
-   ],
-   "tp": "agents"
-  },
-  {
-   "id": "gh-1469122603",
-   "cat": "arch",
-   "src": "GitHub",
-   "ts": "2026-11-23T17:59:18Z",
-   "t": "Stephanez58/rhino-8-sr14-grasshopper-vray-7-activator: Rhinoceros 8 (Rhino 8 SR14) + Grasshopper + Chaos V-Ray 7 Offline License Generator: nati…",
-   "s": "152 نجمة، لغة C#",
-   "tags": [
-    "أداة مفتوحة المصدر"
-   ],
-   "url": "https://github.com/Stephanez58/rhino-8-sr14-grasshopper-vray-7-activator",
-   "ta": "Stephanez58/rhino-8-sr14-grasshopper-vray-7-activator: Rhinoceros 8 (Rhino 8 SR14) + Grasshopper + Chaos V-Ray 7 منشئ الترخيص غير المتصل بالإنترنت: nati...",
-   "h": "أدوات تفعيل Rhino 8 و Grasshopper",
-   "x": "مستودع مفتوح المصدر يوفر مولد تراخيص لـ Rhino 8 و V-Ray 7، مفيد للمطورين المهتمين بهندسة البرمجيات.",
-   "tg": [
-    "Rhino",
-    "Grasshopper",
-    "OSS"
-   ],
-   "tp": "arch"
-  },
-  {
-   "id": "gh-1469122529",
-   "cat": "arch",
-   "src": "GitHub",
-   "ts": "2026-11-23T17:59:14Z",
-   "t": "doriskaya7559/autodesk-autocad-revit-2026-activator: Autodesk AutoCAD 2026 & Revit 2026 Complete AEC Toolset Offline License Activator: native…",
-   "s": "155 نجمة، لغة C#",
-   "tags": [
-    "أداة مفتوحة المصدر"
-   ],
-   "url": "https://github.com/doriskaya7559/autodesk-autocad-revit-2026-activator",
-   "ta": "doriskaya7559/autodesk-autocad-revit-2026-activator: Autodesk AutoCAD 2026 & Revit 2026 Complete AEC Toolset Offline License Activator: أصلي...",
-   "h": "أدوات تفعيل Revit 2026",
-   "x": "مشروع على GitHub يوفر أدوات تفعيل لـ Revit 2026، قد يهم المهتمين بالـ AEC Toolset وتطوير الـ Addins.",
-   "tg": [
-    "Revit",
-    "AEC"
-   ],
-   "tp": "arch"
-  },
-  {
-   "id": "gn-beyondcadandbimhowsynapsisrethinkingarchitecturaldesignwitha",
-   "cat": "arch",
-   "src": "Parametric Architecture",
-   "ts": "2026-11-23T16:03:47Z",
-   "t": "Beyond CAD and BIM: How Synaps Is Rethinking Architectural Design with AI",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oLWY2NHRTcEtYdWduMTBYV2U2X2tjVHdPU1dtdXNxcmNwSnZKOHR4SXBaTEw1aHd2TVdoWXFUVnVobGt5N0R1X3RhS0pXbDhaMDhOd2ZJb2dPRm5zS1lTRHpFeTlEWW8yNVBhbENyOHphWGI2ZVZidjNjMTY?oc=5",
-   "h": "Synaps: مستقبل التصميم المعماري بعيداً عن BIM التقليدي",
-   "x": "تعرف على كيف تعيد Synaps صياغة سير عمل التصميم المعماري باستخدام الـ AI وتتجاوز حدود الـ CAD و BIM.",
-   "tg": [
-    "AI",
-    "Design",
-    "BIM"
-   ],
-   "tp": "arch",
-   "ta": "ما وراء CAD وBIM: كيف تعيد Synaps التفكير في التصميم المعماري باستخدام الذكاء الاصطناعي"
   }
  ]
 }
