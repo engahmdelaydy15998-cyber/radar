@@ -21,7 +21,7 @@ import org.json.JSONObject;
 /**
  * The see-through layer over Google Maps: a strip with what's coming and how far ("📷 ٤٠٠ م · 🚦 ٢٠٠ م"),
  * and a small round radar that places the icons around the car, turned to the driving direction (car always points up).
- * Both windows ignore touches, so Google Maps underneath keeps working normally. Drawn only — nothing is read from Google's screen.
+ * Both can be dragged anywhere (the spot is kept per orientation, see Spot). Drawn only — nothing is read from Google's screen.
  */
 class HudOverlay {
     private final Context ctx;
@@ -29,6 +29,8 @@ class HudOverlay {
     private TextView strip;
     private RadarView radar;
     private boolean night;
+    private WindowManager.LayoutParams stripP, radarP;
+    private Boolean stripLand, radarLand;     // the orientation each window was laid out for
 
     HudOverlay(Context c) { ctx = c; }
 
@@ -39,8 +41,8 @@ class HudOverlay {
                 ? WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY : WindowManager.LayoutParams.TYPE_PHONE;
         WindowManager.LayoutParams p = new WindowManager.LayoutParams(
                 WindowManager.LayoutParams.WRAP_CONTENT, WindowManager.LayoutParams.WRAP_CONTENT, type,
-                WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE | WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE
-                        | WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS, PixelFormat.TRANSLUCENT);
+                WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE | WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS,
+                PixelFormat.TRANSLUCENT);   // touchable now, only to drag them (they're small; Google underneath keeps working around them)
         p.gravity = gravity; p.x = x; p.y = y;
         return p;
     }
@@ -58,26 +60,50 @@ class HudOverlay {
             GradientDrawable g = new GradientDrawable();
             g.setCornerRadius(dp(20));
             strip.setBackground(g);
-            // فوق شريط جوجل اللي تحت (الوقت والمسافة)، وفي النص
-            try { wm.addView(strip, params(Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL, 0, dp(118))); } catch (Exception e) { strip = null; }
+            stripP = params(0, 0, 0);
+            stripLand = placeStrip();
+            Spot.draggable(ctx, "strip", strip, wm, stripP, null);
+            try { wm.addView(strip, stripP); } catch (Exception e) { strip = null; }
+        } else if (stripLand != Spot.land(ctx)) {
+            stripLand = placeStrip();
+            try { wm.updateViewLayout(strip, stripP); } catch (Exception ignored) { }
         }
         if (strip != null) {
             strip.setVisibility(text == null || text.isEmpty() ? View.GONE : View.VISIBLE);
             strip.setText(text);
             GradientDrawable g = (GradientDrawable) strip.getBackground();
-            g.setColor(over ? Color.parseColor("#E6D93025") : Color.parseColor(night ? "#CC202124" : "#D9FFFFFF"));
+            g.setColor(over ? Color.parseColor("#E6D93025") : Color.parseColor(night ? "#A6202124" : "#B3FFFFFF"));
             g.setStroke(dp(1), Color.parseColor(over ? "#FFFF8A80" : night ? "#665FD3A0" : "#330B7A6B"));
             strip.setTextColor(over ? Color.WHITE : Color.parseColor(night ? "#E8EAED" : "#202124"));
         }
         if (showRadar && radar == null) {
             radar = new RadarView(ctx);
-            // على الشمال في النص، بعيد عن زراير جوجل اللي على اليمين وعن تعليمات اللفّة اللي فوق
-            try { wm.addView(radar, params(Gravity.START | Gravity.CENTER_VERTICAL, dp(6), dp(40))); } catch (Exception e) { radar = null; }
+            radarP = params(0, 0, 0);
+            radarLand = placeRadar();
+            Spot.draggable(ctx, "radar", radar, wm, radarP, null);
+            try { wm.addView(radar, radarP); } catch (Exception e) { radar = null; }
+        } else if (showRadar && radarLand != Spot.land(ctx)) {
+            radarLand = placeRadar();
+            try { wm.updateViewLayout(radar, radarP); } catch (Exception ignored) { }
         } else if (!showRadar && radar != null) {
             try { wm.removeView(radar); } catch (Exception ignored) { }
             radar = null;
         }
         if (radar != null) { radar.items = items; radar.invalidate(); }
+    }
+
+    /* Default spots, away from Google's buttons (they sit on the sides, mirrored in Arabic) and its bottom card:
+       portrait: strip at the top under the turn banner, radar bottom-centre above the time/distance bar;
+       landscape: strip top-centre under the status bar, radar bottom-centre (Google's card is on the side panel). */
+    private boolean placeStrip() {
+        return Spot.land(ctx)
+                ? Spot.apply(ctx, "strip", stripP, Gravity.TOP | Gravity.CENTER_HORIZONTAL, 0, dp(6))
+                : Spot.apply(ctx, "strip", stripP, Gravity.TOP | Gravity.CENTER_HORIZONTAL, 0, dp(150));
+    }
+    private boolean placeRadar() {
+        return Spot.land(ctx)
+                ? Spot.apply(ctx, "radar", radarP, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL, 0, dp(8))
+                : Spot.apply(ctx, "radar", radarP, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL, 0, dp(108));
     }
 
     void hide() {
@@ -99,12 +125,12 @@ class HudOverlay {
         }
 
         @Override
-        protected void onMeasure(int w, int h) { int s = dp(132); setMeasuredDimension(s, s); }
+        protected void onMeasure(int w, int h) { int s = dp(112); setMeasuredDimension(s, s); }
 
         @Override
         protected void onDraw(Canvas cv) {
             float s = getWidth(), cx = s / 2f, cy = s / 2f, R = s / 2f - dp(3);
-            fill.setColor(Color.parseColor(night ? "#99202124" : "#99FFFFFF"));
+            fill.setColor(Color.parseColor(night ? "#73202124" : "#73FFFFFF"));
             cv.drawCircle(cx, cy, R, fill);
             line.setStrokeWidth(dp(1.5f));
             line.setColor(Color.parseColor(night ? "#995FD3A0" : "#990B7A6B"));

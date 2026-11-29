@@ -56,7 +56,14 @@ public class BubblePlugin extends Plugin {
     private boolean muted;
 
     private static BubblePlugin self;
-    private static int lastX = -1, lastY = -1;
+    private Boolean bubbleLand;
+    /* Defaults: portrait top-left as before; landscape on the right edge, since Google's compass/search/voice buttons
+       sat under it on the left (المستخدم بعت سكرين). */
+    private boolean placeBubble() {
+        return Spot.land(app())
+                ? Spot.apply(app(), "bubble", lp, Gravity.TOP | Gravity.END, dp(8), dp(70))
+                : Spot.apply(app(), "bubble", lp, Gravity.TOP | Gravity.START, dp(10), dp(150));
+    }
 
     @Override
     public void load() { self = this; hud = new HudOverlay(app()); }
@@ -431,6 +438,10 @@ public class BubblePlugin extends Plugin {
         main.post(() -> {
             if (!allowed()) return;
             ensure();
+            if (root != null && lp != null && bubbleLand != null && bubbleLand != Spot.land(app())) {
+                bubbleLand = placeBubble();
+                try { wm.updateViewLayout(root, lp); } catch (Exception ignored) { }
+            }
             night = nightArg != null ? nightArg : systemNight();
             applyTheme();
             boolean alert = "warn".equals(level) || "danger".equals(level);
@@ -591,9 +602,7 @@ public class BubblePlugin extends Plugin {
                 WindowManager.LayoutParams.WRAP_CONTENT, WindowManager.LayoutParams.WRAP_CONTENT, type,
                 WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE | WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS,
                 PixelFormat.TRANSLUCENT);
-        lp.gravity = Gravity.TOP | Gravity.START;
-        lp.x = lastX >= 0 ? lastX : dp(10);   // بيرجع مكان ما السواق ساب الفقاعة
-        lp.y = lastY >= 0 ? lastY : dp(150);
+        bubbleLand = placeBubble();   // بيرجع مكان ما السواق ساب الفقاعة، لكل وضع (طولي/أفقي) لوحده
         head.setOnTouchListener(new View.OnTouchListener() {
             private int sx, sy;
             private float tx, ty;
@@ -602,9 +611,12 @@ public class BubblePlugin extends Plugin {
             @Override
             public boolean onTouch(View v, MotionEvent e) {
                 switch (e.getAction()) {
-                    case MotionEvent.ACTION_DOWN:
+                    case MotionEvent.ACTION_DOWN: {
+                        int[] loc = new int[2]; root.getLocationOnScreen(loc);
+                        lp.gravity = Gravity.TOP | Gravity.START; lp.x = loc[0]; lp.y = loc[1];
                         sx = lp.x; sy = lp.y; tx = e.getRawX(); ty = e.getRawY(); moved = false;
                         return true;
+                    }
                     case MotionEvent.ACTION_MOVE:
                         int dx = (int) (e.getRawX() - tx), dy = (int) (e.getRawY() - ty);
                         if (Math.abs(dx) > dp(6) || Math.abs(dy) > dp(6)) moved = true;
@@ -612,7 +624,7 @@ public class BubblePlugin extends Plugin {
                         wm.updateViewLayout(root, lp);
                         return true;
                     case MotionEvent.ACTION_UP:
-                        lastX = lp.x; lastY = lp.y;
+                        if (moved) Spot.save(app(), "bubble", lp.x, lp.y);
                         if (!moved) menu.setVisibility(menu.getVisibility() == View.VISIBLE ? View.GONE : View.VISIBLE);
                         return true;
                 }

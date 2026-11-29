@@ -307,6 +307,7 @@ body.mapfull #mapBig,body.nav #mapBack{display:none}
     </div>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="hudv" style="width:20px;height:20px"> 🪟 شريط شفاف فوق جوجل مابس باللي جاي قدامك</label>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="hudr" style="width:20px;height:20px"> 🎯 رادار صغير شفاف (الحاجات اللي حواليك على اتجاهك)</label>
+    <div class="note" style="margin-bottom:8px">✋ الفقاعة والشريط والرادار الصغير: اسحب أي واحد بصباعك لمكان فاضي فوق جوجل، وسكّتي هيفتكر مكانه (للطولي والأفقي كل واحد لوحده).</div>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="mosqv" style="width:20px;height:20px"> 🕌 قولّي على المساجد اللي قدامي وقت الصلاة</label>
     <div class="note" id="gemvNote" style="margin-bottom:8px"></div>
     <select id="vsel"></select>
@@ -605,21 +606,24 @@ function scoreRoute(r, ctx){
           coverage:total ? covered/total : 0, expStops, observed, nTrips:used.length,
           sameTime:sameTime.length > 0, blocked, rank:adj + (blocked ? 1e6 : 0)};
 }
+/* المستخدم: "أنا مش عارف هقول إيه… لو قلت مطب افهم إن فيه مطب، ولو قلت مكسر افهم إنه طريق مكسر". مرادفات مصرية كتير،
+   والحروف بتتوحد الأول (أ/إ/آ→ا، ة→ه، ى→ي، التشكيل والمد بيتشالوا) عشان أي طريقة كتابة من التعرّف على الكلام تتفهم. */
+function normAr(t){ return (t || '').replace(/[ً-ْـ]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/\s+/g, ' ').trim(); }
 function parseReport(t){
-  t = (t || '').replace(/[ً-ْ]/g, '');
-  if (/مفيش|ولا حاجه|ولا حاجة|^\s*(لا|لأ)\s*$/.test(t)) return 'none';
-  if (/كارت|رسوم|بوابه|بوابة|تحصيل/.test(t)) return 'toll';
-  if (/حاد|تصادم|اتخبط|خبط/.test(t)) return 'accident';
-  if (/يوتيرن|يو تيرن|دوران/.test(t) && /طويل|بعيد|كتير/.test(t)) return 'ulong';
-  if (/مقفول|مقطوع|اتقفل|اتقطع|مسدود|قافل/.test(t)) return 'block';
-  if (/مكسر|مكسّر|حفر|بايظ|وحش|مش ممهد|(كله|كلها|مليان|مليانه|مليانة|كتير|كثير)\s*(مطبات|حفر)|مطبات\s*(كتير|كثير|ورا بعض)/.test(t)) return 'badroad';
-  if (/مطب|مطبات|المطب/.test(t)) return 'bump';
-  if (/[اإأ]شار[هة]|اشارات|سيجنال/.test(t)) return 'signal';
-  if (/طريق.*طويل|طويل.*طريق|لف كتير|لفه كبيره|لفة كبيرة/.test(t)) return 'longroad';
-  if (/لجن[هة]|كمين|عسكري|حاجز/.test(t)) return 'checkpoint';
-  if (/(رادار|كاميرا).*(متحرك|عربي|موبايل)|متحرك/.test(t)) return 'mradar';
-  if (/رادار|كاميرا/.test(t)) return 'radar';
-  if (/زحم|واقف|مش بيتحرك|مرور|ازدحام/.test(t)) return 'jam';
+  t = normAr(t);
+  if (/^(لا|لأ|لاء|مفيش|غلط|مش موجود|مش صح)( |$)|مفيش حاجه|ولا حاجه|مفيش (رادار|مطب|اشاره|لجنه|كارته)|مش موجود|كان غلط/.test(t)) return 'none';
+  if (/كارت|كرته|رسوم|بوابه|تحصيل|تول|بتدفع|الدفع/.test(t)) return 'toll';
+  if (/حادث|حادثه|تصادم|اتخبط|خبط|عربيه (مقلوبه|متقلبه|عطلانه|واقفه في نص)|مقلوبه|اتقلبت|عطلانه|عطل/.test(t)) return 'accident';
+  if (/(يوتيرن|يو تيرن|دوران|دورا?ن|لفه|ملف)/.test(t) && /طويل|بعيد|كتير|اخر الدنيا/.test(t)) return 'ulong';
+  if (/مقفول|مقفوله|مقطوع|اتقفل|اتقطع|مسدود|قافل|قافلين|ممنوع الدخول|تحويله|تحويلات|اشغال|حفريات|شغل في الطريق|بيصلحوا/.test(t)) return 'block';
+  if (/مكسر|مكسره|متكسر|متكسره|تكسير|حفر|حفره|نقر|بايظ|بايظه|وحش|زفت|مش ممهد|مش متسفلت|تراب|مطبطب|مطبطه|مطبط|مخرم|مكركب|بيرقص|بيخبط|(كله|كلها|مليان|مليانه|كتير|كثير)\s*(مطبات|حفر|نقر)|مطبات\s*(كتير|كثير|ورا بعض|ورا بعضها)/.test(t)) return 'badroad';
+  if (/مطب|مطبات|المطب|مطبين|عفريت|رمبه|هدي.*مطب/.test(t)) return 'bump';
+  if (/اشار|سيجنال|سيجنل|اشارات|نور احمر|الاحمر|لايت/.test(t)) return 'signal';
+  if (/طريق.*طويل|طويل.*طريق|لف كتير|لفه كبيره|سكه طويله|سكه بعيده/.test(t)) return 'longroad';
+  if (/لجنه|لجان|كمين|كماين|عسكري|حاجز|ظابط|ضابط|بوليس|شرطه|امين شرطه|بيوقفوا|بيفتشوا|تفتيش|رخص/.test(t)) return 'checkpoint';
+  if (/(رادار|كاميرا|كامير).*(متحرك|عربيه|موبايل|جديد|مركون|ع الجنب|على الجنب)|متحرك|ردار متحرك/.test(t)) return 'mradar';
+  if (/رادار|ردار|رادر|كاميرا|كامير|بيصور|بتصور/.test(t)) return 'radar';
+  if (/زحم|زحام|واقف|واقفه|مش بيتحرك|مش ماشي|مرور|ازدحام|كربسه|متكدس|خنقه|مخنوق|زي النمل|ماشي بالعافيه|بطيء|سلحفه/.test(t)) return 'jam';
   return null;
 }
 function overlap(Da, Db){                         // نسبة نقاط Da القريبة من Db (~40م)
@@ -653,8 +657,8 @@ function overlaySet(text, level){                  // آخر محتوى للفق
   if (k) NP.Bubble.show({...overlayWant, muted:!voiceOn, night}).catch(() => {}); else NP.Bubble.hide().catch(() => {});
 }
 /* الشريط الشفاف + الرادار الصغير فوق جوجل مابس (HudOverlay في الأندرويد): بيترسموا بس، ومش بيقروا حاجة من شاشة جوجل */
-let hudOn = load('hud', true), hudRadar = load('hudradar', false);   // الرادار الصغير اتقفل (المستخدم: "ما استفدتش بيه")
-if (!load('hudr66', false)){ put('hudr66', true); hudRadar = false; put('hudradar', false); }
+let hudOn = load('hud', true), hudRadar = load('hudradar', true);   // v68: الرادار الصغير راجع (المستخدم "مش عاوز أشيله")، بس في مكان فاضي ويتسحب
+if (!load('hudr68', false)){ put('hudr68', true); hudRadar = true; put('hudradar', true); }
 function hudTick(me, spd, here){
   if (!NATIVE || !NP.Bubble || !NP.Bubble.hud || appActive || !overlayShown || !me) return;
   if (!hudOn && !hudRadar) return;
@@ -1528,16 +1532,17 @@ if (!NATIVE && 'speechSynthesis' in window) speechSynthesis.addEventListener('vo
 if (NATIVE && NP.App) NP.App.addListener('resume', loadVoices);   // بعد ما يرجع من إعدادات المحرك
 function voiceFromBubble(t, err){                 // كلام من زرار 🎤 في الفقاعة وانت سايق
   if (!t){ speak(err === 'no-recognizer' ? 'الموبايل مش بيعرف يسمع الكلام' : 'ما سمعتش حاجة'); return; }
-  const k = parseReport(t), short = t.trim().split(/\s+/).length <= 5;   // جملة طويلة = ملاحظة بكلامك، حتى لو فيها "واقف" أو "زحمة"
-  if (k === 'none' && short) speak('تمام');
-  else if (k && short) handleReport(k);
+  const k = parseReport(t), short = t.trim().split(/\s+/).length <= 5;
+  // جملة طويلة فيها حاجة واضحة (مطب، مكسر، رادار…) بتتفهم بلاغ برضه وتتحفظ ملاحظة كمان؛ "واقف/زحمة" بس في جملة طويلة ممكن تبقى حكاية، فتفضل ملاحظة
+  if (k === 'none') speak('تمام');
+  else if (k && (short || !/^(jam|longroad|ulong)$/.test(k))){ handleReport(k); if (!short) saveNote(t, true); }
   else saveNote(t);
 }
-function saveNote(t){                              // أي كلام مش بلاغ معروف بيتحفظ ملاحظة على المكان
+function saveNote(t, quiet){                       // أي كلام مش بلاغ معروف بيتحفظ ملاحظة على المكان، من غير ما يسأله تاني
   const p = lastPos || (pts.length ? pts[pts.length - 1] : null);
-  if (!p){ speak('لسه مستني الموقع'); return; }
+  if (!p){ if (!quiet) speak('لسه مستني الموقع'); return; }
   notes.push({lat:p.lat, lon:p.lon, t:Date.now(), text:t}); save(); drawMarks();
-  speak('تمام، سجلت ملاحظة');
+  if (!quiet) speak('تمام، سجلت ملاحظة');
 }
 function listen(ms, lang){
   if (NATIVE && NP.Bubble) return new Promise(res => {
