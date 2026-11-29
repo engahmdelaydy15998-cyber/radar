@@ -648,7 +648,8 @@ function overlaySet(text, level){                  // آخر محتوى للفق
   if (k) NP.Bubble.show({...overlayWant, muted:!voiceOn, night}).catch(() => {}); else NP.Bubble.hide().catch(() => {});
 }
 /* الشريط الشفاف + الرادار الصغير فوق جوجل مابس (HudOverlay في الأندرويد): بيترسموا بس، ومش بيقروا حاجة من شاشة جوجل */
-let hudOn = load('hud', true), hudRadar = load('hudradar', true);
+let hudOn = load('hud', true), hudRadar = load('hudradar', false);   // الرادار الصغير اتقفل (المستخدم: "ما استفدتش بيه")
+if (!load('hudr66', false)){ put('hudr66', true); hudRadar = false; put('hudradar', false); }
 function hudTick(me, spd, here){
   if (!NATIVE || !NP.Bubble || !NP.Bubble.hud || appActive || !overlayShown || !me) return;
   if (!hudOn && !hudRadar) return;

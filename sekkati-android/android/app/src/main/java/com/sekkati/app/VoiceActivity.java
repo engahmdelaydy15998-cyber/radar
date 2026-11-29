@@ -21,6 +21,10 @@ public class VoiceActivity extends Activity {
         i.putExtra(RecognizerIntent.EXTRA_LANGUAGE, "ar-EG");
         i.putExtra(RecognizerIntent.EXTRA_PROMPT, "قول: هنا رادار، كارتة، لجنة، زحمة، مقفول...");
         i.putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 1);
+        // المستخدم: "ما بتصبرش غير ٢-٣ ثواني". بندّي وقت أطول قبل ما يقفل (بعض محركات التعرّف بتتجاهل دول)
+        i.putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_MINIMUM_LENGTH_MILLIS, 8000L);
+        i.putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_COMPLETE_SILENCE_LENGTH_MILLIS, 3500L);
+        i.putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_POSSIBLY_COMPLETE_SILENCE_LENGTH_MILLIS, 3500L);
         try {
             startActivityForResult(i, 1);
         } catch (ActivityNotFoundException e) {
