@@ -323,12 +323,12 @@ public class BubblePlugin extends Plugin {
      *  Sekkati talks and resume right after, so the alert is never buried under the music. */
     private AudioFocusRequest navFocus;
     private int focusHolders;
+    private boolean wakePaused;
     private final Runnable focusRelease = () -> {
         if (focusHolders != 0) return;
         abandonFocus();
         if (wakePaused) { wakePaused = false; WakeService.resume(); }
     };
-    private boolean wakePaused;
 
     private void holdFocus() {
         if (!wakePaused) { wakePaused = true; WakeService.pause(); }   // so "سكّتي" isn't heard from our own voice
