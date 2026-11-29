@@ -298,6 +298,8 @@ body.mapfull #mapBig,body.nav #mapBack{display:none}
     <h2>🔈 صوت التنبيهات</h2>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="gemv" style="width:20px;height:20px"> 🎙️ صوت Gemini العربي (أوضح)</label>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="onev" style="width:20px;height:20px"> 🔇 صوت واحد بس (من غير صوت الموبايل)</label>
+    <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px">🔊 علو الصوت <select id="vboost" style="flex:1"><option value="0">عادي</option><option value="1000">عالي</option><option value="1800">عالي جداً</option><option value="2500">أعلى حاجة</option></select></label>
+    <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="cfmic" style="width:20px;height:20px"> 🎤 بعد كل تنبيه المايك يفتح: قول "أيوه" أو "لأ مفيش" عشان أصحّح</label>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="hudv" style="width:20px;height:20px"> 🪟 شريط شفاف فوق جوجل مابس باللي جاي قدامك</label>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="hudr" style="width:20px;height:20px"> 🎯 رادار صغير شفاف (الحاجات اللي حواليك على اتجاهك)</label>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="mosqv" style="width:20px;height:20px"> 🕌 قولّي على المساجد اللي قدامي وقت الصلاة</label>
@@ -1102,7 +1104,12 @@ sheetObs.observe($('res'), {childList:true, characterData:true, subtree:true});
 /* الاقتراح: رادارات وكارتات OSM + المسارات + التقييم */
 let spots = load('spots');
 let sigPois = [];                                  // إشارات المرور من OSM: في الذاكرة بس (كتير، وما ينفعش تزحم مساحة الرحلات)
-const allPois = () => myPois.map(p => ({...p, src:'me'})).concat(osmPois, sigPois, sharedPois, spots.filter(x => x.n >= 2).map(x => ({lat:x.lat, lon:x.lon, kind:'spot', max:0, src:'learn'})));
+/* اللي المستخدم قال عليه "لأ مفيش" بعد التنبيه (alertSay) */
+const poiKey = q => (q.kind || 'radar') + q.lat.toFixed(4) + q.lon.toFixed(4);
+let wrongPois = load('wrongpois', {}), cfAsked = {};
+const isWrong = q => { const n = wrongPois[poiKey(q)] || 0; return n >= 2 || (n >= 1 && (q.src === 'sensor' || q.src === 'learn')); };
+const allPois0 = () => myPois.map(p => ({...p, src:p.src === 'sensor' ? 'sensor' : 'me'})).concat(osmPois, sigPois, sharedPois, spots.filter(x => x.n >= 2).map(x => ({lat:x.lat, lon:x.lon, kind:'spot', max:0, src:'learn'})));
+const allPois = () => { const a = allPois0(); return Object.keys(wrongPois).length ? a.filter(q => !isWrong(q)) : a; };
 /* 📡 بلاغات مشتركة بين السواقين (سيرفر سكّتي على Cloudflare): من غير حساب ولا اسم، بس "إيه وفين".
    أي بلاغ بتعمله بيروح للسيرفر، وكل ٣ دقايق وانت سايق بنجيب اللي بلّغ عنه غيرك حواليك. */
 let SRV = '', sharedPois = load('shared', []), outbox = load('outbox', []), nearAt = null, nearT = 0;
@@ -1424,10 +1431,11 @@ function clipSeq(t){
 }
 let micAt = 0;                                   // الأندرويد فتح المايك بنفسه بعد آخر كليب (play listen)
 function playClip(f, done, fallback, listen){
-  if (NATIVE && NP.Bubble && NP.Bubble.play) { NP.Bubble.play({file:'voice/' + f, listen:!!listen}).then(r => { if (r && r.listening) micAt = Date.now(); done(); }, fallback); return; }
+  if (NATIVE && NP.Bubble && NP.Bubble.play) { NP.Bubble.play({file:'voice/' + f, listen:!!listen, boost:vBoost}).then(r => { if (r && r.listening) micAt = Date.now(); done(); }, fallback); return; }
   try { const a = new Audio('voice/' + f); a.onended = done; a.onerror = fallback; a.play().catch(fallback); } catch(e){ fallback(); }
 }
 let oneVoice = load('onevoice', true);
+let vBoost = load('vboost', 1800), cfMic = load('cfmic', true);   // المستخدم: "محتاجين نعلي الصوت أكتر من كده بكتير"
 const SAY_ALT = {'هدّي، انت فوق الحد':'هدّي السرعة', 'هدّي انت فوق الحد':'هدّي السرعة',
   'ده طريق مشيته قبل كده، هقولك انت أسرع ولا أبطأ من المرة اللي فاتت':'تمام، هنمشي نفس الطريق، وهقولك انت أسرع ولا أبطأ من المرة اللي فاتت'};   // لحد ما الكليب يتسجل         // صوت واحد بس: اللي مش متسجل بصوت Gemini يبان على الشاشة بس، من غير صوت الموبايل
 function sayRaw(t, done, listen){
@@ -1470,6 +1478,8 @@ $('gemv').onchange = () => { gemVoice = $('gemv').checked; put('gemvoice', gemVo
 $('hudv').checked = hudOn; $('hudv').onchange = () => { hudOn = $('hudv').checked; put('hud', hudOn); };
 $('hudr').checked = hudRadar; $('hudr').onchange = () => { hudRadar = $('hudr').checked; put('hudradar', hudRadar); };
 $('onev').checked = oneVoice; $('onev').onchange = () => { oneVoice = $('onev').checked; put('onevoice', oneVoice); };
+$('vboost').value = String(vBoost); $('vboost').onchange = () => { vBoost = +$('vboost').value; put('vboost', vBoost); speak('ده الصوت الجديد'); };
+$('cfmic').checked = cfMic; $('cfmic').onchange = () => { cfMic = $('cfmic').checked; put('cfmic', cfMic); };
 voiceInfo();
 let voiceList = [], voicePick = null;            // التطبيق: رقم الصوت في قايمة المحرك؛ المتصفح: اسمه
 const voiceScore = v => (/female|zariyah|salma|hoda|amina|fatima/i.test(v.name) ? 40 : 0) + (/arz|-eg/i.test(v.name + ' ' + v.lang) ? 30 : 0) + (v.net ? 20 : 0) + (/network|neural|wavenet|natural/i.test(v.name) ? 10 : 0);
@@ -1831,7 +1841,7 @@ function freeUpdate(p){
     const a = ((brg(me, q) - heading + 540) % 360 - 180) * Math.PI / 180;
     if (Math.cos(a) > 0.5 && Math.abs(d * Math.sin(a)) < (minor ? 25 : 35) && facesMe(q, heading)){ if (minor){ nb = q; db = d; } else { np = q; dp = d; } }
   });
-  if (nb && spd > 20){ const k = 'b' + nb.lat.toFixed(4) + nb.lon.toFixed(4); if (db <= lead && db > 30 && !nav.spoken[k]){ nav.spoken[k] = 1; if (nb.kind !== 'badroad' || Date.now() - (nav.badAt || 0) > 90000){ if (nb.kind === 'badroad') nav.badAt = Date.now(); speak(POI_AR[nb.kind] + ' بعد ' + distWord(db)); } } }
+  if (nb && spd > 20){ const k = 'b' + nb.lat.toFixed(4) + nb.lon.toFixed(4); if (db <= lead && db > 30 && !nav.spoken[k]){ nav.spoken[k] = 1; if (nb.kind !== 'badroad' || Date.now() - (nav.badAt || 0) > 90000){ if (nb.kind === 'badroad') nav.badAt = Date.now(); alertSay(nb, POI_AR[nb.kind] + ' بعد ' + distWord(db), true); } } }
   const kind = np ? (np.kind || 'radar') : '', over = np && kind === 'radar' && np.max && spd > np.max + 3;
   $('nspdc').classList.toggle('over', !!over);
   $('nrad').hidden = !np;
@@ -1896,7 +1906,7 @@ function navRender(speed, off){
   $('nrem').textContent = arab(Math.max(1, Math.round(remSec / 60))) + ' د';
   $('nremkm').textContent = fmtD(rem);
   const nbp = n.pois.find(r => r.at > here && MINOR[r.kind]), lead = minorLead(speed);
-  if (nbp && speed > 20 && nbp.at - here <= lead && nbp.at - here > 30 && !n.spoken['b' + Math.round(nbp.at)]){ n.spoken['b' + Math.round(nbp.at)] = 1; speak(POI_AR[nbp.kind] + ' بعد ' + distWord(nbp.at - here)); }
+  if (nbp && speed > 20 && nbp.at - here <= lead && nbp.at - here > 30 && !n.spoken['b' + Math.round(nbp.at)]){ n.spoken['b' + Math.round(nbp.at)] = 1; if (!isWrong(nbp)) alertSay(nbp, POI_AR[nbp.kind] + ' بعد ' + distWord(nbp.at - here), true); }
   const np = n.pois.find(r => r.at > here && !MINOR[r.kind]), dp = np ? np.at - here : 0, over = np && np.kind === 'radar' && np.max && speed > np.max + 3;
   $('nspdc').classList.toggle('over', !!over);
   $('nrad').hidden = !(np && dp <= 2000);
@@ -2023,7 +2033,23 @@ const distWord = d => {                            // بس المسافات ال
 };
 /* "خلي بالك قدامك": حاجة مفاجئة مش ثابتة على الخريطة (بلاغ من حد تاني، أو TomTom) */
 const SUDDEN = {checkpoint:1, accident:1, jam:1, block:1, closed:1, mradar:1};
-function poiSay(q, txt, first){ if (first && q && (q.src === 'shared' || q.src === 'tt') && SUDDEN[q.kind]) speak('خلي بالك قدامك'); speak(txt); }
+function poiSay(q, txt, first){ if (first && q && (q.src === 'shared' || q.src === 'tt') && SUDDEN[q.kind]) speak('خلي بالك قدامك'); alertSay(q, txt, first); }
+/* بعد التنبيه المايك بيفتح (مرة لكل حاجة): "أيوه/صح" = تأكيد، "لأ/مفيش/غلط" = غلط. اللي اتقال عليه غلط مرتين (أو مرة لو الحساس/التعلّم هو اللي عامله)
+   ما بيتقالش تاني. أي كلام تاني بيتعامل زي الفقاعة (بلاغ أو ملاحظة) */
+function alertSay(q, txt, ask){
+  const k = q && q.lat != null ? poiKey(q) : '';
+  if (!cfMic || !NATIVE || !k || !ask || cfAsked[k] || (Date.now() - (nav && nav.lastAsk || 0)) < 20000){ speak(txt); return; }
+  cfAsked[k] = 1;
+  speak(txt, () => listen(6000).then(t => {
+    if (!t) return;
+    if (/(^|\s)(لا|لأ|لاء)(\s|$)|مفيش|مافيش|غلط|مش موجود|مش صح/.test(t)){
+      wrongPois[k] = (wrongPois[k] || 0) + 1; put('wrongpois', wrongPois);
+      const i = myPois.findIndex(x => poiKey(x) === k && x.src === 'sensor'); if (i >= 0){ myPois.splice(i, 1); save(); drawMarks(); }
+      speak('تمام، سجلت ملاحظة');
+    } else if (/أيوه|ايوه|اه|آه|صح|موجود|تمام|فعلا|فعلاً/.test(t)){ q.ok = (q.ok || 0) + 1; if (wrongPois[k]){ delete wrongPois[k]; put('wrongpois', wrongPois); } speak('تمام'); }
+    else voiceFromBubble(t);
+  }), {listen:true});
+}
 /* تنبيه السرعة: الحد من TomTom (القيادة بطريق) أو من آخر رادار بحد عدّيت عليه (لحد ٣ كم و١٠ دقايق). بزيادة واضحة لـ ٤ ثواني، ومرة في الدقيقة */
 let limMem = null, overSince = 0, overSaid = 0;
 function speedLimitNow(me, here){

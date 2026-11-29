@@ -20,6 +20,7 @@ import android.media.AudioAttributes;
 import android.media.AudioFocusRequest;
 import android.media.AudioManager;
 import android.media.MediaPlayer;
+import android.media.audiofx.LoudnessEnhancer;
 import android.provider.Settings;
 import android.util.TypedValue;
 import android.view.Gravity;
@@ -296,6 +297,7 @@ public class BubblePlugin extends Plugin {
     public void play(final PluginCall call) {
         final String file = call.getString("file", "");
         final boolean listen = Boolean.TRUE.equals(call.getBoolean("listen", false));
+        final int boost = call.getInt("boost", 1200);   // mB: the clips were too quiet next to Google Maps and the road noise
         main.post(() -> {
             try {
                 if (player != null) { try { player.release(); } catch (Exception ignored) { } player = null; }
@@ -309,7 +311,11 @@ public class BubblePlugin extends Plugin {
                 mp.setAudioAttributes(attrs);
                 mp.setDataSource(fd.getFileDescriptor(), fd.getStartOffset(), fd.getLength());
                 fd.close();
+                LoudnessEnhancer le = null;
+                if (boost > 0) { try { le = new LoudnessEnhancer(mp.getAudioSessionId()); le.setTargetGain(Math.min(boost, 2500)); le.setEnabled(true); } catch (Exception ignored) { le = null; } }
+                final LoudnessEnhancer leF = le;
                 final Runnable done = () -> {
+                    if (leF != null) try { leF.release(); } catch (Exception ignored) { }
                     dropFocus();
                     try { mp.release(); } catch (Exception ignored) { }
                     if (player == mp) player = null;
