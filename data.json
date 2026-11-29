@@ -1,7 +1,118 @@
 {
- "updated": "2026-11-29T07:21:00Z",
+ "updated": "2026-11-29T17:46:38Z",
  "demo": false,
  "items": [
+  {
+   "id": "hn-50689321",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T16:18:01Z",
+   "t": "Democrats to target tax loophole beloved by US tech billionaires",
+   "s": "13 نقطة، 0 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408",
+   "url2": "https://news.ycombinator.com/item?id=50689321"
+  },
+  {
+   "id": "hn-50688934",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T15:38:02Z",
+   "t": "Perplexity and Cloudflare decision models carry China bias",
+   "s": "67 نقطة، 46 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+   "url2": "https://news.ycombinator.com/item?id=50688934",
+   "h": "انحياز صيني في نماذج Perplexity و Cloudflare",
+   "x": "تحليل موثوقية نماذج الذكاء الاصطناعي وكيفية تأثيرها على مخرجات المشاريع الهندسية.",
+   "tg": [
+    "AI",
+    "Cloudflare"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "hn-50687973",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-11-29T14:01:07Z",
+   "t": "Google account banned due to Gemini usage",
+   "s": "508 نقطة، 298 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+   "url2": "https://news.ycombinator.com/item?id=50687973",
+   "h": "حظر حساب جوجل بسبب استخدام Gemini",
+   "x": "تحذير للمهندسيين من مخاطر الاعتماد الكامل على الـ AI وكيفية حماية بياناتك البرمجية.",
+   "tg": [
+    "Gemini",
+    "Google"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "hn-50687817",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-11-29T13:43:04Z",
+   "t": "Crowdsourcing AI Agents to Solve P Equals NP",
+   "s": "85 نقطة، 79 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://pequalnp.com/pnp",
+   "url2": "https://news.ycombinator.com/item?id=50687817",
+   "h": "استخدام AI Agents لحل P equals NP",
+   "x": "تجربة مثيرة لتوظيف الـ agents في حل أعقد المسائل الرياضية والبرمجية المعقدة.",
+   "tg": [
+    "AI Agents",
+    "Algorithms"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "yt-HpPLRB6uT5U",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-11-29T13:01:09Z",
+   "t": "Password leaked? The 4 moves to make, in order",
+   "s": "Your password leaked? The first account to save is your email. The 4 moves, in order: your inbox, your devices, the back doors, the passkey. All 4 mo…",
+   "tags": [
+    "Dr Firas"
+   ],
+   "url": "https://www.youtube.com/shorts/HpPLRB6uT5U"
+  },
+  {
+   "id": "hn-50687504",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T12:58:27Z",
+   "t": "Statement by the Cryptography Incident Review Group",
+   "s": "23 نقطة، 3 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://cirg.org/statements/1/",
+   "url2": "https://news.ycombinator.com/item?id=50687504"
+  },
+  {
+   "id": "hn-50687448",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T12:51:39Z",
+   "t": "Borland's DOS compilers, rebuilt from their own binaries",
+   "s": "122 نقطة، 39 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://github.com/abedegno/borland-reborn",
+   "url2": "https://news.ycombinator.com/item?id=50687448"
+  },
   {
    "id": "yt-jANWHIfoXFE",
    "cat": "agents",
@@ -45,6 +156,39 @@
     "Agents"
    ],
    "tp": "agents"
+  },
+  {
+   "id": "hn-50685253",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T05:24:19Z",
+   "t": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+   "s": "14 نقطة، 1 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+   "url2": "https://news.ycombinator.com/item?id=50685253",
+   "h": "التطور الذاتي لـ DeepMind يغير قواعد اللعبة",
+   "x": "قفزة نوعية في قدرات الذكاء الاصطناعي تهم كل مطور مهتم بمستقبل الـ automation.",
+   "tg": [
+    "DeepMind",
+    "AI"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "hn-50685251",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T05:23:51Z",
+   "t": "Feds shut $6B Indiana lender in biggest bank failure in over two years",
+   "s": "13 نقطة، 1 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic",
+   "url2": "https://news.ycombinator.com/item?id=50685251"
   },
   {
    "id": "hn-50685105",
@@ -94,6 +238,27 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGJUSmo5MFRZdTNfeGx6WUQ2cVlHMWU2Vkl0TWRocGxDSm53c2UxUElzXzhDSXpqQzBWZXRRWDVEVzJhMk9UNGdmTmRNNlk5c3JwVnlxRkMtVnB4bkV4ZkQ5dFRwQzZlYnV3WjZ4RE1yZXpBSEJ2X3N6RGM1d21jRWhTV1BTb1JobFVTWC1YRkJzYl94UUVTWFdaZnRFQUFQcHRjYjRB?oc=5",
    "ta": "بنية EGMOF لبلورات MOF التوليدية"
+  },
+  {
+   "id": "hn-50684551",
+   "cat": "agents",
+   "src": "Hacker News",
+   "ts": "2026-11-29T02:52:45Z",
+   "t": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+   "s": "28 نقطة، 13 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://github.com/webbrain-one/webbrain",
+   "url2": "https://news.ycombinator.com/item?id=50684551",
+   "h": "متصفح ذكي مفتوح المصدر للـ local LLMs",
+   "x": "شغل AI agent محلي على جهازك لربط الـ Ollama بمتصفحك وحماية بياناتك.",
+   "tg": [
+    "AI",
+    "Browser",
+    "Ollama"
+   ],
+   "tp": "agents"
   },
   {
    "id": "hn-50684534",
@@ -345,6 +510,19 @@
    "tp": "courses"
   },
   {
+   "id": "hn-50680841",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-11-28T18:57:47Z",
+   "t": "\"This message has been on the screen for almost two hours now.\"",
+   "s": "84 نقطة، 65 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+   "url2": "https://news.ycombinator.com/item?id=50680841"
+  },
+  {
    "id": "yt-nVdDpa73HA4",
    "cat": "long",
    "src": "YouTube",
@@ -364,6 +542,27 @@
     "State"
    ],
    "tp": "courses"
+  },
+  {
+   "id": "hn-50680097",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-28T17:46:08Z",
+   "t": "Code-driven AI illustrations more useful than images from dedicated image models",
+   "s": "13 نقطة، 3 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "url2": "https://news.ycombinator.com/item?id=50680097",
+   "h": "رسومات كودية بالـ AI أدق من صور الـ diffusion",
+   "x": "استخدام الـ Code في توليد الرسومات الهندسية والبيانية بيعطي نتائج أدق للمهندسين.",
+   "tg": [
+    "Python",
+    "AI",
+    "Design"
+   ],
+   "tp": "arch"
   },
   {
    "id": "af-httpssimonwillisonnet2026Nov28codedrivenaiillustrations",
@@ -460,6 +659,19 @@
     "Simulation"
    ],
    "tp": "arch"
+  },
+  {
+   "id": "hn-50678242",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-28T14:49:00Z",
+   "t": "An exhaustive review of design tool hover areas",
+   "s": "87 نقطة، 11 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+   "url2": "https://news.ycombinator.com/item?id=50678242"
   },
   {
    "id": "yt-a0yvIwUbiBY",
@@ -1177,6 +1389,18 @@
    ],
    "tp": "news",
    "ta": "أنا صانع ساعات وقمت بالصدفة بإنشاء مصنع برمجيات"
+  },
+  {
+   "id": "gn-beyondcadandbimhowsynapsisrethinkingarchitecturaldesignwitha",
+   "cat": "arch",
+   "src": "Parametric Architecture",
+   "ts": "2026-11-27T18:01:54Z",
+   "t": "Beyond CAD and BIM: How Synaps Is Rethinking Architectural Design with AI",
+   "s": "",
+   "tags": [
+    "AI + AEC"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oLWY2NHRTcEtYdWduMTBYV2U2X2tjVHdPU1dtdXNxcmNwSnZKOHR4SXBaTEw1aHd2TVdoWXFUVnVobGt5N0R1X3RhS0pXbDhaMDhOd2ZJb2dPRm5zS1lTRHpFeTlEWW8yNVBhbENyOHphWGI2ZVZidjNjMTY?oc=5"
   },
   {
    "id": "hn-50669673",
@@ -2709,6 +2933,18 @@
    "tp": "agents"
   },
   {
+   "id": "gn-isclaudeaifreelimitsmodelsfreetier2026",
+   "cat": "agents",
+   "src": "Fello AI",
+   "ts": "2026-11-26T08:00:00Z",
+   "t": "Is Claude AI Free? Limits, Models & Free Tier 2026",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PWFZiNDlrRk1tdTd3bVBqc0JjazFQU0tuRVZBVDN6SnE3cFZxMFVYM2ZKZmplV2VyUTI3cHlXbHJrckNzSUlVQ1A2QU1qcFk?oc=5"
+  },
+  {
    "id": "yt-rsBYH09bR30",
    "cat": "agents",
    "src": "YouTube",
@@ -4126,6 +4362,18 @@
    "ta": "كيف يمكنني تشغيل الذكاء الاصطناعي دون الاتصال بالإنترنت (Ollama + Qwen3 على نظام Mac)"
   },
   {
+   "id": "gn-nemetschekgroupspotlightsaipoweredsolutionsforthemiddleeasts",
+   "cat": "arch",
+   "src": "TahawulTech.com",
+   "ts": "2026-11-25T11:32:13Z",
+   "t": "Nemetschek Group spotlights AI-powered solutions for the Middle East’s AEC/O Sector at Big 5 Global 2026",
+   "s": "",
+   "tags": [
+    "AI + AEC"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYU42Wmg3OUVtajcycW10ZlZjY01tTDlXNUEzM3Y5bjRMUDdBMV84UzM2d21aZU5TODBLSmtVTmFIdk81TTNZOG1vVm1XV29fWkRNRV9SeGVBNU1UTXg1X0F3LVlJMF94d3hGM2x5anUyUGdtWUItbW1PWnNfM1plNEVCRlNYdHFGV2pxTVZ1X0NlbUZvMGVMSkN6bmRmS2Y3RVRfa3hYdnJxTkl0ck15VkllUGNUU0ZlVHczd09zOG13QVYzaUlmQWVDdTFoTm52MlNTWG1CRUp2S2M?oc=5"
+  },
+  {
    "id": "gh-1471624301",
    "cat": "agents",
    "src": "GitHub",
@@ -5263,6 +5511,18 @@
    "sa": "من سؤال بسيط إلى مهمة محلولة. فقط تحدث إلى ChatGPT في الوضع الصوتي. فهو يستمع إليك ويعمل معك."
   },
   {
+   "id": "gn-autonomousaiattacktoolstargetcodingagentschatbotsandretailpa",
+   "cat": "agents",
+   "src": "IT Security Guru",
+   "ts": "2026-11-24T13:05:05Z",
+   "t": "Autonomous AI Attack Tools Target Coding Agents, Chatbots and Retail Payment Systems, Infrawatch Finds",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa1BqRklHOF8yWUpDUndOUHQ5bnJ2NWVUZFEyLVM3bnRDc1FXdkc5STl1WUlvUVVuSkdaYzEza24xdWdWT3U0Q0FQVnlMS1dvbUpLMGozX01JWHlVaXpDTDllOG5CYmdsTXM0WlJ3WVF6NklnSmlEYWtscW1SQy01bTQ0eGpVS0VqZkhEejZjMnNYNmZLY1BiZWp1aVlDanBya3FGQ291MG1nLWhmOUhTeVh1b3dRMEx5V0lqTkd4Sksxc0hhbkNUUldOT1Q5Vk5hR3U2NUl4UEZhYms?oc=5"
+  },
+  {
    "id": "yt-_vGvUY6JU8U",
    "cat": "reels",
    "src": "YouTube",
@@ -5733,316 +5993,6 @@
    ],
    "tp": "agents",
    "ta": "وكيل مجموعة البيانات 0.7a1"
-  },
-  {
-   "id": "hn-50623232",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-11-24T03:24:22Z",
-   "t": "Show HN: Synth Patch Hero",
-   "s": "111 نقطة، 23 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://swarkentin.github.io/synth-patch-hero/",
-   "url2": "https://news.ycombinator.com/item?id=50623232",
-   "ta": "عرض HN: Synth Patch Hero"
-  },
-  {
-   "id": "gh-1469563197",
-   "cat": "code",
-   "src": "GitHub",
-   "ts": "2026-11-24T02:39:01Z",
-   "t": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning: Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recording…",
-   "s": "260 نجمة، لغة Python",
-   "tags": [
-    "مشروع جديد"
-   ],
-   "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning"
-  },
-  {
-   "id": "hn-50622809",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-11-24T02:31:21Z",
-   "t": "Coworker rejects PR (one month in) because it does not meet his standards",
-   "s": "16 نقطة، 31 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://news.ycombinator.com/item?id=50622809",
-   "url2": "",
-   "h": "كيف تتعامل مع رفض الـ PR الخاص بك؟",
-   "x": "نصائح مهنية للتعامل مع معايير الكود الصارمة في فرق البرمجة.",
-   "tg": [
-    "Coding",
-    "Workflow"
-   ],
-   "tp": "news",
-   "ta": "يرفض زميل العمل العلاقات العامة (بعد شهر واحد) لأنها لا تلبي معاييره"
-  },
-  {
-   "id": "yt-MkeKXJzJo98",
-   "cat": "agents",
-   "src": "YouTube",
-   "ts": "2026-11-24T02:30:08Z",
-   "t": "Did AI JUST Solve Mathematics?",
-   "s": "Try Grok Bot by SpaceXSI (starts at $30 with X Subscription Premium): https://tinyurl.com/yc4b4ymz This video was fully edited by Scarlet, our free a…",
-   "tags": [
-    "Matthew Berman"
-   ],
-   "url": "https://www.youtube.com/watch?v=MkeKXJzJo98",
-   "h": "هل نجح الذكاء الاصطناعي في حل معضلات الرياضيات؟",
-   "x": "استعراض لقدرات الـ Agents في حل المسائل الرياضية المعقدة.",
-   "tg": [
-    "AI",
-    "Math"
-   ],
-   "tp": "agents",
-   "ta": "هل نجح الذكاء الاصطناعي في حل الرياضيات؟",
-   "sa": "جرب Grok Bot من SpaceXSI (يبدأ بسعر 30 دولارًا مع X Subscription Premium): https://tinyurl.com/yc4b4ymz تم تحرير هذا الفيديو بالكامل بواسطة Scarlet، برنامجنا المجاني..."
-  },
-  {
-   "id": "hn-50622774",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-11-24T02:27:02Z",
-   "t": "New York Bans Subscription and Post-Purchase Fees on Cars",
-   "s": "494 نقطة، 218 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription",
-   "url2": "https://news.ycombinator.com/item?id=50622774",
-   "h": "نيويورك تحظر اشتراكات الميزات الإضافية في السيارات",
-   "x": "خبر يهمك في سياق الجدل حول تحويل البرمجيات والأجهزة إلى نظام اشتراكات.",
-   "tg": [
-    "Policy",
-    "Tech"
-   ],
-   "tp": "news",
-   "ta": "نيويورك تحظر الاشتراك ورسوم ما بعد الشراء على السيارات"
-  },
-  {
-   "id": "hn-50622769",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-11-24T02:26:23Z",
-   "t": "New York Bans Subscription and Post-Purchase Fees on Cars",
-   "s": "141 نقطة، 57 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://wgna.com/car-bill-extra-fees/",
-   "url2": "https://news.ycombinator.com/item?id=50622769",
-   "ta": "نيويورك تحظر الاشتراك ورسوم ما بعد الشراء على السيارات"
-  },
-  {
-   "id": "yt-asUuxCqj0GE",
-   "cat": "reels",
-   "src": "YouTube",
-   "ts": "2026-11-24T01:36:38Z",
-   "t": "Waiting for a better price on that gift? Use ChatGPT.",
-   "s": "Try it yourself 👉 Check the price of this item every day and let me know when it drops. Include the old price, new price, and a link to the offer.",
-   "tags": [
-    "OpenAI"
-   ],
-   "url": "https://www.youtube.com/shorts/asUuxCqj0GE",
-   "h": "ChatGPT لمتابعة أسعار مشترياتك",
-   "x": "استخدم ChatGPT كـ agent لمراقبة أسعار الأدوات والمعدات التي تحتاجها لمكتبك وتنبيهك عند انخفاضها.",
-   "tg": [
-    "ChatGPT",
-    "Automation"
-   ],
-   "tp": "agents",
-   "ta": "في انتظار سعر أفضل على تلك الهدية؟ استخدم شات جي بي تي.",
-   "sa": "جربه بنفسك 👉 تحقق من سعر هذا المنتج كل يوم وأخبرني عند انخفاضه. قم بتضمين السعر القديم والسعر الجديد ورابط العرض."
-  },
-  {
-   "id": "hn-50621977",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-11-24T00:53:46Z",
-   "t": "Alcohol use reduces efficacy of immunotherapy by disrupting antitumor immunity",
-   "s": "28 نقطة، 10 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.science.org/doi/10.1126/scisignal.aef1375",
-   "url2": "https://news.ycombinator.com/item?id=50621977",
-   "ta": "يقلل تعاطي الكحول من فعالية العلاج المناعي عن طريق تعطيل المناعة المضادة للأورام"
-  },
-  {
-   "id": "hn-50621637",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-11-24T00:19:37Z",
-   "t": "You Can Seize Everything (The U.S. is reviving pirate law)",
-   "s": "14 نقطة، 2 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.npr.org/2026/11/20/nx-s1-6049085/iran-oil-tanker-prize-law-court",
-   "url2": "https://news.ycombinator.com/item?id=50621637",
-   "ta": "يمكنك الاستيلاء على كل شيء (الولايات المتحدة تعمل على إحياء قانون القراصنة)"
-  },
-  {
-   "id": "yt-8xps5F1xdyE",
-   "cat": "co",
-   "src": "YouTube",
-   "ts": "2026-11-23T23:58:13Z",
-   "t": "Using Qwen 3.5 4B for Dictation without a GPU",
-   "s": "Qwen 3.5 4B tutorial for voice dictation. Most Qwen 3.5 4B videos show you how to run it locally. This one calls it through AssemblyAI's LLM Gateway…",
-   "tags": [
-    "AssemblyAI"
-   ],
-   "url": "https://www.youtube.com/watch?v=8xps5F1xdyE",
-   "h": "تشغيل Qwen 3.5 4B للإملاء الصوتي بدون GPU",
-   "x": "تعلم كيف تستفيد من نماذج الذكاء الاصطناعي في الإملاء الصوتي عبر AssemblyAI دون الحاجة لعتاد قوي.",
-   "tg": [
-    "AI",
-    "Dictation"
-   ],
-   "tp": "news",
-   "ta": "استخدام Qwen 3.5 4B للإملاء بدون GPU",
-   "sa": "برنامج Qwen 3.5 4B التعليمي للإملاء الصوتي. توضح لك معظم مقاطع فيديو Qwen 3.5 4B كيفية تشغيله محليًا. هذا واحد يسميها من خلال بوابة LLM الخاصة بـ AssemblyAI ..."
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Nov23glm54",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-11-23T23:40:49Z",
-   "t": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
-   "h": "GLM-5.4: قفزة في البرمجة عبر Loop Transformer",
-   "x": "نموذج جديد يغير قواعد اللعبة في كتابة الكود، مما قد يسرع تطوير إضافات Revit المعقدة مستقبلاً.",
-   "tg": [
-    "Coding",
-    "LLM"
-   ],
-   "tp": "agents",
-   "ta": "GLM-5.4: نحو ترميز معمم باستخدام محول الحلقة الأول الخاص بنا"
-  },
-  {
-   "id": "gn-anthropiclaunchesclaudeshiptoautomatecodereviewsfixesandprap",
-   "cat": "agents",
-   "src": "NewsCord",
-   "ts": "2026-11-23T23:24:51Z",
-   "t": "Anthropic Launches Claude Ship to Automate Code Reviews, Fixes, and PR Approvals: 11 outlets compared",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQ1U0Mm9hQ0VDQnJJTW9lUTFCeDNoaE95Q3d4aEoxblBBQ19EaS05ZWt2WXdhWW5YU2d0VUphaUoyRHFqeU9yVmZNeHF4OExrcWNoeUR6TW1POWFpbUJGSkI0anZtMkwtam9KTGpVUEpTcldYY09ad3cwaFJoTFgzaEhpc0hpVGFYdkYwWG1zb21uNW14Zk5GQ0RyQVlkSU8yUHY4bHI1b2Q0WUFYOG1oTkt1N2VDRHZsRWdpeTR2cVlyRnpnVFk1ZXpiZWIyZzhQT210NHV4aFZES1JPQmQ3cTNlZ3Bubk0?oc=5",
-   "h": "Claude Ship لأتمتة مراجعة الكود",
-   "x": "أداة جديدة من Anthropic تساعدك في مراجعة وتصحيح الكود الخاص بـ plugins الـ BIM الخاصة بك تلقائياً.",
-   "tg": [
-    "Claude",
-    "Automation"
-   ],
-   "tp": "agents",
-   "ta": "Anthropic تطلق Claude Ship لأتمتة مراجعات التعليمات البرمجية والإصلاحات وموافقات العلاقات العامة: مقارنة 11 منفذًا"
-  },
-  {
-   "id": "hn-50620822",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-11-23T23:11:38Z",
-   "t": "Huang's Return Is the Biggest National Security Scandal in U.S. History",
-   "s": "181 نقطة، 139 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/",
-   "url2": "https://news.ycombinator.com/item?id=50620822",
-   "ta": "عودة هوانغ هي أكبر فضيحة للأمن القومي في تاريخ الولايات المتحدة"
-  },
-  {
-   "id": "yt-67Kk_y6c-Ww",
-   "cat": "reels",
-   "src": "YouTube",
-   "ts": "2026-11-23T23:00:04Z",
-   "t": "Blurt: our open-source dictation app is 3x faster than typing (#3 on Voice Arena)",
-   "s": "Blurt: our open-source dictation app is 3x faster than typing (#3 on Voice Arena)",
-   "tags": [
-    "AssemblyAI"
-   ],
-   "url": "https://www.youtube.com/shorts/67Kk_y6c-Ww",
-   "h": "تطبيق Blurt: أسرع 3 مرات من الكتابة",
-   "x": "تطبيق مفتوح المصدر للإملاء الصوتي يساعدك في توثيق ملاحظاتك المعمارية بسرعة فائقة.",
-   "tg": [
-    "OpenSource",
-    "Productivity"
-   ],
-   "tp": "oss",
-   "ta": "صريحة: تطبيق الإملاء مفتوح المصدر الخاص بنا أسرع بثلاث مرات من الكتابة (#3 في Voice Arena)",
-   "sa": "صريحة: تطبيق الإملاء مفتوح المصدر الخاص بنا أسرع بثلاث مرات من الكتابة (#3 في Voice Arena)"
-  },
-  {
-   "id": "yt-Gr0S7tgtesc",
-   "cat": "co",
-   "src": "YouTube",
-   "ts": "2026-11-23T22:31:37Z",
-   "t": "Voice AI’s Biggest Moment Is Dictation! (WisprFlow vs AquaVoice vs Blurt)",
-   "s": "Blurt is OpenSource on GitHub with API key from AssemblyAI: https://www.assemblyai.com/blurt Get $100 to use on AssemblyAI at https://assembly.ai/har…",
-   "tags": [
-    "AssemblyAI"
-   ],
-   "url": "https://www.youtube.com/watch?v=Gr0S7tgtesc",
-   "h": "ثورة الـ Voice AI في تحسين إنتاجية المهندسين",
-   "x": "مقارنة بين أدوات الـ Dictation مثل Blurt، وكيف يمكن للـ Voice AI تسريع كتابة الكود والتقارير.",
-   "tg": [
-    "VoiceAI",
-    "Productivity"
-   ],
-   "tp": "news",
-   "ta": "أكبر لحظة في Voice AI هي الإملاء! (WisprFlow vs AquaVoice vs Blurt)",
-   "sa": "Blurt هو OpenSource على GitHub مع مفتاح API من AssemblyAI: https://www.assemblyai.com/blurt احصل على 100 دولار لاستخدامها على AssemblyAI على https://assembly.ai/har..."
-  },
-  {
-   "id": "gh-1469355244",
-   "cat": "arch",
-   "src": "GitHub",
-   "ts": "2026-11-23T22:00:39Z",
-   "t": "alvacieza/cad-3d-engineering-suite-autodesk-2026-autocad-revit-vecelan: CAD engineering toolkit for AutoCAD, Revit, and Vecelan - consolidated workflows.",
-   "s": "134 نجمة، لغة HTML",
-   "tags": [
-    "أداة مفتوحة المصدر"
-   ],
-   "url": "https://github.com/alvacieza/cad-3d-engineering-suite-autodesk-2026-autocad-revit-vecelan",
-   "h": "مجموعة أدوات هندسية لـ AutoCAD و Revit",
-   "x": "مكتبة برمجية مفتوحة المصدر توحد سير العمل بين AutoCAD و Revit لزيادة كفاءة الإنتاجية.",
-   "tg": [
-    "Revit",
-    "AutoCAD",
-    "Workflow"
-   ],
-   "tp": "arch",
-   "ta": "alvacieza/cad-3d-engineering-suite-autodesk-2026-autocad-revit-vecelan: مجموعة أدوات هندسة CAD لـ AutoCAD وRevit وVecelan - سير العمل الموحد."
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Nov23ladybird",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-11-23T21:46:35Z",
-   "t": "Ladybird's first alpha release",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Nov/23/ladybird/",
-   "h": "متصفح Ladybird يطلق أول نسخة Alpha",
-   "x": "متصفح جديد ومستقل بالكامل يفتح آفاقاً جديدة لتطوير الويب بعيداً عن محركات Chromium.",
-   "tg": [
-    "Browser",
-    "OpenSource"
-   ],
-   "tp": "oss",
-   "ta": "إصدار ألفا الأول من Ladybird"
   }
  ]
 }
