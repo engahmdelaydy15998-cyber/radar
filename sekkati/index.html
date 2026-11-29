@@ -300,6 +300,11 @@ body.mapfull #mapBig,body.nav #mapBack{display:none}
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="onev" style="width:20px;height:20px"> 🔇 صوت واحد بس (من غير صوت الموبايل)</label>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px">🔊 علو الصوت <select id="vboost" style="flex:1"><option value="0">عادي</option><option value="1000">عالي</option><option value="1800">عالي جداً</option><option value="2500">أعلى حاجة</option></select></label>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="cfmic" style="width:20px;height:20px"> 🎤 بعد كل تنبيه المايك يفتح: قول "أيوه" أو "لأ مفيش" عشان أصحّح</label>
+    <div id="wakeBox" hidden>
+    <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="wakev" style="width:20px;height:20px"> 🗣️ قول "سكّتي" من غير ما تدوس (السمع على الموبايل نفسه، ومفيش صوت بيطلع برّه)</label>
+    <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="wavev" style="width:20px;height:20px"> ✋ لوّح بإيدك قدام الموبايل (فوق الشاشة) يفتح المايك</label>
+    <div class="note" id="wakeNote" style="margin-bottom:8px"></div>
+    </div>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="hudv" style="width:20px;height:20px"> 🪟 شريط شفاف فوق جوجل مابس باللي جاي قدامك</label>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="hudr" style="width:20px;height:20px"> 🎯 رادار صغير شفاف (الحاجات اللي حواليك على اتجاهك)</label>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="mosqv" style="width:20px;height:20px"> 🕌 قولّي على المساجد اللي قدامي وقت الصلاة</label>
@@ -2333,7 +2338,12 @@ function onFix(p){
   if (navOn) navUpdate(p);
   else { const ll = [p.coords.longitude, p.coords.latitude]; if (mMe) mMe.setLngLat(ll); else mMe = addMk(mkEl('', 'me'), ll[0], ll[1]); try { map.easeTo({center:ll, duration:500}); } catch(e){} }
 }
-function recNative(on){ sensWeb(on); if (NATIVE && NP.Bubble && NP.Bubble.recState) NP.Bubble.recState({on, motion:on && load('sensor', true)}).catch(() => {}); }   // ما يسألش "أسجّل؟" وهو بيسجّل
+function recNative(on){
+  sensWeb(on);
+  if (NATIVE && NP.Bubble && NP.Bubble.recState) NP.Bubble.recState({on, motion:on && load('sensor', true), wake:on && load('wakev', true), wave:on && load('wavev', true)}).then(r => {
+    if (r && on && load('wakev', true) && r.wakeAvail === false) $('wakeNote').textContent = 'الموبايل ده ما فيهوش سمع من غير نت (محتاج أندرويد ١٢ وجوجل)، فاستخدم التلويحة بإيدك.';
+  }).catch(() => {});
+}   // ما يسألش "أسجّل؟" وهو بيسجّل
 /* المطبات والطرق المكسرة من حساس الحركة وانت بتسجّل: خبطة رأسية = مطب/حفرة، واهتزاز مستمر = طريق مكسر.
    بيتعلّم المكان بعد ما يتكرر في مرتين مختلفتين (بينهم ١٠ دقايق على الأقل)، عشان مسكة الموبايل ما تتحسبش.
    في الأندرويد الحساس شغال من الـ Java (BubblePlugin.motion) وبيكمّل في الخلفية؛ في المتصفح devicemotion والشاشة مفتوحة بس. */
@@ -2410,6 +2420,24 @@ function sensStat(){
 if (NATIVE && NP.Bubble) NP.Bubble.addListener('motion', onMotion);
 $('sensor').checked = load('sensor', true);
 $('sensor').onchange = () => { put('sensor', $('sensor').checked); if (watchId !== null) recNative(true); };
+/* المستخدم: "صعب أدوس على زرار قول وأنا في الطريق". "سكّتي" بيتسمع على الموبايل نفسه (WakeService)، والتلويحة من حساس القرب. */
+if (NATIVE && NP.Bubble){
+  $('wakeBox').hidden = false;
+  $('wakev').checked = load('wakev', true); $('wavev').checked = load('wavev', true);
+  $('wakev').onchange = () => { put('wakev', $('wakev').checked); if (watchId !== null) recNative(true); };
+  $('wavev').onchange = () => { put('wavev', $('wavev').checked); if (watchId !== null) recNative(true); };
+  const wakeSaid = {};
+  NP.Bubble.addListener('wake', e => {
+    const st = e && e.state, msg = {
+      unavailable:'الموبايل ده ما فيهوش سمع من غير نت، فاستخدم التلويحة بإيدك.',
+      nolang:'بنزّل العربي على الموبايل عشان أسمع "سكّتي". لو ما اشتغلش: إعدادات جوجل ← الصوت ← التعرّف على الكلام من غير إنترنت ← العربية (مصر).',
+      noperm:'سكّتي محتاج إذن المايك عشان يسمع "سكّتي".',
+      bg:'افتح سكّتي مرة وانت في الرحلة عشان السمع يشتغل.'}[st];
+    if (!msg) return;
+    $('wakeNote').textContent = msg;
+    if (!wakeSaid[st] && (st === 'nolang' || st === 'unavailable')){ wakeSaid[st] = 1; speak(st === 'nolang' ? 'بنزّل العربي عشان أسمعك لما تقول سكّتي، استنى شوية' : 'الموبايل ده مش هيسمع كلمة سكّتي، لوّح بإيدك قدامه بدالها'); }
+  });
+}
 sensStat();
 async function startRec(){
   if (!NATIVE && !('geolocation' in navigator)){ $('msg').textContent = 'المتصفح ده مش بيدعم GPS.'; return; }

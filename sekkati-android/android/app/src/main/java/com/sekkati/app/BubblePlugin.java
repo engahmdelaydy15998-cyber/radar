@@ -70,6 +70,13 @@ public class BubblePlugin extends Plugin {
         self.notifyListeners("voice", d);
     }
 
+    /** WakeService news for the web layer: heard | unavailable | nolang | noperm | bg | wave */
+    static void wakeState(String st) {
+        if (self == null) return;
+        JSObject d = new JSObject(); d.put("state", st);
+        self.notifyListeners("wake", d);
+    }
+
     /** A Google Maps link (or any text) shared to the app, waiting for the web layer to take it. */
     private static String shared;
 
@@ -138,7 +145,67 @@ public class BubblePlugin extends Plugin {
         DriveReceiver.prefs(app()).edit().putBoolean("rec", on).apply();
         if (on) DriveReceiver.cancel(app());
         motion(on && !Boolean.FALSE.equals(call.getBoolean("motion", true)));
-        call.resolve();
+        wave(on && Boolean.TRUE.equals(call.getBoolean("wave", false)));
+        wantWake = on && Boolean.TRUE.equals(call.getBoolean("wake", false));
+        JSObject r = new JSObject();
+        r.put("wakeAvail", WakeService.available(app()));
+        r.put("wakePerm", micOk());
+        syncWake();
+        call.resolve(r);
+    }
+
+    /* "سكّتي" من غير زرار: WakeService listens on-device while a trip is recorded. */
+    private boolean wantWake, micAsked;
+    private boolean micOk() {
+        return Build.VERSION.SDK_INT < 23 || app().checkSelfPermission(android.Manifest.permission.RECORD_AUDIO) == android.content.pm.PackageManager.PERMISSION_GRANTED;
+    }
+    private void syncWake() {
+        if (!wantWake) { if (WakeService.running()) WakeService.stop(app()); return; }
+        if (!WakeService.available(app())) { wakeState("unavailable"); return; }
+        if (!micOk()) {
+            if (!micAsked && getActivity() != null && Build.VERSION.SDK_INT >= 23) {
+                micAsked = true;
+                getActivity().requestPermissions(new String[]{android.Manifest.permission.RECORD_AUDIO}, 41);
+            }
+            return;
+        }
+        try { WakeService.start(app()); } catch (Exception e) { wakeState("bg"); }
+    }
+
+    @Override
+    protected void handleOnResume() {
+        super.handleOnResume();
+        if (wantWake && !WakeService.running()) syncWake();   // after the mic permission dialog, or a failed start from the background
+    }
+
+    /* ✋ تلويحة بالإيد قدام الموبايل (حساس القرب) تفتح المايك: near, then far again within 0.1-1.5 s. */
+    private SensorEventListener waveL;
+    private long nearAt, lastWave;
+    private void wave(boolean on) {
+        SensorManager sm = (SensorManager) app().getSystemService(Context.SENSOR_SERVICE);
+        if (sm == null) return;
+        if (waveL != null) { sm.unregisterListener(waveL); waveL = null; }
+        if (!on) return;
+        final Sensor px = sm.getDefaultSensor(Sensor.TYPE_PROXIMITY, true) != null
+                ? sm.getDefaultSensor(Sensor.TYPE_PROXIMITY, true) : sm.getDefaultSensor(Sensor.TYPE_PROXIMITY);
+        if (px == null) return;
+        nearAt = 0;
+        waveL = new SensorEventListener() {
+            @Override public void onSensorChanged(SensorEvent e) {
+                long t = System.currentTimeMillis();
+                boolean near = e.values[0] < Math.min(px.getMaximumRange(), 5f);
+                if (near) { nearAt = t; return; }
+                long d = nearAt == 0 ? -1 : t - nearAt;
+                nearAt = 0;
+                if (d >= 80 && d <= 1500 && t - lastWave > 4000) {
+                    lastWave = t;
+                    wakeState("wave");
+                    main.post(() -> startVoice());
+                }
+            }
+            @Override public void onAccuracyChanged(Sensor s, int a) {}
+        };
+        sm.registerListener(waveL, px, SensorManager.SENSOR_DELAY_NORMAL);
     }
 
     /* Bumps and broken roads from the accelerometer while a trip is recorded (keeps working in the background,
@@ -187,6 +254,7 @@ public class BubblePlugin extends Plugin {
     }
 
     private void startVoice() {
+        if (WakeService.command()) return;   // the on-device listener has the mic already: no dialog needed (works in the background too)
         Intent i = new Intent(app(), VoiceActivity.class);
         i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_NO_ANIMATION);
         app().startActivity(i);
@@ -255,9 +323,15 @@ public class BubblePlugin extends Plugin {
      *  Sekkati talks and resume right after, so the alert is never buried under the music. */
     private AudioFocusRequest navFocus;
     private int focusHolders;
-    private final Runnable focusRelease = () -> { if (focusHolders == 0) abandonFocus(); };
+    private final Runnable focusRelease = () -> {
+        if (focusHolders != 0) return;
+        abandonFocus();
+        if (wakePaused) { wakePaused = false; WakeService.resume(); }
+    };
+    private boolean wakePaused;
 
     private void holdFocus() {
+        if (!wakePaused) { wakePaused = true; WakeService.pause(); }   // so "سكّتي" isn't heard from our own voice
         focusHolders++;
         main.removeCallbacks(focusRelease);
         if (navFocus != null) return;
