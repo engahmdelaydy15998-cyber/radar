@@ -1644,14 +1644,59 @@ const CAR_SVG = '<svg viewBox="0 0 48 72"><defs>'
   + '<rect x="9" y="5.5" width="8" height="3.2" rx="1.6" fill="#fffbe0"/><rect x="31" y="5.5" width="8" height="3.2" rx="1.6" fill="#fffbe0"/>'
   + '<rect x="8" y="63" width="9" height="3" rx="1.5" fill="#e53935"/><rect x="31" y="63" width="9" height="3" rx="1.5" fill="#e53935"/></svg>';
 let mCar = null, camFree = 0, camT = 0, carPos = null;
+/* حركة ناعمة زي جوجل: الـ GPS بييجي كل ثانية تقريباً، فبنرسم العربية والكاميرا كل فريم (requestAnimationFrame):
+   بنكمّل الحركة من آخر نقطة بسرعتها واتجاهها لحد ثانية ونص (توقّع)، وبنقرّب المعروض من المتوقع بنعومة، والاتجاه نفس الكلام.
+   الزوم بيبعد مع السرعة. الكاميرا بتتحرك بـ jumpTo كل فريم بدل easeTo كل نقطة (اللي كانت بتعمل نطّة كل ثانية). */
+const anim = {fix:null, vel:{e:0, n:0}, disp:null, hd:0, zoom:17, raf:0, last:0, blend:null};
 function carMarker(me){                            // عربية نايمة على الخريطة وبتلف باتجاهك (حتى لو لفّيت الخريطة بإيدك)
   if (!mCar){ const el = mkEl('', 'car'); el.innerHTML = CAR_SVG;
     try { mCar = new ML.Marker({element:el, anchor:'center', rotationAlignment:'map', pitchAlignment:'viewport'}).setLngLat([me.lon, me.lat]).addTo(map); } catch(e){ mCar = addMk(el, me.lon, me.lat); } }
-  mCar.setLngLat([me.lon, me.lat]); try { mCar.setRotation(heading); } catch(e){}
 }
-function camFollow(dur){                           // الكاميرا ورا العربية زي جوجل
+function animFix(me, spd){                         // نقطة GPS جديدة: نحسب السرعة كمتجه (من آخر نقطتين، أو من السرعة والاتجاه)
+  const now = performance.now(), f = anim.fix, k = Math.cos(me.lat * Math.PI / 180) * 111320;
+  let ve = 0, vn = 0;
+  if (f && now - f.t > 200 && now - f.t < 4000){ const dt = (now - f.t) / 1000; ve = (me.lon - f.lon) * k / dt; vn = (me.lat - f.lat) * 111320 / dt; }
+  else if (spd > 3){ const a = heading * Math.PI / 180, v = spd / 3.6; ve = v * Math.sin(a); vn = v * Math.cos(a); }
+  if (spd < 3){ ve = 0; vn = 0; }                  // واقف: ما نزحلقش العربية من الـ GPS اللي بيترعش
+  anim.vel = {e:ve, n:vn}; anim.fix = {lat:me.lat, lon:me.lon, t:now, spd};
+  if (!anim.disp) anim.disp = {lat:me.lat, lon:me.lon}, anim.hd = heading;
+  if (!anim.raf) anim.raf = requestAnimationFrame(animTick);
+}
+function animTick(t){
+  anim.raf = 0; if (!navOn || !anim.fix || !mCar) return;
+  const dt = Math.min(0.1, anim.last ? (t - anim.last) / 1000 : 0.016); anim.last = t;
+  const f = anim.fix, ahead = Math.min(1.5, (t - f.t) / 1000), k = Math.cos(f.lat * Math.PI / 180) * 111320;
+  const tgt = {lat:f.lat + anim.vel.n * ahead / 111320, lon:f.lon + anim.vel.e * ahead / k};
+  const d = anim.disp, jump = hav(d, tgt);
+  if (jump > 150){ d.lat = tgt.lat; d.lon = tgt.lon; }       // نطّة كبيرة (GPS رجع بعد ما قطع): ننقل على طول
+  else { const a = 1 - Math.exp(-dt / 0.22); d.lat += (tgt.lat - d.lat) * a; d.lon += (tgt.lon - d.lon) * a; }
+  const dh = ((heading - anim.hd + 540) % 360) - 180; anim.hd = (anim.hd + dh * (1 - Math.exp(-dt / 0.35)) + 360) % 360;
+  const zt = f.spd > 90 ? 15.8 : f.spd > 60 ? 16.4 : f.spd > 30 ? 16.9 : 17.4; anim.zoom += (zt - anim.zoom) * (1 - Math.exp(-dt / 1.5));
+  carPos = {lat:d.lat, lon:d.lon};
+  try { mCar.setLngLat([d.lon, d.lat]); mCar.setRotation(anim.hd); } catch(e){}
+  if (!camFree && !navMin) try {
+    const c = {lon:d.lon, lat:d.lat, zoom:anim.zoom, pitch:northUp ? 0 : 55, bearing:northUp ? 0 : anim.hd}, B = anim.blend;
+    if (B){                                        // رجوع للعربية: من مكان الكاميرا الحالي للعربية وهي ماشية، بزوم متحرك
+      const u = Math.min(1, (t - B.t0) / B.ms), e = u < 0.5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2, L = (x, y) => x + (y - x) * e;
+      const db = ((c.bearing - B.bearing + 540) % 360) - 180;
+      c.lon = L(B.lon, c.lon); c.lat = L(B.lat, c.lat); c.zoom = L(B.zoom, c.zoom); c.pitch = L(B.pitch, c.pitch); c.bearing = B.bearing + db * e;
+      if (u >= 1) anim.blend = null;
+    }
+    map.jumpTo({center:[c.lon, c.lat], zoom:c.zoom, pitch:c.pitch, bearing:c.bearing, padding:CAM_PAD});
+  } catch(e){}
+  anim.raf = requestAnimationFrame(animTick);
+}
+function animStop(){ if (anim.raf) cancelAnimationFrame(anim.raf); anim.raf = 0; anim.fix = null; anim.disp = null; anim.last = 0; }
+document.addEventListener('visibilitychange', () => { if (!document.hidden && navOn && anim.fix && !anim.raf) anim.raf = requestAnimationFrame(animTick); });
+const CAM_PAD = {top:280, bottom:60, left:0, right:0};
+function camFollow(dur){                           // الكاميرا ورا العربية زي جوجل (رجوع متحرك بزوم؛ بعده الفريمات بتكمّل)
   if (!carPos || navMin) return;
-  try { map.easeTo({center:[carPos.lon, carPos.lat], zoom:17, pitch:northUp ? 0 : 55, bearing:northUp ? 0 : heading, duration:dur == null ? 800 : dur, padding:{top:280, bottom:60, left:0, right:0}, essential:true}); } catch(e){}
+  const ms = dur == null ? 800 : dur;
+  if (anim.raf) try {                              // الفريمات شغالة: هي اللي تعمل الحركة (عشان العربية ما تهربش من الكاميرا وهي بترجع)
+    map.setPadding(CAM_PAD); const c = map.getCenter();
+    anim.blend = {t0:performance.now(), ms:Math.max(ms, 700), lon:c.lng, lat:c.lat, zoom:map.getZoom(), pitch:map.getPitch(), bearing:map.getBearing()}; return;
+  } catch(e){}
+  try { map.easeTo({center:[carPos.lon, carPos.lat], zoom:anim.zoom, pitch:northUp ? 0 : 55, bearing:northUp ? 0 : (anim.disp ? anim.hd : heading), duration:ms, padding:CAM_PAD, essential:true}); } catch(e){}
 }
 function camUser(){                                // حرّكت الخريطة بإيدك: نسيبها، ونرجع على العربية لوحدنا بعد ٨ ثواني
   if (!navOn || navMin) return;
@@ -1683,8 +1728,9 @@ function followCar(p, me, spd){                    // الخريطة بتلف م
   if (raw == null || isNaN(raw)){ raw = null; if (!hdFrom) hdFrom = me; else if (hav(hdFrom, me) > 12){ raw = brg(hdFrom, me); hdFrom = me; } }
   if (raw != null && spd > 5){ raw = roadDir(me, raw); const d = ((raw - heading + 540) % 360) - 180; heading = (heading + d * 0.6 + 360) % 360; }
   if (mMe){ mMe.remove(); mMe = null; }
-  carPos = me; carMarker(me); if (!navMin) driveTheme(true);
-  if (!camFree) camFollow();
+  if (!carPos) carPos = me; carMarker(me); if (!navMin) driveTheme(true);
+  const first = !anim.fix; animFix(me, spd);
+  if (first && !camFree) camFollow(600);
 }
 async function startFree(quiet){                    // قيادة من غير وجهة: تسجيل + تنبيهات + أرقام الطريق علطول
   if (navOn) return;
@@ -1950,7 +1996,7 @@ async function reroute(me){
 function exitNav(){
   if (!navOn) return;
   ghost = null; $('ntext').style.color = '';
-  navMin = false; $('navPill').hidden = true; $('recenter').hidden = true; camFree = 0; clearTimeout(camT); carPos = null; if (mCar){ mCar.remove(); mCar = null; }
+  navMin = false; $('navPill').hidden = true; $('recenter').hidden = true; camFree = 0; clearTimeout(camT); carPos = null; animStop(); if (mCar){ mCar.remove(); mCar = null; }
   navOn = false; nav = null; lastPos = null; hdFrom = null; $('nnext').hidden = true; overlaySet(null);
   document.body.classList.remove('nav'); $('nav').hidden = true; $('nrad').hidden = true; $('netal').textContent = 'الوصول';
   ['alt', 'ask', 'rpt', 'cl'].forEach(i => $(i).hidden = true);
