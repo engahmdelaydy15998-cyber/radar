@@ -2139,7 +2139,7 @@ async function ttFetch(url, init){
     const r = await fetch(url, {...(init || {}), signal:ctl.signal});
     ttErr = r.ok ? 0 : r.status; ttStatus();
     return r.ok ? await r.json() : null;
-  } catch(e){ return null; } finally { clearTimeout(to); }
+  } catch(e){ ttErr = -1; ttStatus(); return null; } finally { clearTimeout(to); }
 }
 async function ttRoutes(a, b, pts){                // pts = الطريق الحالي ([lon,lat]) عشان نعرف وقته بالزحمة ونجيب بدائل أحسن منه
   const k = tkey(); if (!k) return null;
@@ -2244,7 +2244,7 @@ async function ttTick(){                           // بيتنادى من navUpd
 }
 $('tkey').value = tkey();
 $('tkeySave').onclick = () => { try { localStorage.setItem('sekkati-tkey', $('tkey').value.trim()); } catch(e){} ttErr = 0; ttStatus();
-  if (tkey()) ttRoutes({lat:30.0444, lon:31.2357}, {lat:30.0626, lon:31.2497}).then(r => { if (r) ttStatus(); }); };
+  if (tkey()){ $('tkeyNote').textContent = '⏳ بجرّب المفتاح…'; ttRoutes({lat:30.0444, lon:31.2357}, {lat:30.0626, lon:31.2497}).then(r => { if (!r && !ttErr) ttErr = -1; ttStatus(); }); } };
 $('tkeyClear').onclick = () => { try { localStorage.removeItem('sekkati-tkey'); } catch(e){} $('tkey').value = ''; ttErr = 0; ttStatus(); };
 ttStatus();
 
