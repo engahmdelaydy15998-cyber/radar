@@ -1118,7 +1118,7 @@ let sigPois = [];                                  // إشارات المرور 
 const poiKey = q => (q.kind || 'radar') + q.lat.toFixed(4) + q.lon.toFixed(4);
 let wrongPois = load('wrongpois', {}), cfAsked = {};
 const isWrong = q => { const n = wrongPois[poiKey(q)] || 0; return n >= 2 || (n >= 1 && (q.src === 'sensor' || q.src === 'learn')); };
-const allPois0 = () => myPois.map(p => ({...p, src:p.src === 'sensor' ? 'sensor' : 'me'})).concat(osmPois, sigPois, sharedPois, spots.filter(x => x.n >= 2).map(x => ({lat:x.lat, lon:x.lon, kind:'spot', max:0, src:'learn'})));
+const allPois0 = () => myPois.map(p => ({...p, src:p.src === 'sensor' ? 'sensor' : 'me'})).concat(osmPois, sigPois, sharedPois, spots.filter(x => x.n >= 2).map(x => ({lat:x.lat, lon:x.lon, kind:'signal', max:0, src:'learn'})));   // وقفة في نفس المكان في رحلتين = إشارة ("لأ" بعد التنبيه بتشيلها)
 const allPois = () => { const a = allPois0(); return Object.keys(wrongPois).length ? a.filter(q => !isWrong(q)) : a; };
 /* 📡 بلاغات مشتركة بين السواقين (سيرفر سكّتي على Cloudflare): من غير حساب ولا اسم، بس "إيه وفين".
    أي بلاغ بتعمله بيروح للسيرفر، وكل ٣ دقايق وانت سايق بنجيب اللي بلّغ عنه غيرك حواليك. */
@@ -1173,7 +1173,7 @@ function fastStops(P){                             // وقفة قصيرة (٨ث-
   return out;
 }
 function learnSpots(t){
-  const known = allPois().filter(q => q.kind !== 'spot'), news = [], promoted = [];
+  const known = allPois().filter(q => q.src !== 'learn' && q.kind !== 'badroad'), news = [], promoted = [];   // الطريق المكسر (آلاف النقط) ما يمنعش التعلّم
   fastStops(unpack(t.pts)).filter(s => !known.some(q => hav(q, s) < 150)).forEach(s => {
     const h = spots.find(x => hav(x, s) < 80);
     if (!h){ const x = {lat:s.lat, lon:s.lon, n:1, trips:[t.id]}; spots.push(x); news.push(x); }
@@ -1852,7 +1852,7 @@ function freeUpdate(p){
     const a = ((brg(me, q) - heading + 540) % 360 - 180) * Math.PI / 180;
     if (Math.cos(a) > 0.5 && Math.abs(d * Math.sin(a)) < (minor ? 25 : 35) && facesMe(q, heading)){ if (minor){ nb = q; db = d; } else { np = q; dp = d; } }
   });
-  if (nb && spd > 20){ const k = 'b' + nb.lat.toFixed(4) + nb.lon.toFixed(4); if (db <= lead && db > 30 && !nav.spoken[k]){ nav.spoken[k] = 1; if (nb.kind !== 'badroad' || Date.now() - (nav.badAt || 0) > 90000){ if (nb.kind === 'badroad') nav.badAt = Date.now(); alertSay(nb, POI_AR[nb.kind] + ' بعد ' + distWord(db), true); } } }
+  if (nb && spd > 20){ const k = 'b' + nb.lat.toFixed(4) + nb.lon.toFixed(4); if (db <= lead && db > 30 && !nav.spoken[k]){ nav.spoken[k] = 1; if (nb.kind !== 'badroad' || Date.now() - (nav.badAt || 0) > 90000){ if (nb.kind === 'badroad') nav.badAt = Date.now(); alertSay(nb, POI_AR[nb.kind] + ' بعد ' + distWord(db), nb.kind !== 'badroad' || nb.src !== 'osm'); } } }
   const kind = np ? (np.kind || 'radar') : '', over = np && kind === 'radar' && np.max && spd > np.max + 3;
   $('nspdc').classList.toggle('over', !!over);
   $('nrad').hidden = !np;
@@ -1874,7 +1874,7 @@ function freeUpdate(p){
   } else nav.slowSince = 0;
   if (speedWarn(me, spd, null, np && kind === 'radar' && dp < 300 ? np : null)) $('nspdc').classList.add('over');
   hudTick(me, spd, null);
-  slowAsk(spd, (np && dp < 400) || (nb && db < 220));
+  slowAsk(spd, me);
 }
 function navUpdate(p){
   if (!nav) return;
@@ -1897,7 +1897,7 @@ function navUpdate(p){
     if (!nav.slowSince) nav.slowSince = Date.now();
     else if (Date.now() - nav.slowSince > 25000 && Date.now() - nav.lastAsk > 180000 && here > 80 && rem > 200) askWhy();
   } else nav.slowSince = 0;
-  if (rem > 200) slowAsk(spd, nav.pois.some(q => q.at > here - 50 && q.at - here < 400));
+  if (rem > 200) slowAsk(spd, me);
   hudTick(me, spd, here);
   ttTick();
 }
@@ -1917,7 +1917,7 @@ function navRender(speed, off){
   $('nrem').textContent = arab(Math.max(1, Math.round(remSec / 60))) + ' د';
   $('nremkm').textContent = fmtD(rem);
   const nbp = n.pois.find(r => r.at > here && MINOR[r.kind]), lead = minorLead(speed);
-  if (nbp && speed > 20 && nbp.at - here <= lead && nbp.at - here > 30 && !n.spoken['b' + Math.round(nbp.at)]){ n.spoken['b' + Math.round(nbp.at)] = 1; if (!isWrong(nbp)) alertSay(nbp, POI_AR[nbp.kind] + ' بعد ' + distWord(nbp.at - here), true); }
+  if (nbp && speed > 20 && nbp.at - here <= lead && nbp.at - here > 30 && !n.spoken['b' + Math.round(nbp.at)]){ n.spoken['b' + Math.round(nbp.at)] = 1; if (!isWrong(nbp) && (nbp.kind !== 'badroad' || Date.now() - (n.badAt || 0) > 90000)){ if (nbp.kind === 'badroad') n.badAt = Date.now(); alertSay(nbp, POI_AR[nbp.kind] + ' بعد ' + distWord(nbp.at - here), nbp.kind !== 'badroad' || nbp.src !== 'osm'); } }
   const np = n.pois.find(r => r.at > here && !MINOR[r.kind]), dp = np ? np.at - here : 0, over = np && np.kind === 'radar' && np.max && speed > np.max + 3;
   $('nspdc').classList.toggle('over', !!over);
   $('nrad').hidden = !(np && dp <= 2000);
@@ -2034,7 +2034,7 @@ fillSheet('rptg', true); fillSheet('askg', true);
 function hideSheets(){ ['ask', 'rpt', 'cl'].forEach(i => $(i).hidden = true); }
 $('nreport').onclick = () => { const h = $('rpt').hidden; hideSheets(); $('rpt').hidden = !h; };
 /* هدّيت فجأة من سرعة عالية؟ نسألك ونسمعك مرة واحدة، بدل ما المايك يفضل فاتح طول الطريق */
-const MINOR = {bump:1, signal:1};                 // تنبيه قصير قبلها بحوالي ١٥ ثانية، ومن غير ما تخبّي رادار بعدها
+const MINOR = {bump:1, signal:1, badroad:1};   // v70: الطريق المكسر هنا كمان (نقطه كتير، كانت بتخبّي الرادار اللي بعدها)                 // تنبيه قصير قبلها بحوالي ١٥ ثانية، ومن غير ما تخبّي رادار بعدها
 const minorLead = spd => Math.min(650, Math.max(200, spd / 3.6 * 15));   // v60: ١٥ ثانية بدل ٩ (المستخدم: "٩ ثواني ممكن ما ألحقش")
 const distWord = d => {                            // بس المسافات اللي متسجلة بصوت Gemini (لو مش متسجلة بنقرّب لأقل، الجهة الأأمن)
   const w = m => m <= 100 ? 'مية متر' : m === 150 ? 'ميت وخمسين متر' : egWords(m) + ' متر';
@@ -2076,14 +2076,26 @@ function speedWarn(me, spd, here, radar){
   if (now - overSince > 4000 && now - overSaid > 60000){ overSaid = now; speak('هدّي، انت فوق الحد'); speak('الحد ' + arab(lim)); }
   return true;
 }
-function slowAsk(spd, expected){                   // أي تهدية واضحة: من 45+ لأقل من نصها، أو لأقل من 20
+/* التهدية مفهومة بس لو الحاجة دي قريبة فعلاً: إشارة (ومنها الوقفات المتكررة)/مطب ١٥٠ م، رادار ٢٥٠، كارتة/لجنة ٤٠٠، طريق مكسر لو انت جواه (٨٠ م).
+   (قبل كده أي حاجة لحد ٤٠٠ م كانت بتلغي السؤال، ونقط الطريق المكسر من OSM كتير جداً فـ"هدّيت ليه؟" اختفت) */
+const SLOW_NEAR = {signal:150, bump:150, radar:250, toll:400, checkpoint:400, uturn:150, badroad:80};
+function slowExpected(me){
+  return allPois().some(q => {
+    const lim = SLOW_NEAR[q.kind || 'radar']; if (!lim) return false;
+    const d = hav(me, q); if (d > lim) return false;
+    if (d < 40) return true;                        // لسه عديتها أو واقف عندها
+    const a = ((brg(me, q) - heading + 540) % 360 - 180) * Math.PI / 180;
+    return Math.cos(a) > 0.5 && Math.abs(d * Math.sin(a)) < 35;
+  });
+}
+function slowAsk(spd, me){                   // أي تهدية واضحة: من 45+ لأقل من نصها، أو لأقل من 20
   const now = Date.now(), H = nav.spdHist || (nav.spdHist = []);
   H.push([now, spd]); while (H.length && now - H[0][0] > 60000) H.shift();
   const before = H.filter(h => now - h[0] > 15000 && now - h[0] < 45000).map(h => h[1]);
   if (before.length < 4) return;
   const was = before.reduce((a, b) => a + b, 0) / before.length;
   if (was < 45 || !(spd < 20 || spd < was * 0.5)) return;
-  if (expected || now - nav.lastAsk < 120000) return;   // رادار/كارتة/مطب/إشارة قدامك = التهدية مفهومة
+  if (now - nav.lastAsk < 120000 || slowExpected(me)) return;   // رادار/كارتة/مطب/إشارة قدامك = التهدية مفهومة
   nav.lastAsk = now; nav.spdHist = [];
   speak('هدّيت ليه؟ في حاجة؟', () => voiceReport(true), {listen:true});
 }
