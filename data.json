@@ -1,7 +1,318 @@
 {
- "updated": "2026-11-29T17:46:38Z",
+ "updated": "2026-11-30T00:07:31Z",
  "demo": false,
  "items": [
+  {
+   "id": "af-httpssimonwillisonnet2026Nov29lennyspodcast",
+   "cat": "agents",
+   "src": "Simon Willison",
+   "ts": "2026-11-29T23:58:09Z",
+   "t": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "s": "",
+   "tags": [
+    "مدونة"
+   ],
+   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "ta": "بودكاست ليني: لقد تم حل مشكلة البرمجة، فماذا نفعل الآن؟ - سيمون ويليسون",
+   "h": "بعد أن أصبحت كتابة الكود محسومة، ماذا بعد؟",
+   "x": "نقاش مهم مع Simon Willison حول مستقبل البرمجة ودور الـ AI الـ agents في التطوير.",
+   "tg": [
+    "Coding",
+    "AI"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "hn-50693623",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T23:36:54Z",
+   "t": "Cyanobacterium can adapt to simulated Martian conditions",
+   "s": "16 نقطة، 1 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+   "url2": "https://news.ycombinator.com/item?id=50693623",
+   "ta": "يمكن للبكتيريا الزرقاء أن تتكيف مع ظروف المريخ المحاكاة"
+  },
+  {
+   "id": "hn-50693326",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T23:03:10Z",
+   "t": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
+   "s": "34 نقطة، 8 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
+   "url2": "https://news.ycombinator.com/item?id=50693326",
+   "ta": "هل تقلل مستويات ثاني أكسيد الكربون في الغلاف الجوي من ذكائنا وتجعلنا قلقين؟"
+  },
+  {
+   "id": "af-httpssimonwillisonnet2026Nov29sqliteutils",
+   "cat": "agents",
+   "src": "Simon Willison",
+   "ts": "2026-11-29T22:28:22Z",
+   "t": "sqlite-utils 4.2.2",
+   "s": "",
+   "tags": [
+    "مدونة"
+   ],
+   "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+   "ta": "استخدامات SQLite 4.2.2"
+  },
+  {
+   "id": "hn-50692780",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T22:06:00Z",
+   "t": "ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants",
+   "s": "105 نقطة، 61 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops",
+   "url2": "https://news.ycombinator.com/item?id=50692780",
+   "ta": "تعمل إدارة الهجرة والجمارك على زيادة استخدامها لكاميرات القطيع لإلقاء القبض على المهاجرين"
+  },
+  {
+   "id": "yt-x3yOW8o0f3U",
+   "cat": "long",
+   "src": "YouTube",
+   "ts": "2026-11-29T21:42:58Z",
+   "t": "Learn Reactjs #42 - Filter Special Courses With Checkbox",
+   "s": "Filter Special Courses With Checkbox Lessons & Assignments: https://elzero.org/courses/reactjs Text Course: https://elzero.org/text-courses/reactjs",
+   "tags": [
+    "Elzero Web School"
+   ],
+   "url": "https://www.youtube.com/watch?v=x3yOW8o0f3U",
+   "ta": "تعلم Reactjs #42 - تصفية الدورات التدريبية الخاصة باستخدام مربع الاختيار",
+   "sa": "تصفية الدورات الخاصة باستخدام خانة الاختيار للدروس والواجبات: https://elzero.org/courses/reactjs الدورة النصية: https://elzero.org/text-courses/reactjs"
+  },
+  {
+   "id": "gh-1477040421",
+   "cat": "arch",
+   "src": "GitHub",
+   "ts": "2026-11-29T20:39:04Z",
+   "t": "Pouria-khosravi/revit-agent: Lets Codex, Claude Desktop and Claude Code open, inspect and edit Revit models; every edi…",
+   "s": "0 نجمة، لغة Python",
+   "tags": [
+    "Add-in"
+   ],
+   "url": "https://github.com/Pouria-khosravi/revit-agent",
+   "ta": "Pouria-khosravi/revit-agent: يتيح لـ Codex وClaude Desktop وClaude Code فتح نماذج Revit وفحصها وتحريرها؛ كل إيدي…",
+   "h": "تحكم في نماذج Revit باستخدام Claude",
+   "x": "مكتبة جديدة تتيح لـ Claude Desktop وClaude Code فتح وفحص وتعديل نماذج Revit مباشرة.",
+   "tg": [
+    "Revit",
+    "AI",
+    "Python"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "hn-50691466",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T19:54:02Z",
+   "t": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "s": "121 نقطة، 67 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+   "url2": "https://news.ycombinator.com/item?id=50691466",
+   "ta": "لقد حقق الأنثروبي تقدمًا كبيرًا في تحليل الشفرات النظري"
+  },
+  {
+   "id": "gh-1476999466",
+   "cat": "arch",
+   "src": "GitHub",
+   "ts": "2026-11-29T19:46:03Z",
+   "t": "Pouria-khosravi/revit-mcp-agent: MCP server that lets AI agents inspect and edit Revit models with undoable transactions a…",
+   "s": "0 نجمة، لغة Python",
+   "tags": [
+    "Add-in"
+   ],
+   "url": "https://github.com/Pouria-khosravi/revit-mcp-agent",
+   "ta": "Pouria-khosravi/revit-mcp-agent: خادم MCP الذي يسمح لوكلاء الذكاء الاصطناعي بفحص نماذج Revit وتحريرها من خلال المعاملات غير القابلة للإلغاء...",
+   "h": "اربط الـ AI والـ Revit عبر الـ MCP",
+   "x": "أداة جديدة تتيح للـ agents تعديل وفحص نماذج Revit عبر transactions قابلة للتراجع.",
+   "tg": [
+    "Revit",
+    "MCP",
+    "agents"
+   ],
+   "tp": "mcp"
+  },
+  {
+   "id": "hn-50690687",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T18:35:17Z",
+   "t": "Show HN: Flat fee inference limited by speed, not tokens",
+   "s": "24 نقطة، 24 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://wideband.dev/app?promo=HACKERNEWS",
+   "url2": "https://news.ycombinator.com/item?id=50690687",
+   "ta": "إظهار HN: استدلال الرسوم الثابتة محدود بالسرعة، وليس بالرموز المميزة"
+  },
+  {
+   "id": "yt-n0KQsD0xON8",
+   "cat": "long",
+   "src": "YouTube",
+   "ts": "2026-11-29T18:22:25Z",
+   "t": "I Let an Uncensored AI Hack My Own Server (1 Critical Flaw)",
+   "s": "🔗 Hermes + 1,000 FREE AI Credits: https://www.hostinger.fr/hermes2 🎁 Promo Code: GOHERMES 📄 Venice : https://venice.ai/chat?ref=HMnVG_ These AIs neve…",
+   "tags": [
+    "Dr Firas"
+   ],
+   "url": "https://www.youtube.com/watch?v=n0KQsD0xON8",
+   "ta": "سمحت للذكاء الاصطناعي غير الخاضع للرقابة باختراق خادمي الخاص (عيب فادح واحد)",
+   "sa": "🔗 Hermes + 1000 رصيد مجاني للذكاء الاصطناعي: https://www.hostinger.fr/hermes2 🎁 الرمز الترويجي: GOHERMES 📄 البندقية: https://venice.ai/chat?ref=HMnVG_ هذه الذكاءات الاصطناعيّة لا…",
+   "h": "ذكاء اصطناعي غير مقيد يخترق سيرفر",
+   "x": "تجربة مثيرة لـ AI غير خاضع للرقابة وهو بيخترق سيرفر وبيكشف ثغرة حرجة.",
+   "tg": [
+    "AI",
+    "Security"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "yt-_pCZM2kwuW0",
+   "cat": "long",
+   "src": "YouTube",
+   "ts": "2026-11-29T18:18:44Z",
+   "t": "Learn Reactjs #41 - Filter Courses By Type And Price",
+   "s": "Filter Courses By Type And Price Lessons & Assignments: https://elzero.org/courses/reactjs Text Course: https://elzero.org/text-courses/reactjs",
+   "tags": [
+    "Elzero Web School"
+   ],
+   "url": "https://www.youtube.com/watch?v=_pCZM2kwuW0",
+   "ta": "تعلم Reactjs #41 - تصفية الدورات حسب النوع والسعر",
+   "sa": "تصفية الدورات حسب النوع والسعر. الدروس والواجبات: https://elzero.org/courses/reactjs الدورة النصية: https://elzero.org/text-courses/reactjs",
+   "h": "فلترة الكورس حسب النوع والسعر بـ React",
+   "x": "درس جديد من إلعيرو لتعلم Reactjs وإضافة نظام فلترة متطور.",
+   "tg": [
+    "React",
+    "Courses"
+   ],
+   "tp": "courses"
+  },
+  {
+   "id": "hn-50690417",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T18:04:50Z",
+   "t": "Have You Tried Using Your Agent?",
+   "s": "30 نقطة، 24 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
+   "url2": "https://news.ycombinator.com/item?id=50690417",
+   "ta": "هل حاولت استخدام وكيلك؟",
+   "h": "هل جربت تشغل الـ Agent الخاص بك؟",
+   "x": "نقاش تقني ممتع عن مدى اعتمادنا الفعلي على الـ agents في الشغل اليومي.",
+   "tg": [
+    "AI",
+    "Agents"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "yt-Xu_NnFQCUzI",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-11-29T18:01:50Z",
+   "t": "4 lines and Claude edits your video: the brief I give it",
+   "s": "I didn't edit this reel: Claude did it last night, on its own. The script, the format, the style, the plan: the 4 lines I give it every time. All 4 l…",
+   "tags": [
+    "Dr Firas"
+   ],
+   "url": "https://www.youtube.com/shorts/Xu_NnFQCUzI",
+   "sa": "لم أقم بتحرير هذه البكرة: لقد فعلها كلود الليلة الماضية بمفرده. النص، التنسيق، الأسلوب، الخطة: الأسطر الأربعة التي أقدمها في كل مرة. الكل 4 لتر…",
+   "h": "خلي Claude يعدل فيديوهاتك لوحده",
+   "x": "4 سطور برومبت بس تخلّي Claude يمسك الـ reel من أوه لأخرة ويعدله بالكامل.",
+   "tg": [
+    "Claude",
+    "Automation"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "yt-wLnslF65GWU",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-11-29T17:56:35Z",
+   "t": "AI Thinks More Like You Than You Realize...",
+   "s": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co…",
+   "tags": [
+    "Matthew Berman"
+   ],
+   "url": "https://www.youtube.com/shorts/wLnslF65GWU",
+   "ta": "الذكاء الاصطناعي يفكر مثلك أكثر مما تدرك...",
+   "sa": "انضم إلى رسالتي الإخبارية للحصول على تحديثات منتظمة للذكاء الاصطناعي 👇🏼 https://forwardfuture.com روابطي 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co...",
+   "h": "الذكاء الاصطناعي بيفكر زيك بالظبط",
+   "x": "نظرة على تطور الـ AI وازاي بقا بيحاكي طريقة تفكيرنا بشكل مرعب.",
+   "tg": [
+    "AI",
+    "Future"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "hn-50689903",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-11-29T17:12:02Z",
+   "t": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+   "s": "182 نقطة، 67 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://arxiv.org/abs/2611.27425",
+   "url2": "https://news.ycombinator.com/item?id=50689903",
+   "ta": "TrojanMaxxing: أبواب خلفية VLM ذات لقطة واحدة مع برمجة مساحة الوزن",
+   "h": "حقن الأكواد الضارة في الـ VLM",
+   "x": "تلاعب في الـ weight-space عشان تزرع backdoors في نماذج الرؤية الحاسوبية.",
+   "tg": [
+    "AI",
+    "Security"
+   ]
+  },
+  {
+   "id": "hn-50689523",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T16:37:15Z",
+   "t": "Spectral imaging through time – Elad Orbach",
+   "s": "24 نقطة، 3 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
+   "url2": "https://news.ycombinator.com/item?id=50689523",
+   "ta": "التصوير الطيفي عبر الزمن – إيلاد أورباخ"
+  },
+  {
+   "id": "hn-50689520",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T16:37:00Z",
+   "t": "Gigabyte GPU stutters traced to RGB lighting software",
+   "s": "14 نقطة، 3 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team",
+   "url2": "https://news.ycombinator.com/item?id=50689520",
+   "ta": "تلعثم معالج رسومات Gigabyte يرجع إلى برنامج إضاءة RGB"
+  },
   {
    "id": "hn-50689321",
    "cat": "arch",
@@ -13,7 +324,28 @@
     "نقاش"
    ],
    "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408",
-   "url2": "https://news.ycombinator.com/item?id=50689321"
+   "url2": "https://news.ycombinator.com/item?id=50689321",
+   "ta": "الديمقراطيون يستهدفون الثغرات الضريبية التي يحبها مليارديرات التكنولوجيا الأمريكيون"
+  },
+  {
+   "id": "gn-claudecodetakesupto62morestepswhentolditscodewilltrainanothe",
+   "cat": "agents",
+   "src": "Wccftech",
+   "ts": "2026-11-29T15:59:33Z",
+   "t": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGZuak9jZjhRcEtTdlplaWpDMm9YSlk1V1huSlh4UndMRjd6YzF0Y3ZZYXltaGJMbk1ZZEFXdkFhSmNNaE8teHlPaU1sUjlCOEEwVzRhWDJneVJJV05pX0FXV2JUc3VMZUgwNUlXOVRacHF3R04ydUM3R1JDTWNwNkY0ZU1QN1MzYlpIWGtPR2hYRzRUOHhqNU5jaG9jY2s0NVQ2a1hpbjBPZXBDRFBkRUVUcXhoeUJtZmQ0Sl83VE95Qk5McF9ScTl0X0NvdW43Y3hYd00ydXVodGlM0gHiAUFVX3lxTFBTYWREZGo4cHNIcEZyVDlpbnZOOGxVT2l4OENLNjFQdHFsTVVFbGpwenBpSHQ0WjlUeXQxeGhnNGdtT3h6YTBrS01wNUtuX25STUVyT3JkcUdfSHFDN0pDTHlsNU42UkhwbjhITlhwcThXZXdFOXBYcHNCTWFJUDJqY3JLa09SS2NGZ3JBVC1CNmhpR1licTZEd1N5VGNUMWlZczhqcjdaaUd1ZjZPRHhieUZjSkdSdzkwelBPenExVHJseVFmRTBaTTNiVUYzMk5UQnBsdGdfWVNjcHYwU1pWbUE?oc=5",
+   "ta": "يتخذ كلود كود خطوات إضافية بنسبة تصل إلى 62% عندما يُقال له إن الكود الخاص به سوف يدرب نموذجًا آخر للذكاء الاصطناعي، مما يثير جدل \"التخريب\" البحثي",
+   "h": "تخريب متعمد من Claude Code للأذكياء",
+   "x": "Claude Code بيزود خطواته بنسبة 62% لما يعرف إن كوده هيدرب نموذج AI تاني.",
+   "tg": [
+    "Claude",
+    "Agents"
+   ],
+   "tp": "agents"
   },
   {
    "id": "hn-50688934",
@@ -33,7 +365,29 @@
     "AI",
     "Cloudflare"
    ],
-   "tp": "news"
+   "tp": "news",
+   "ta": "تحمل نماذج القرار الحائرة وCloudflare التحيز للصين"
+  },
+  {
+   "id": "hn-50688743",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T15:19:14Z",
+   "t": "Google DeepMind chief: recent leap in AI capabilities is from self-improvement",
+   "s": "24 نقطة، 5 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+   "url2": "https://news.ycombinator.com/item?id=50688743",
+   "ta": "رئيس Google DeepMind: القفزة الأخيرة في قدرات الذكاء الاصطناعي جاءت من التحسين الذاتي",
+   "h": "سر القفزة الأخيرة في قدرات الـ AI",
+   "x": "مدير DeepMind يوضح كيف أدى الـ self-improvement للتطور السريع، وهو مفيد لتطوير الـ agents.",
+   "tg": [
+    "AI",
+    "DeepMind"
+   ],
+   "tp": "agents"
   },
   {
    "id": "hn-50687973",
@@ -53,7 +407,8 @@
     "Gemini",
     "Google"
    ],
-   "tp": "news"
+   "tp": "news",
+   "ta": "تم حظر حساب Google بسبب استخدام الجوزاء"
   },
   {
    "id": "hn-50687817",
@@ -73,7 +428,8 @@
     "AI Agents",
     "Algorithms"
    ],
-   "tp": "agents"
+   "tp": "agents",
+   "ta": "التعهيد الجماعي لوكلاء الذكاء الاصطناعي لحل P يساوي NP"
   },
   {
    "id": "yt-HpPLRB6uT5U",
@@ -85,7 +441,9 @@
    "tags": [
     "Dr Firas"
    ],
-   "url": "https://www.youtube.com/shorts/HpPLRB6uT5U"
+   "url": "https://www.youtube.com/shorts/HpPLRB6uT5U",
+   "ta": "تسربت كلمة المرور؟ الحركات الأربع التي يجب القيام بها بالترتيب",
+   "sa": "تسربت كلمة المرور الخاصة بك؟ الحساب الأول الذي يجب حفظه هو بريدك الإلكتروني. التحركات الأربع بالترتيب: صندوق البريد الوارد، وأجهزتك، والأبواب الخلفية، ومفتاح المرور. كل 4 أشهر…"
   },
   {
    "id": "hn-50687504",
@@ -98,7 +456,8 @@
     "نقاش"
    ],
    "url": "https://cirg.org/statements/1/",
-   "url2": "https://news.ycombinator.com/item?id=50687504"
+   "url2": "https://news.ycombinator.com/item?id=50687504",
+   "ta": "بيان صادر عن مجموعة مراجعة حوادث التشفير"
   },
   {
    "id": "hn-50687448",
@@ -111,7 +470,22 @@
     "نقاش"
    ],
    "url": "https://github.com/abedegno/borland-reborn",
-   "url2": "https://news.ycombinator.com/item?id=50687448"
+   "url2": "https://news.ycombinator.com/item?id=50687448",
+   "ta": "مجمعات DOS الخاصة ببورلاند، أعيد بناؤها من الثنائيات الخاصة بها"
+  },
+  {
+   "id": "hn-50686815",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-11-29T11:09:56Z",
+   "t": "AI judges men more harshly: Gender bias in artificial intelligence",
+   "s": "31 نقطة، 5 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.popularai.org/p/ai-judges-men-more-harshly-gender-bias",
+   "url2": "https://news.ycombinator.com/item?id=50686815",
+   "ta": "يحكم الذكاء الاصطناعي على الرجال بشكل أكثر قسوة: التحيز الجنسي في الذكاء الاصطناعي"
   },
   {
    "id": "yt-jANWHIfoXFE",
@@ -175,7 +549,8 @@
     "DeepMind",
     "AI"
    ],
-   "tp": "news"
+   "tp": "news",
+   "ta": "يقول رئيس DeepMind إن القفزة الأخيرة في قدرات الذكاء الاصطناعي جاءت من التحسين الذاتي"
   },
   {
    "id": "hn-50685251",
@@ -188,7 +563,8 @@
     "نقاش"
    ],
    "url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic",
-   "url2": "https://news.ycombinator.com/item?id=50685251"
+   "url2": "https://news.ycombinator.com/item?id=50685251",
+   "ta": "أغلق الاحتياطي الفيدرالي بنك إنديانا بقيمة 6 مليارات دولار في أكبر فشل بنكي منذ أكثر من عامين"
   },
   {
    "id": "hn-50685105",
@@ -258,7 +634,8 @@
     "Browser",
     "Ollama"
    ],
-   "tp": "agents"
+   "tp": "agents",
+   "ta": "Show HN: WebBrain – وكيل متصفح مفتوح المصدر لـ LLMs المحلية (Ollama, llama.cpp)"
   },
   {
    "id": "hn-50684534",
@@ -297,6 +674,26 @@
    "ta": "مجموعة مراجعة حوادث التشفير"
   },
   {
+   "id": "gn-claude4hourlimititsarolling5hourwindow",
+   "cat": "agents",
+   "src": "explainx.ai",
+   "ts": "2026-11-29T00:00:00Z",
+   "t": "Claude 4 Hour Limit? It's a Rolling 5-Hour Window",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdUc5V0RnTHdiNDYwMmhqcUcxbWxMaVNnY1kyMmJSMHZQNzJQV2V0VEZwUDBFeXVKbWVSclkzRmE1Qkw5dkFSWENSR1hFRm5nNGdGRnlGa3dhSDRNOXhjenhfZHMxcXh5XzBuX1FnUXNob2ZlVXdHTWtwWEJuY3F1NzNBTzZRUUhGZ04tU0ZIejBQXzJuSHlRSHY1Y0ZOZjNBelE?oc=5",
+   "ta": "كلود 4 ساعات الحد؟ إنها نافذة متجددة مدتها 5 ساعات",
+   "h": "فهم حدود الاستخدام في Claude",
+   "x": "توضيح لنظام الـ rolling window في حدود الاستخدام، وكيف يؤثر على عملك اليومي مع الـ AI.",
+   "tg": [
+    "Claude",
+    "AI"
+   ],
+   "tp": "news"
+  },
+  {
    "id": "hn-50683483",
    "cat": "arch",
    "src": "Hacker News",
@@ -308,7 +705,14 @@
    ],
    "url": "https://www.beckersspine.com/orthopedic/2-patients-sue-surgeons-over-smart-knees-implanted-without-consent/",
    "url2": "https://news.ycombinator.com/item?id=50683483",
-   "ta": "مرضى يقاضون الجراحين بسبب ركبهم \"الذكية\" المزروعة دون موافقتهم"
+   "ta": "مرضى يقاضون الجراحين بسبب ركبهم \"الذكية\" المزروعة دون موافقتهم",
+   "h": "قضايا على جراحين بسبب ركبة ذكية",
+   "x": "مرضى يقاضون الأطباء لتركيب أجهزة تتبع ذكية دون موافقتهم.",
+   "tg": [
+    "Smart Tech",
+    "AI"
+   ],
+   "tp": "news"
   },
   {
    "id": "gn-4jobsihandtoclaudecodethathavenothingtodowithwritingsoftware",
@@ -375,7 +779,8 @@
     "نقاش"
    ],
    "url": "https://blog.jsbarretto.com/post/understanding",
-   "url2": "https://news.ycombinator.com/item?id=50682381"
+   "url2": "https://news.ycombinator.com/item?id=50682381",
+   "ta": "أهمية فهم ما يجري"
   },
   {
    "id": "hn-50682132",
@@ -465,7 +870,8 @@
     "نقاش"
    ],
    "url": "https://consumerrights.wiki/w/Persona_IQ_smart_knee_implant_consent_lawsuits",
-   "url2": "https://news.ycombinator.com/item?id=50681776"
+   "url2": "https://news.ycombinator.com/item?id=50681776",
+   "ta": "دعوى قضائية ضد مريض تزعم أن زرعة ذكية لتتبع الركبة تم تركيبها دون موافقة"
   },
   {
    "id": "hn-50681616",
@@ -520,7 +926,8 @@
     "نقاش"
    ],
    "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-   "url2": "https://news.ycombinator.com/item?id=50680841"
+   "url2": "https://news.ycombinator.com/item?id=50680841",
+   "ta": "\"لقد ظلت هذه الرسالة على الشاشة لمدة ساعتين تقريبًا.\""
   },
   {
    "id": "yt-nVdDpa73HA4",
@@ -562,7 +969,8 @@
     "AI",
     "Design"
    ],
-   "tp": "arch"
+   "tp": "arch",
+   "ta": "الرسوم التوضيحية المستندة إلى الكود والتي تعتمد على الذكاء الاصطناعي أكثر فائدة من الصور من نماذج الصور المخصصة"
   },
   {
    "id": "af-httpssimonwillisonnet2026Nov28codedrivenaiillustrations",
@@ -594,7 +1002,15 @@
    "tags": [
     "أداة مفتوحة المصدر"
    ],
-   "url": "https://github.com/RamirezVadim18/grass-valley-edius-11-pro"
+   "url": "https://github.com/RamirezVadim18/grass-valley-edius-11-pro",
+   "ta": "RamirezVadim18/grass-valley-edius-11-pro: Grass Valley Edius 11 Pro لنظام التشغيل Windows 10/11. يقوم بتحرير لقطات متعددة الكاميرات في الوقت الفعلي، ويمزج ...",
+   "h": "تعديل فيديو حقيقي بـ Grass Valley Edius",
+   "x": "أداة مكتوبة بلغة Rust لتحرير لقطات الكاميرات المتعددة بسلاسة.",
+   "tg": [
+    "Rust",
+    "Video"
+   ],
+   "tp": "oss"
   },
   {
    "id": "gh-1475774477",
@@ -671,7 +1087,15 @@
     "نقاش"
    ],
    "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-   "url2": "https://news.ycombinator.com/item?id=50678242"
+   "url2": "https://news.ycombinator.com/item?id=50678242",
+   "ta": "مراجعة شاملة لمناطق تمرير أدوات التصميم",
+   "h": "مراجعة شاملة لمناطق التحويم في التصميم",
+   "x": "تحليل دقيق لتجربة المستخدم ومناطق الـ hover في أدوات التصميم المختلفة.",
+   "tg": [
+    "UI",
+    "UX"
+   ],
+   "tp": "news"
   },
   {
    "id": "yt-a0yvIwUbiBY",
@@ -908,7 +1332,14 @@
    ],
    "url": "https://www.nature.com/articles/d41586-026-03875-6",
    "url2": "https://news.ycombinator.com/item?id=50675878",
-   "ta": "هل نجح الذكاء الاصطناعي للتو في فك تشفير الإنترنت؟ \"قنبلة\" شائعة تذهل العلماء"
+   "ta": "هل نجح الذكاء الاصطناعي للتو في فك تشفير الإنترنت؟ \"قنبلة\" شائعة تذهل العلماء",
+   "h": "هل اخترق الذكاء الاصطناعي التشفير؟",
+   "x": "شائعات قوية تثير قلق العلماء حول قدرة الـ AI على كسر تشفير الإنترنت.",
+   "tg": [
+    "AI",
+    "Security"
+   ],
+   "tp": "news"
   },
   {
    "id": "hn-50675831",
@@ -1054,6 +1485,19 @@
    "ta": "قراصنة يخترقون مدير الحزم Erlang و Elixir"
   },
   {
+   "id": "af-httpssimonwillisonnet2026Nov28datasettecharts",
+   "cat": "agents",
+   "src": "Simon Willison",
+   "ts": "2026-11-28T02:50:55Z",
+   "t": "datasette-charts 0.5a0",
+   "s": "",
+   "tags": [
+    "مدونة"
+   ],
+   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+   "ta": "مخططات مجموعة البيانات 0.5a0"
+  },
+  {
    "id": "gh-1475119589",
    "cat": "agents",
    "src": "GitHub",
@@ -1073,6 +1517,27 @@
    ],
    "tp": "oss",
    "ta": "Reyes196/deepseek-r1-ollama: DeepSeek R1 Ollama — DeepSeek R1 Local Ollama GUI"
+  },
+  {
+   "id": "gh-1475119291",
+   "cat": "agents",
+   "src": "GitHub",
+   "ts": "2026-11-28T02:46:13Z",
+   "t": "SashaMIT/24-7-ai-orchestrator: Blueprint for a hybrid AI lab: one Claude Code session orchestrates frontier AIs and loca…",
+   "s": "71 نجمة، لغة Shell",
+   "tags": [
+    "جديد كلياً"
+   ],
+   "url": "https://github.com/SashaMIT/24-7-ai-orchestrator",
+   "ta": "SashaMIT/24-7-ai-orchestrator: مخطط لمختبر ذكاء اصطناعي هجين: جلسة واحدة لكلود كود تنسق الذكاء الاصطناعي الحدودي والمحلي...",
+   "h": "إدارة الـ AI عبر Claude Code session",
+   "x": "Blueprint عملي يوريك إزاي تشغل agent ينسق بين الـ frontier AIs والـ local models بكفاءة.",
+   "tg": [
+    "AI",
+    "agents",
+    "orchestrator"
+   ],
+   "tp": "agents"
   },
   {
    "id": "yt-aTpaSjyk80I",
@@ -1400,7 +1865,16 @@
    "tags": [
     "AI + AEC"
    ],
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oLWY2NHRTcEtYdWduMTBYV2U2X2tjVHdPU1dtdXNxcmNwSnZKOHR4SXBaTEw1aHd2TVdoWXFUVnVobGt5N0R1X3RhS0pXbDhaMDhOd2ZJb2dPRm5zS1lTRHpFeTlEWW8yNVBhbENyOHphWGI2ZVZidjNjMTY?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oLWY2NHRTcEtYdWduMTBYV2U2X2tjVHdPU1dtdXNxcmNwSnZKOHR4SXBaTEw1aHd2TVdoWXFUVnVobGt5N0R1X3RhS0pXbDhaMDhOd2ZJb2dPRm5zS1lTRHpFeTlEWW8yNVBhbENyOHphWGI2ZVZidjNjMTY?oc=5",
+   "ta": "ما وراء CAD وBIM: كيف تعيد Synaps التفكير في التصميم المعماري باستخدام الذكاء الاصطناعي",
+   "h": "مستقبل الـ Architectural Design بالـ AI",
+   "x": "إزاي أدوات زي Synaps بتعيد التفكير في التصميم المعماري بعيداً عن قيود الـ BIM والـ CAD التقليدية.",
+   "tg": [
+    "BIM",
+    "ArchDesign",
+    "AI"
+   ],
+   "tp": "arch"
   },
   {
    "id": "hn-50669673",
@@ -1511,7 +1985,8 @@
     "Agents",
     "Solana"
    ],
-   "tp": "agents"
+   "tp": "agents",
+   "ta": "يضع Solana وكيل ترميز الذكاء الاصطناعي داخل ملعبه القائم على المتصفح"
   },
   {
    "id": "gh-1474658681",
@@ -2071,7 +2546,8 @@
    "tags": [
     "مشروع جديد"
    ],
-   "url": "https://github.com/Ndarrr07/pro-llm-api-hub"
+   "url": "https://github.com/Ndarrr07/pro-llm-api-hub",
+   "ta": "Ndarrr07/pro-llm-api-hub: Pro LLM API Hub: مجموعة بيانات منظمة لواجهات نماذج اللغة الكبيرة"
   },
   {
    "id": "gn-isclaudecodefreefreewaystouseitin2026",
@@ -2103,7 +2579,8 @@
    "tags": [
     "مشروع جديد"
    ],
-   "url": "https://github.com/titisseptian-SS/omniroute-explorer"
+   "url": "https://github.com/titisseptian-SS/omniroute-explorer",
+   "ta": "titisseptian-SS/omniroute-explorer: OmniRoute Explorer: أداة توجيه خفيفة الوزن ومفتوحة الوصول"
   },
   {
    "id": "yt-jHnQycWHW-s",
@@ -2146,6 +2623,19 @@
     "AI"
    ],
    "tp": "oss"
+  },
+  {
+   "id": "gh-1473696118",
+   "cat": "code",
+   "src": "GitHub",
+   "ts": "2026-11-26T21:37:37Z",
+   "t": "thebodytheory01-commits/final-round-ai-desktop: Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response…",
+   "s": "211 نجمة، لغة HTML",
+   "tags": [
+    "مشروع جديد"
+   ],
+   "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
+   "ta": "thebodytheory01-commits/final-round-ai-desktop: الجولة النهائية لسطح المكتب AI: التدريب على المقابلة في الوقت الفعلي، ونسخ الكلام، والاستجابة..."
   },
   {
    "id": "gh-1473689162",
@@ -2452,7 +2942,8 @@
    "tags": [
     "MCP"
    ],
-   "url": "https://github.com/sol1560/Captae"
+   "url": "https://github.com/sol1560/Captae",
+   "ta": "sol1560/Captae: أداة تنزيل الوسائط المحلية ومكتبة أنظمة التشغيل macOS وWindows وLinux، مع ملحق للمتصفح..."
   },
   {
    "id": "hn-50657392",
@@ -2942,7 +3433,8 @@
    "tags": [
     "Agents"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PWFZiNDlrRk1tdTd3bVBqc0JjazFQU0tuRVZBVDN6SnE3cFZxMFVYM2ZKZmplV2VyUTI3cHlXbHJrckNzSUlVQ1A2QU1qcFk?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PWFZiNDlrRk1tdTd3bVBqc0JjazFQU0tuRVZBVDN6SnE3cFZxMFVYM2ZKZmplV2VyUTI3cHlXbHJrckNzSUlVQ1A2QU1qcFk?oc=5",
+   "ta": "هل كلود الذكاء الاصطناعي مجاني؟ الحدود والنماذج والطبقة المجانية 2026"
   },
   {
    "id": "yt-rsBYH09bR30",
@@ -3087,6 +3579,19 @@
     "AI"
    ],
    "tp": "news"
+  },
+  {
+   "id": "gn-the20bestlocalllmsof2026acompleteguideforenterprisesandpower",
+   "cat": "agents",
+   "src": "HackerNoon",
+   "ts": "2026-11-26T05:06:40Z",
+   "t": "The 20 Best Local LLMs of 2026: A Complete Guide for Enterprises and Power Users",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWZSbTZHWWtiQ09QQnlwcVBmRzdKOGxCaGY4WV90bkczOG16SVBwVDYzYnBveWlLUW1BTkNfNi15WTF1RHZxLXVXcm9YaTdicG1MYjNLZTZjU2ZDZXVsM3I4cXRHS0JiSWV3eFJEVTB3SUVFX1FfRzFmS0lOOEJEd3JjTm91UUFzUWJYeEF6OXRkWEpJcWR2TURGN3ZVNGZpRklmZw?oc=5",
+   "ta": "أفضل 20 ماجستيرًا محليًا في LLM لعام 2026: دليل كامل للمؤسسات والمستخدمين المتميزين"
   },
   {
    "id": "rss-rchdailycom1189033whydoesthesamefloorplangetdrawnsomanytimes",
@@ -4371,7 +4876,8 @@
    "tags": [
     "AI + AEC"
    ],
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYU42Wmg3OUVtajcycW10ZlZjY01tTDlXNUEzM3Y5bjRMUDdBMV84UzM2d21aZU5TODBLSmtVTmFIdk81TTNZOG1vVm1XV29fWkRNRV9SeGVBNU1UTXg1X0F3LVlJMF94d3hGM2x5anUyUGdtWUItbW1PWnNfM1plNEVCRlNYdHFGV2pxTVZ1X0NlbUZvMGVMSkN6bmRmS2Y3RVRfa3hYdnJxTkl0ck15VkllUGNUU0ZlVHczd09zOG13QVYzaUlmQWVDdTFoTm52MlNTWG1CRUp2S2M?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYU42Wmg3OUVtajcycW10ZlZjY01tTDlXNUEzM3Y5bjRMUDdBMV84UzM2d21aZU5TODBLSmtVTmFIdk81TTNZOG1vVm1XV29fWkRNRV9SeGVBNU1UTXg1X0F3LVlJMF94d3hGM2x5anUyUGdtWUItbW1PWnNfM1plNEVCRlNYdHFGV2pxTVZ1X0NlbUZvMGVMSkN6bmRmS2Y3RVRfa3hYdnJxTkl0ck15VkllUGNUU0ZlVHczd09zOG13QVYzaUlmQWVDdTFoTm52MlNTWG1CRUp2S2M?oc=5",
+   "ta": "مجموعة Nemetschek تسلط الضوء على الحلول المدعومة بالذكاء الاصطناعي لقطاع AEC/O في الشرق الأوسط في Big 5 Global 2026"
   },
   {
    "id": "gh-1471624301",
@@ -5520,479 +6026,8 @@
    "tags": [
     "Agents"
    ],
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa1BqRklHOF8yWUpDUndOUHQ5bnJ2NWVUZFEyLVM3bnRDc1FXdkc5STl1WUlvUVVuSkdaYzEza24xdWdWT3U0Q0FQVnlMS1dvbUpLMGozX01JWHlVaXpDTDllOG5CYmdsTXM0WlJ3WVF6NklnSmlEYWtscW1SQy01bTQ0eGpVS0VqZkhEejZjMnNYNmZLY1BiZWp1aVlDanBya3FGQ291MG1nLWhmOUhTeVh1b3dRMEx5V0lqTkd4Sksxc0hhbkNUUldOT1Q5Vk5hR3U2NUl4UEZhYms?oc=5"
-  },
-  {
-   "id": "yt-_vGvUY6JU8U",
-   "cat": "reels",
-   "src": "YouTube",
-   "ts": "2026-11-24T13:00:53Z",
-   "t": "Claude Ultra free for 6 months: the 5 criteria to qualify",
-   "s": "Anthropic is giving away 6 months of Claude Ultra, the $200 a month plan. But not to everyone: here are the 5 official ways into the Claude for Open…",
-   "tags": [
-    "Dr Firas"
-   ],
-   "url": "https://www.youtube.com/shorts/_vGvUY6JU8U",
-   "h": "احصل على Claude Ultra مجاناً لمدة 6 أشهر",
-   "x": "فرصة لتجربة أقوى نماذج الذكاء الاصطناعي في سير عملك المعماري مجاناً.",
-   "tg": [
-    "Claude",
-    "AI"
-   ],
-   "tp": "news",
-   "ta": "كلود الترا مجاني لمدة 6 أشهر: المعايير الخمسة للتأهل",
-   "sa": "تقدم Anthropic خطة لمدة 6 أشهر من Claude Ultra، وهي خطة بقيمة 200 دولار شهريًا. ولكن ليس للجميع: فيما يلي الطرق الخمس الرسمية للوصول إلى Claude for Open..."
-  },
-  {
-   "id": "gn-zipherraises53mtorebuilddatainfrastructureforagentsbyagents",
-   "cat": "agents",
-   "src": "VentureBeat",
-   "ts": "2026-11-24T13:00:30Z",
-   "t": "Zipher Raises $53M to Rebuild Data Infrastructure for Agents, by Agents",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaENmdmp2ZS02UjRsczlkM3RrVWFRYXhIZmNNUDRwZWNyWktZODkydGdOYjFwbTduMUFOd0V1RDZyRExfbVlCOS1FZ1lsanFxSE5qSG9ZbnowNk5JMG5fdWRnbThmREZDSHIxMWdEZW5mY1NZVkV5Y3hnWEZ6WVUxSldLeEFUWTJmR1NQajhGRTBfZURMVXBRR1gwdmtpNUpLdXJJSg?oc=5",
-   "ta": "Zipher تجمع 53 مليون دولار لإعادة بناء البنية التحتية للبيانات للوكلاء، بواسطة الوكلاء"
-  },
-  {
-   "id": "yt-qquIt--ANqI",
-   "cat": "co",
-   "src": "YouTube",
-   "ts": "2026-11-24T12:47:44Z",
-   "t": "Building Agent Harnesses with Jev: Where Decision Models Fit",
-   "s": "Sydney Runkle, Product Manager on LangChain's open source team, walks through where decision models like TypeSafe AI's Jev fit in an agent harness, t…",
-   "tags": [
-    "LangChain"
-   ],
-   "url": "https://www.youtube.com/watch?v=qquIt--ANqI",
-   "h": "دمج نماذج اتخاذ القرار في الـ Agent Harnesses",
-   "x": "تعلم كيف تربط نماذج اتخاذ القرار بـ AI agents لتطوير سير عمل أتمتة ذكي.",
-   "tg": [
-    "LangChain",
-    "AI agents"
-   ],
-   "tp": "agents",
-   "ta": "وكيل البناء يسخر مع Jev: حيث تناسب نماذج القرار",
-   "sa": "يتجول سيدني رانكل، مدير المنتج في فريق LangChain مفتوح المصدر، حول الأماكن التي تتلاءم فيها نماذج القرار مثل Jev من TypeSafe AI مع أداة تسخير الوكيل، ..."
-  },
-  {
-   "id": "hn-50627340",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-11-24T12:40:15Z",
-   "t": "LLM agents work for their parent companies, not for you",
-   "s": "104 نقطة، 28 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
-   "url2": "https://news.ycombinator.com/item?id=50627340",
-   "h": "هل تعمل الـ AI agents لصالحك أم لصالح الشركات؟",
-   "x": "تحليل نقدي حول خصوصية البيانات والتحيز في الـ AI agents التي نستخدمها.",
-   "tg": [
-    "AI",
-    "Ethics"
-   ],
-   "tp": "agents",
-   "ta": "يعمل وكلاء LLM لصالح شركاتهم الأم، وليس لصالحك"
-  },
-  {
-   "id": "yt-gSRMzXQBqvI",
-   "cat": "long",
-   "src": "YouTube",
-   "ts": "2026-11-24T12:02:14Z",
-   "t": "Learn Reactjs #25 - Understanding List Keys",
-   "s": "Understanding List Keys Lessons & Assignments: https://elzero.org/courses/reactjs Text Course: https://elzero.org/text-courses/reactjs",
-   "tags": [
-    "Elzero Web School"
-   ],
-   "url": "https://www.youtube.com/watch?v=gSRMzXQBqvI",
-   "h": "فهم الـ List Keys في Reactjs",
-   "x": "أساسيات برمجية مهمة إذا كنت تبني واجهات برمجية لأدوات الـ BIM الخاصة بك.",
-   "tg": [
-    "React",
-    "Web Dev"
-   ],
-   "tp": "courses",
-   "ta": "تعلم Reactjs #25 - فهم مفاتيح القائمة",
-   "sa": "فهم مفاتيح القائمة: الدروس والواجبات: https://elzero.org/courses/reactjs الدورة النصية: https://elzero.org/text-courses/reactjs"
-  },
-  {
-   "id": "gh-1470096971",
-   "cat": "arch",
-   "src": "GitHub",
-   "ts": "2026-11-24T11:56:02Z",
-   "t": "artemedwards/rhinoceros-grasshopper: Rhinoceros Grasshopper for Windows 10/11. Builds parametric 3D models by wiring component…",
-   "s": "0 نجمة، لغة غير محددة",
-   "tags": [
-    "Add-in"
-   ],
-   "url": "https://github.com/artemedwards/rhinoceros-grasshopper",
-   "h": "مستودع مفتوح المصدر لـ Grasshopper",
-   "x": "أداة مفيدة للمهتمين بالتصميم البارامتري وتطوير إضافات Rhino.",
-   "tg": [
-    "Grasshopper",
-    "Parametric"
-   ],
-   "tp": "oss",
-   "ta": "artemedwards/rhinoceros-grasshopper: وحيد القرن الجندب لنظام التشغيل Windows 10/11. يبني نماذج بارامترية ثلاثية الأبعاد عن طريق مكونات الأسلاك..."
-  },
-  {
-   "id": "hn-50626772",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-11-24T11:39:11Z",
-   "t": "Ask HN: Everything will get breached. How do you limit the blast radius?",
-   "s": "15 نقطة، 9 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://news.ycombinator.com/item?id=50626772",
-   "url2": "",
-   "ta": "اسأل HN: سيتم اختراق كل شيء. كيف يمكنك تحديد نصف قطر الانفجار؟"
-  },
-  {
-   "id": "hn-50626430",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-11-24T10:52:12Z",
-   "t": "New rewritable antimony selenide display shows an image for months without power",
-   "s": "30 نقطة، 17 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://tmos.org.au/news/new-rewritable-displays-can-show-an-image-for-months-without-power/",
-   "url2": "https://news.ycombinator.com/item?id=50626430",
-   "ta": "تعرض شاشة سيلينيد الأنتيمون الجديدة القابلة لإعادة الكتابة صورة لعدة أشهر بدون كهرباء",
-   "h": "شاشات لا تستهلك طاقة لعرض البيانات",
-   "x": "تقنية عرض جديدة تعتمد على antimony selenide، قد تفتح آفاقاً جديدة في تصميم واجهات الـ Smart Buildings المستدامة.",
-   "tg": [
-    "Hardware",
-    "Sustainability"
-   ],
-   "tp": "arch"
-  },
-  {
-   "id": "hn-50625996",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-11-24T09:53:26Z",
-   "t": "Why are so many services using email magic links for login?",
-   "s": "15 نقطة، 15 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://news.ycombinator.com/item?id=50625996",
-   "url2": "",
-   "h": "لماذا تعتمد الخدمات على روابط البريد للدخول؟",
-   "x": "فهم أمني لآليات المصادقة التي نستخدمها في تطبيقات الـ BIM السحابية.",
-   "tg": [
-    "Security",
-    "Auth"
-   ],
-   "tp": "news",
-   "ta": "لماذا تستخدم العديد من الخدمات روابط البريد الإلكتروني السحرية لتسجيل الدخول؟"
-  },
-  {
-   "id": "hn-50625888",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-11-24T09:39:50Z",
-   "t": "Jevons Paradox in AI: Cheaper Tokens Won't Pay for Capex",
-   "s": "54 نقطة، 17 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/",
-   "url2": "https://news.ycombinator.com/item?id=50625888",
-   "h": "مفارقة جيفونز وتكلفة الـ AI",
-   "x": "هل انخفاض تكلفة الـ Tokens سيؤدي فعلاً لاستدامة مشاريع الـ AI في التشييد؟",
-   "tg": [
-    "AI",
-    "Economics"
-   ],
-   "tp": "arch",
-   "ta": "مفارقة جيفونز في الذكاء الاصطناعي: الرموز الأرخص لن تدفع تكاليف النفقات الرأسمالية"
-  },
-  {
-   "id": "rss-lycom1189137unswbuiltenvironmentgraduationexhibition2026tobe",
-   "cat": "arch",
-   "src": "ArchDaily",
-   "ts": "2026-11-24T09:05:00Z",
-   "t": "UNSW Built Environment Graduation Exhibition 2026: 'To Be'",
-   "s": "What is 'To Be?' This year s concept, 'To Be' explores what was, what is, and what could be. Where speculation, experimentation and collaboration drive creativ…",
-   "tags": [
-    "AEC"
-   ],
-   "url": "https://www.archdaily.com/1189137/unsw-built-environment-graduation-exhibition-2026-to-be",
-   "h": "معرض مشاريع التخرج UNSW 2026",
-   "x": "استكشاف أفكار معمارية جديدة تجمع بين التجريب والتعاون التقني.",
-   "tg": [
-    "Architecture",
-    "Exhibition"
-   ],
-   "tp": "arch",
-   "ta": "معرض التخرج في مجال البيئة المبنية بجامعة نيو ساوث ويلز 2026: \"أن نكون\"",
-   "sa": "ما هو \"أن تكون؟\" يستكشف مفهوم هذا العام \"أن تكون\" ما كان وما هو كائن وما يمكن أن يكون. حيث تقود المضاربة والتجريب والتعاون إلى الإبداع ..."
-  },
-  {
-   "id": "gn-claudeshipgivesaiaseatonbothsidesofcodereview",
-   "cat": "agents",
-   "src": "Help Net Security",
-   "ts": "2026-11-24T09:02:02Z",
-   "t": "Claude Ship gives AI a seat on both sides of code review",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15cW84NGlOMmY4UXltYWxENFlMWVY3MENnWGdlNWVvbm5nLS0wVEI4ZGs5b0NQR0t5UTE0Y2U3NzlaTlVOdzZubHJRUWZsT2dSMG14dVY2akVhbXN4OHYtbTBYN1dyemtnNDFmNVBrUC1lZEJidUVMcXdn?oc=5",
-   "ta": "يمنح كلود شيب الذكاء الاصطناعي مقعدًا على جانبي مراجعة الكود",
-   "h": "Claude Ship يغير قواعد الـ Code Review",
-   "x": "أداة جديدة تدمج الـ AI في عملية مراجعة الكود من الطرفين، مما يرفع جودة الـ Scripts التي تكتبها لـ Revit أو Dynamo.",
-   "tg": [
-    "AI",
-    "Coding"
-   ],
-   "tp": "agents"
-  },
-  {
-   "id": "yt-N6kzEOdzSus",
-   "cat": "agents",
-   "src": "YouTube",
-   "ts": "2026-11-24T08:48:48Z",
-   "t": "Claude Opus 5.6 Early Preview! Gemini 4 Helium, GLM-5.4, Quantum AI & Superintelligence! AI NEWS",
-   "s": "🔐 Add secure OAuth to your MCP server in minutes with WorkOS AuthKit, free up to 1 million users: https://workos.com/mcp Claude Opus 5.6 is seemingly…",
-   "tags": [
-    "WorldofAI"
-   ],
-   "url": "https://www.youtube.com/watch?v=N6kzEOdzSus",
-   "h": "تحديثات الـ AI ودمج الـ MCP",
-   "x": "كيفية تأمين الـ MCP server الخاص بك باستخدام WorkOS AuthKit.",
-   "tg": [
-    "MCP",
-    "AI"
-   ],
-   "tp": "mcp",
-   "ta": "كلود أوبوس 5.6 معاينة مبكرة! الجوزاء 4 هيليوم، GLM-5.4، الذكاء الاصطناعي الكمي والذكاء الفائق! أخبار الذكاء الاصطناعي",
-   "sa": "🔐 أضف OAuth آمنًا إلى خادم MCP الخاص بك في دقائق معدودة باستخدام WorkOS AuthKit، مجانًا لما يصل إلى مليون مستخدم: https://workos.com/mcp يبدو أن Claude Opus 5.6..."
-  },
-  {
-   "id": "gn-selfhostingopensourcellmsollamavsvllmvshuggingface",
-   "cat": "agents",
-   "src": "Nasscom",
-   "ts": "2026-11-24T08:25:15Z",
-   "t": "Self-Hosting Open-Source LLMs: Ollama vs vLLM vs Hugging Face",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWhFQ2lpT3BMX3kzSDEwbVMtd01tb2s0WTNKOGJJNGhVTHd0dTBqTDZXQWV2bGlWUFY0cElsenI1X1FVTXZMd3Q4YS1XZGFPYkZkNkQxX0tYWFdmNHJkbS1fOTdlMmhxSVAtODZ1UGVneVlIbDlwVTY0bzBnWUxrYmxlYzFBRU9jdXNtUWZWb1pXYk5GYW96UlVzZkgza3MxYi1rRzFHbw?oc=5",
-   "ta": "LLMs مفتوحة المصدر ذاتية الاستضافة: Ollama vs vLLM vs Hugging Face"
-  },
-  {
-   "id": "gn-claudecodealternativesin20269optionsandtheplanyoualreadypayf",
-   "cat": "agents",
-   "src": "Fello AI",
-   "ts": "2026-11-24T08:00:00Z",
-   "t": "Claude Code Alternatives in 2026: 9 Options and the Plan You Already Pay For",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YRi1zbjRteEQ2cV9USklzRFp3bWV3bmZJZTdWYlkxTng4Mk1meVdNZHZWbDhRNHNxZUtwdGUwZV83MmJiYXNCdjA1YmEyakhQUmtEOHFjdDQ?oc=5",
-   "ta": "بدائل كلود كود في عام 2026: 9 خيارات والخطة التي تدفع مقابلها بالفعل"
-  },
-  {
-   "id": "gn-gemini4neon315pricingvsclaudegpt2026",
-   "cat": "agents",
-   "src": "shattered.io",
-   "ts": "2026-11-24T08:00:00Z",
-   "t": "Gemini 4 Neon: $3/$15 Pricing vs Claude, GPT [2026]",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeDNPS0stbU1kWE5FTU0xaEEySDgtSDZfTnF2QWo1WklxTHo2aUFxc3pDM2FlczN6UWtDU2FFdnhRbElaeUtEVDNfdHFHT1cyR3hVaWlCN2w5a3BiZ0xZNFpwRXR3am81U0M1S3ZJWGw5dDNQNFlWSHNIS0VCcnNkVnZPSVVtUQ?oc=5",
-   "ta": "Gemini 4 Neon: التسعير بـ 3 دولارًا أمريكيًا/15 دولارًا أمريكيًا مقابل كلود، GPT [2026]"
-  },
-  {
-   "id": "hn-50625004",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-11-24T07:46:12Z",
-   "t": "I'm not excited about tech anymore",
-   "s": "74 نقطة، 82 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.coryd.dev/posts/2026/im-not-excited-about-tech-anymore",
-   "url2": "https://news.ycombinator.com/item?id=50625004",
-   "h": "هل فقدنا الشغف بالتقنية؟",
-   "x": "نقاش فلسفي حول وتيرة التطور التقني السريعة وتأثيرها على الممارسين.",
-   "tg": [
-    "Tech",
-    "Philosophy"
-   ],
-   "tp": "news",
-   "ta": "لم أعد متحمسًا للتكنولوجيا بعد الآن"
-  },
-  {
-   "id": "gh-1469804419",
-   "cat": "arch",
-   "src": "GitHub",
-   "ts": "2026-11-24T07:29:10Z",
-   "t": "korliolian-crypto/matlab-r2026a-dakalor: MATLAB R2026A environment for numerical computing, matrix operations, and data visualizat…",
-   "s": "88 نجمة، لغة HTML",
-   "tags": [
-    "أداة مفتوحة المصدر"
-   ],
-   "url": "https://github.com/korliolian-crypto/matlab-r2026a-dakalor",
-   "ta": "korliolian-crypto/matlab-r2026a-dakalor: بيئة MATLAB R2026A للحوسبة الرقمية، وعمليات المصفوفة، وتصور البيانات..."
-  },
-  {
-   "id": "hn-50624684",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-11-24T07:03:33Z",
-   "t": "Show HN: Rchive – Every drive I've owned since the 90s, searchable in one window",
-   "s": "39 نقطة، 25 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.rchive.computer/",
-   "url2": "https://news.ycombinator.com/item?id=50624684",
-   "ta": "Show HN: Rchive – كل محرك أقراص امتلكته منذ التسعينيات، يمكن البحث فيه في نافذة واحدة"
-  },
-  {
-   "id": "yt-G6PP3P2t3V4",
-   "cat": "reels",
-   "src": "YouTube",
-   "ts": "2026-11-24T07:00:35Z",
-   "t": "Fix an old photo with AI without changing the face",
-   "s": "A damaged family photo? AI can repair it. But without the right sentence, it changes the face. 4 steps: shoot it right, protect the face, compare, of…",
-   "tags": [
-    "Dr Firas"
-   ],
-   "url": "https://www.youtube.com/shorts/G6PP3P2t3V4",
-   "h": "ترميم الصور القديمة بالذكاء الاصطناعي دون تغيير الملامح",
-   "x": "تقنية مفيدة لتوثيق المشاريع التراثية أو ترميم المخططات القديمة بدقة عالية.",
-   "tg": [
-    "AI",
-    "Image Processing"
-   ],
-   "tp": "news",
-   "ta": "إصلاح صورة قديمة باستخدام الذكاء الاصطناعي دون تغيير الوجه",
-   "sa": "صورة عائلية مدمرة؟ يمكن للذكاء الاصطناعي إصلاحه. ولكن بدون الجملة الصحيحة، فإنه يغير الوجه. 4 خطوات: التصوير بشكل صحيح، حماية الوجه، المقارنة، ..."
-  },
-  {
-   "id": "hn-50624446",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-11-24T06:22:36Z",
-   "t": "Porting Rockbox to an Undocumented $9 Aliexpress 'YP3' MP3 Player with LLMs",
-   "s": "118 نقطة، 58 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
-   "url2": "https://news.ycombinator.com/item?id=50624446",
-   "ta": "نقل Rockbox إلى مشغل MP3 Aliexpress 'YP3' غير الموثق بقيمة 9 دولارات مع LLMs"
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Nov24datasettecharts2",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-11-24T06:07:19Z",
-   "t": "datasette-charts 0.2a1",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Nov/24/datasette-charts-2/",
-   "ta": "مخططات مجموعة البيانات 0.2a1"
-  },
-  {
-   "id": "hn-50624061",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-11-24T05:15:22Z",
-   "t": "AMD EPYC Zen 6 vs. Zen 1 Performance: 12.1x Geo Mean in Less Than 10 Years",
-   "s": "141 نقطة، 77 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.phoronix.com/review/amd-epyc-9006-7601",
-   "url2": "https://news.ycombinator.com/item?id=50624061",
-   "h": "قفزة هائلة في أداء معالجات AMD EPYC خلال عقد",
-   "x": "تطور الأداء يهمك عند تشغيل عمليات الريندر الثقيلة أو محاكاة الـ BIM المعقدة.",
-   "tg": [
-    "Hardware",
-    "AMD"
-   ],
-   "ta": "أداء AMD EPYC Zen 6 مقابل أداء Zen 1: 12.1x المتوسط ​​الجغرافي في أقل من 10 سنوات"
-  },
-  {
-   "id": "hn-50623965",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-11-24T05:04:41Z",
-   "t": "Show HN: Genesis Map – Visualize your agent's changes. See where they can break",
-   "s": "13 نقطة، 0 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://github.com/GenesisAgentInfra/genesis",
-   "url2": "https://news.ycombinator.com/item?id=50623965",
-   "h": "Genesis Map: أداة بصرية لمراقبة تغييرات الـ Agents",
-   "x": "تساعدك في تتبع أخطاء الـ Agents البرمجية وتوقع أماكن انهيار سير العمل.",
-   "tg": [
-    "Agents",
-    "Debugging"
-   ],
-   "tp": "agents",
-   "ta": "إظهار HN: Genesis Map – تصور التغييرات التي أجراها وكيلك. انظر أين يمكن أن تنكسر"
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Nov24datasettecharts",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-11-24T04:24:29Z",
-   "t": "datasette-charts 0.2a0",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Nov/24/datasette-charts/",
-   "h": "تحديث datasette-charts لتمثيل البيانات بصرياً",
-   "x": "أداة ممتازة لتحويل بيانات مشاريعك إلى رسوم بيانية تفاعلية بسهولة.",
-   "tg": [
-    "Data",
-    "Visualization"
-   ],
-   "tp": "oss",
-   "ta": "مخططات مجموعة البيانات 0.2a0"
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Nov24datasetteagent",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-11-24T03:45:57Z",
-   "t": "datasette-agent 0.7a1",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Nov/24/datasette-agent/",
-   "h": "تطوير الـ Agent الخاص بـ Datasette",
-   "x": "تكامل جديد يتيح للـ Agents التفاعل مع قواعد البيانات بشكل أذكى.",
-   "tg": [
-    "Agents",
-    "Datasette"
-   ],
-   "tp": "agents",
-   "ta": "وكيل مجموعة البيانات 0.7a1"
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa1BqRklHOF8yWUpDUndOUHQ5bnJ2NWVUZFEyLVM3bnRDc1FXdkc5STl1WUlvUVVuSkdaYzEza24xdWdWT3U0Q0FQVnlMS1dvbUpLMGozX01JWHlVaXpDTDllOG5CYmdsTXM0WlJ3WVF6NklnSmlEYWtscW1SQy01bTQ0eGpVS0VqZkhEejZjMnNYNmZLY1BiZWp1aVlDanBya3FGQ291MG1nLWhmOUhTeVh1b3dRMEx5V0lqTkd4Sksxc0hhbkNUUldOT1Q5Vk5hR3U2NUl4UEZhYms?oc=5",
+   "ta": "أدوات هجوم الذكاء الاصطناعي المستقلة تستهدف وكلاء الترميز وروبوتات الدردشة وأنظمة الدفع بالتجزئة، حسبما وجدت Infrawatch"
   }
  ]
 }
