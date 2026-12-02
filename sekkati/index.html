@@ -123,7 +123,8 @@ h2{font-size:15px;margin:0 0 8px;color:var(--mut);font-weight:500}
 .mk.st{width:18px;height:18px;border-radius:50%;background:var(--ok);border:4px solid #050505;box-shadow:0 0 0 2px var(--ok)}
 .mk.de{font-size:34px;line-height:1;transform:translateY(-14px)}
 .mk.me{width:20px;height:20px;border-radius:50%;background:#4285f4;border:3px solid #fff;box-shadow:0 0 0 6px rgba(66,133,244,.25)}
-.mk.car{width:44px;height:66px;filter:drop-shadow(0 3px 3px rgba(0,0,0,.35))}
+.mk.car{width:52px;height:81px}
+.mk.acc{border-radius:50%;background:rgba(66,133,244,.16);border:1.5px solid rgba(66,133,244,.5);pointer-events:none;box-sizing:border-box}
 .mk.car svg{width:100%;height:100%;display:block}
 #recenter{position:fixed;right:12px;bottom:calc(env(safe-area-inset-bottom) + 166px);z-index:1001;background:var(--card);color:var(--ink);border:1px solid var(--line);
   border-radius:22px;padding:9px 14px;font-size:14px;font-weight:700;box-shadow:0 3px 10px rgba(0,0,0,.4)}
@@ -1629,26 +1630,40 @@ function speedOf(p){                               // كم/س؛ بعض المت�
   return dt > 0 && dt < 30 ? hav(a, b) / dt * 3.6 : 0;
 }
 let hdFrom = null;
-const CAR_SVG = '<svg viewBox="0 0 48 72"><defs>'
-  + '<linearGradient id="cb" x1="0" x2="1"><stop offset="0" stop-color="#c9ced6"/><stop offset=".22" stop-color="#ffffff"/><stop offset=".78" stop-color="#ffffff"/><stop offset="1" stop-color="#b9bfc8"/></linearGradient>'
-  + '<linearGradient id="cg" y1="0" y2="1"><stop offset="0" stop-color="#5b8fb9"/><stop offset="1" stop-color="#1f3f5c"/></linearGradient>'
-  + '<radialGradient id="cs"><stop offset=".55" stop-color="#000" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs>'
-  + '<ellipse cx="24" cy="40" rx="23" ry="31" fill="url(#cs)"/>'
-  + '<rect x="2.5" y="18" width="5" height="9" rx="2" fill="#2b2f36"/><rect x="40.5" y="18" width="5" height="9" rx="2" fill="#2b2f36"/>'
-  + '<rect x="2.5" y="47" width="5" height="10" rx="2" fill="#2b2f36"/><rect x="40.5" y="47" width="5" height="10" rx="2" fill="#2b2f36"/>'
-  + '<path d="M24 3C13 3 7 8 6.5 18L6 56c0 8 6 12 18 12s18-4 18-12l-.5-38C41 8 35 3 24 3Z" fill="url(#cb)" stroke="#9aa1ab" stroke-width="1"/>'
-  + '<path d="M10 23Q24 16 38 23L35.5 33Q24 29.5 12.5 33Z" fill="url(#cg)"/>'
-  + '<path d="M12.5 36Q24 33.5 35.5 36L35 48Q24 46 13 48Z" fill="#eef1f5" stroke="#d3d8df" stroke-width=".8"/>'
-  + '<path d="M13.5 51Q24 53 34.5 51L35.5 59Q24 62 12.5 59Z" fill="url(#cg)" opacity=".9"/>'
-  + '<path d="M4.5 22L1 20.5 1.5 24 6 25Z" fill="#e6e9ee"/><path d="M43.5 22L47 20.5 46.5 24 42 25Z" fill="#e6e9ee"/>'
-  + '<rect x="9" y="5.5" width="8" height="3.2" rx="1.6" fill="#fffbe0"/><rect x="31" y="5.5" width="8" height="3.2" rx="1.6" fill="#fffbe0"/>'
-  + '<rect x="8" y="63" width="9" height="3" rx="1.5" fill="#e53935"/><rect x="31" y="63" width="9" height="3" rx="1.5" fill="#e53935"/></svg>';
-let mCar = null, camFree = 0, camT = 0, carPos = null;
+/* العربية (v73): أزرق معدني بحدود بيضاء عشان تبان على الخريطة الفاتحة والغامقة، ظل على الأرض، تدرجات للسقف والجوانب،
+   زجاج بلمعة، مرايات وفوانيس منوّرة. مرسومة من فوق ومائلة سنة لقدام (حتة من الشنطة باينة) عشان تليق مع ميلان الكاميرا 55°. */
+const CAR_SVG = '<svg viewBox="0 0 64 100"><defs>'
+  + '<filter id="ksh" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2"/></filter>'
+  + '<linearGradient id="kbd" x1="0" x2="1"><stop offset="0" stop-color="#0b3d91"/><stop offset=".16" stop-color="#1a5fd0"/><stop offset=".42" stop-color="#4f8ff7"/><stop offset=".58" stop-color="#4f8ff7"/><stop offset=".84" stop-color="#1a5fd0"/><stop offset="1" stop-color="#0b3d91"/></linearGradient>'
+  + '<linearGradient id="kgl" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>'
+  + '<linearGradient id="krf" x1="0" x2="1"><stop offset="0" stop-color="#1650b8"/><stop offset=".5" stop-color="#6aa3ff"/><stop offset="1" stop-color="#1650b8"/></linearGradient>'
+  + '<linearGradient id="kgs" y1="0" y2="1"><stop offset="0" stop-color="#9fc3e6"/><stop offset=".35" stop-color="#2c4a68"/><stop offset="1" stop-color="#0f1d2b"/></linearGradient>'
+  + '<linearGradient id="kgr" y1="0" y2="1"><stop offset="0" stop-color="#0f1d2b"/><stop offset="1" stop-color="#36597c"/></linearGradient>'
+  + '<radialGradient id="khl"><stop offset="0" stop-color="#fffbe6" stop-opacity=".95"/><stop offset="1" stop-color="#fff3b0" stop-opacity="0"/></radialGradient></defs>'
+  + '<path d="M32 10C19 10 13 16 12.5 27L12 74c0 9 7 14 20 14s20-5 20-14l-.5-47C51 16 45 10 32 10Z" transform="translate(3 6)" fill="#000" opacity=".42" filter="url(#ksh)"/>'
+  + '<rect x="9" y="25" width="6" height="13" rx="2.5" fill="#1d2127"/><rect x="49" y="25" width="6" height="13" rx="2.5" fill="#1d2127"/>'
+  + '<rect x="9" y="62" width="6" height="14" rx="2.5" fill="#1d2127"/><rect x="49" y="62" width="6" height="14" rx="2.5" fill="#1d2127"/>'
+  + '<path d="M32 6C19 6 12.5 12 12 23L11.5 76c0 10 7.5 15 20.5 15s20.5-5 20.5-15L52 23C51.5 12 45 6 32 6Z" fill="url(#kbd)" stroke="#fff" stroke-width="2.2"/>'
+  + '<path d="M32 6C19 6 12.5 12 12 23L11.5 76c0 10 7.5 15 20.5 15s20.5-5 20.5-15L52 23C51.5 12 45 6 32 6Z" fill="url(#kgl)"/>'
+  + '<path d="M18 12Q32 6.5 46 12" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.2"/>'
+  + '<path d="M16.5 31Q32 23 47.5 31L44.5 43Q32 39 19.5 43Z" fill="url(#kgs)"/>'
+  + '<path d="M21 31.5L27 28.5 23.5 40.5 20 41.5Z" fill="#fff" opacity=".28"/>'
+  + '<path d="M19.5 46Q32 43 44.5 46L44 63Q32 61.5 20 63Z" fill="url(#krf)"/>'
+  + '<path d="M26 47.5Q32 46.5 38 47.5" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.4" stroke-linecap="round"/>'
+  + '<path d="M15.5 34L18.5 45 18.5 63 15.5 70Z" fill="#20354b"/><path d="M48.5 34L45.5 45 45.5 63 48.5 70Z" fill="#20354b"/>'
+  + '<path d="M20.5 66Q32 68 43.5 66L45 75Q32 78.5 19 75Z" fill="url(#kgr)"/>'
+  + '<path d="M12.5 29L7 27 7.6 31.5 13 33Z" fill="#1a5fd0" stroke="#fff" stroke-width="1"/><path d="M51.5 29L57 27 56.4 31.5 51 33Z" fill="#1a5fd0" stroke="#fff" stroke-width="1"/>'
+  + '<ellipse cx="20" cy="9" rx="7" ry="4" fill="url(#khl)"/><ellipse cx="44" cy="9" rx="7" ry="4" fill="url(#khl)"/>'
+  + '<path d="M15.5 13Q18 9.6 23 9.3L23.5 12Q19 12.6 16 14.6Z" fill="#fffdf0"/><path d="M48.5 13Q46 9.6 41 9.3L40.5 12Q45 12.6 48 14.6Z" fill="#fffdf0"/>'
+  + '<path d="M13 80Q14 86 21 88.5L22.5 85.5Q16.5 84 15 79Z" fill="#ff3b30"/><path d="M51 80Q50 86 43 88.5L41.5 85.5Q47.5 84 49 79Z" fill="#ff3b30"/>'
+  + '<path d="M17 87.5Q32 92 47 87.5" fill="none" stroke="#0b3d91" stroke-opacity=".7" stroke-width="1.6"/></svg>';
+let mCar = null, mAcc = null, camFree = 0, camT = 0, carPos = null;
 /* حركة ناعمة زي جوجل: الـ GPS بييجي كل ثانية تقريباً، فبنرسم العربية والكاميرا كل فريم (requestAnimationFrame):
    بنكمّل الحركة من آخر نقطة بسرعتها واتجاهها لحد ثانية ونص (توقّع)، وبنقرّب المعروض من المتوقع بنعومة، والاتجاه نفس الكلام.
    الزوم بيبعد مع السرعة. الكاميرا بتتحرك بـ jumpTo كل فريم بدل easeTo كل نقطة (اللي كانت بتعمل نطّة كل ثانية). */
-const anim = {fix:null, vel:{e:0, n:0}, disp:null, hd:0, zoom:17, raf:0, last:0, blend:null};
+const anim = {fix:null, vel:{e:0, n:0}, disp:null, hd:0, zoom:17, raf:0, last:0, blend:null, acc:0, accD:0};
 function carMarker(me){                            // عربية نايمة على الخريطة وبتلف باتجاهك (حتى لو لفّيت الخريطة بإيدك)
+  if (!mAcc) try { mAcc = new ML.Marker({element:mkEl('', 'acc'), anchor:'center', rotationAlignment:'map', pitchAlignment:'map'}).setLngLat([me.lon, me.lat]).addTo(map); } catch(e){}   // دايرة دقة الـ GPS نايمة على الأرض (تحت العربية)
   if (!mCar){ const el = mkEl('', 'car'); el.innerHTML = CAR_SVG;
     try { mCar = new ML.Marker({element:el, anchor:'center', rotationAlignment:'map', pitchAlignment:'viewport'}).setLngLat([me.lon, me.lat]).addTo(map); } catch(e){ mCar = addMk(el, me.lon, me.lat); } }
 }
@@ -1674,6 +1689,11 @@ function animTick(t){
   const zt = f.spd > 90 ? 15.8 : f.spd > 60 ? 16.4 : f.spd > 30 ? 16.9 : 17.4; anim.zoom += (zt - anim.zoom) * (1 - Math.exp(-dt / 1.5));
   carPos = {lat:d.lat, lon:d.lon};
   try { mCar.setLngLat([d.lon, d.lat]); mCar.setRotation(anim.hd); } catch(e){}
+  if (mAcc) try {                                  // قطر الدايرة = ضعف الدقة بالمتر محسوب بالبكسل على الزوم الحالي؛ أصغر من العربية = مستخبية
+    anim.accD += (anim.acc - anim.accD) * (1 - Math.exp(-dt / 0.6));
+    const px = Math.min(700, 2 * anim.accD / (40075016.7 * Math.cos(d.lat * Math.PI / 180) / (512 * Math.pow(2, map.getZoom())))), st = mAcc.getElement().style;
+    mAcc.setLngLat([d.lon, d.lat]); st.width = st.height = px.toFixed(1) + 'px'; st.display = px < 48 ? 'none' : '';
+  } catch(e){}
   if (!camFree && !navMin) try {
     const c = {lon:d.lon, lat:d.lat, zoom:anim.zoom, pitch:northUp ? 0 : 55, bearing:northUp ? 0 : anim.hd}, B = anim.blend;
     if (B){                                        // رجوع للعربية: من مكان الكاميرا الحالي للعربية وهي ماشية، بزوم متحرك
@@ -1686,7 +1706,7 @@ function animTick(t){
   } catch(e){}
   anim.raf = requestAnimationFrame(animTick);
 }
-function animStop(){ if (anim.raf) cancelAnimationFrame(anim.raf); anim.raf = 0; anim.fix = null; anim.disp = null; anim.last = 0; }
+function animStop(){ if (anim.raf) cancelAnimationFrame(anim.raf); anim.raf = 0; anim.fix = null; anim.disp = null; anim.last = 0; anim.accD = 0; }
 document.addEventListener('visibilitychange', () => { if (!document.hidden && navOn && anim.fix && !anim.raf) anim.raf = requestAnimationFrame(animTick); });
 const CAM_PAD = {top:280, bottom:60, left:0, right:0};
 function camFollow(dur){                           // الكاميرا ورا العربية زي جوجل (رجوع متحرك بزوم؛ بعده الفريمات بتكمّل)
@@ -1729,6 +1749,7 @@ function followCar(p, me, spd){                    // الخريطة بتلف م
   if (raw != null && spd > 5){ raw = roadDir(me, raw); const d = ((raw - heading + 540) % 360) - 180; heading = (heading + d * 0.6 + 360) % 360; }
   if (mMe){ mMe.remove(); mMe = null; }
   if (!carPos) carPos = me; carMarker(me); if (!navMin) driveTheme(true);
+  const a = p.coords.accuracy; if (a > 0 && a < 2000){ anim.acc = a; if (!anim.accD) anim.accD = a; }
   const first = !anim.fix; animFix(me, spd);
   if (first && !camFree) camFollow(600);
 }
@@ -1996,7 +2017,7 @@ async function reroute(me){
 function exitNav(){
   if (!navOn) return;
   ghost = null; $('ntext').style.color = '';
-  navMin = false; $('navPill').hidden = true; $('recenter').hidden = true; camFree = 0; clearTimeout(camT); carPos = null; animStop(); if (mCar){ mCar.remove(); mCar = null; }
+  navMin = false; $('navPill').hidden = true; $('recenter').hidden = true; camFree = 0; clearTimeout(camT); carPos = null; animStop(); if (mCar){ mCar.remove(); mCar = null; } if (mAcc){ mAcc.remove(); mAcc = null; }
   navOn = false; nav = null; lastPos = null; hdFrom = null; $('nnext').hidden = true; overlaySet(null);
   document.body.classList.remove('nav'); $('nav').hidden = true; $('nrad').hidden = true; $('netal').textContent = 'الوصول';
   ['alt', 'ask', 'rpt', 'cl'].forEach(i => $(i).hidden = true);
