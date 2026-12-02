@@ -343,6 +343,8 @@ body.mapfull #mapBig,body.nav #mapBack{display:none}
     <h2>🚦 الزحمة الحية (TomTom)</h2>
     <input id="tkey" type="password" placeholder="مفتاح TomTom API" autocomplete="off" style="direction:ltr">
     <div class="row"><button class="sec" id="tkeySave">حفظ المفتاح</button><button class="sec" id="tkeyClear">مسح</button></div>
+    <label id="roadRow" hidden style="display:flex;gap:8px;align-items:center;margin-top:10px;font-size:15px"><input type="checkbox" id="roadv" style="width:20px;height:20px"> 🌧️ نبّهني لو الطرق واقفة (مطر، غرق، زحمة شديدة) حتى والتطبيق مقفول</label>
+    <div class="note" id="roadNote" hidden style="margin-top:4px">كل نص ساعة (من ٦ الصبح) بيبص على المطر وعلى الزحمة والطرق المقفولة حوالين البيت، ولو محفوظ "الشغل" بيشوف المشوار بياخد كام. لو الدنيا واقفة بيبعتلك إشعار "الأحسن ما تنزلش"، وإشعار تاني لما تفتح.</div>
     <div class="note" id="tkeyNote" style="margin-top:6px"></div>
     <div class="note" style="margin-top:6px">اعمل حساب ببلاش في developer.tomtom.com وانسخ الـ API Key هنا. بيتخزن على موبايلك بس. بيرتّب الطرق بالزحمة دلوقتي، وفي القيادة بيسأل كل ٣ دقايق وينبّهك على الزحمة والحوادث والطرق المقفولة ويقولك لو في طريق أسرع.</div>
   </div>
@@ -993,7 +995,7 @@ function followGoogle(){                           // لحد ما جودة طر�
 let favPending = null;                            // البيت/الشغل: أول مكان يتختار بعد "حدّده" بيتحفظ
 function setPlace(which, p, label){
   const o = {lat:p.lat, lon:p.lon, name:label || p.name || 'نقطة على الخريطة'};
-  if (favPending){ put('fav:' + favPending, {lat:o.lat, lon:o.lon, name:o.name}); $('msg').textContent = (favPending === 'home' ? '🏠 البيت' : '💼 الشغل') + ' اتحفظ.'; favPending = null; $('qa').placeholder = 'من: موقعك الحالي'; $('qb').placeholder = 'إلى: ابحث عن وجهة'; }
+  if (favPending){ put('fav:' + favPending, {lat:o.lat, lon:o.lon, name:o.name}); $('msg').textContent = (favPending === 'home' ? '🏠 البيت' : '💼 الشغل') + ' اتحفظ.'; favPending = null; try { roadSync(); } catch(e){} $('qa').placeholder = 'من: موقعك الحالي'; $('qb').placeholder = 'إلى: ابحث عن وجهة'; }
   if (which === 'a'){ start = o; startCur = false; $('qa').value = o.name;
     if (mStart) mStart.setLngLat([o.lon, o.lat]); else mStart = addMk(mkEl('', 'st'), o.lon, o.lat); }
   else { dest = o; $('qb').value = o.name;
@@ -1779,6 +1781,7 @@ async function startFree(quiet){                    // قيادة من غير و
   $('netal').textContent = 'وقفات'; $('nspd').textContent = '٠'; $('neta').textContent = '٠'; $('nrem').textContent = '00:00'; $('nremkm').textContent = '٠ م';
   drawRoutes([]); drawMarks();
   if (quiet !== true) speak('تمام، بدأت أسجّل الطريق، وهنبّهك قبل الرادارات والكارتات');
+  roadWarnTrip();
   if (watchId === null){ if (!$('name').value.trim()) $('name').value = 'قيادة حرة ' + new Date().toLocaleDateString('ar-EG'); navStartedRec = true; await startRec(); }
 }
 /* 🔁 امشيها تاني: نفس رحلة قديمة، و"شبح" المرة اللي فاتت بيقولك انت متقدم ولا متأخر عنه */
@@ -2393,8 +2396,33 @@ async function ttFreeTick(spd){
     }
   } finally { ttBusy = false; }
 }
+/* v75: "الأحسن ما تنزلش": RoadWatch في الأندرويد بيبص كل نص ساعة حتى والتطبيق مقفول (مطر من Open-Meteo + TomTom حوالين البيت
+   + مشوار البيت→الشغل). هنا: الإعداد، ونبعتله المكان والمفتاح، وبانر أول ما التطبيق يتفتح، وتحذير بالصوت لو بدأت سواقة والطرق واقفة */
+let roadLast = null, roadAt = 0;
+function roadSync(){
+  if (!NATIVE || !NP.Bubble || !NP.Bubble.roadWatch) return;
+  const h = load('fav:home', null) || load('lastHere', null), w = load('fav:work', null);
+  NP.Bubble.roadWatch({on:load('roadwatch', true), lat:h ? h.lat : undefined, lon:h ? h.lon : undefined, wlat:w ? w.lat : undefined, wlon:w ? w.lon : undefined, tkey:tkey()}).catch(() => {});
+}
+function roadBanner(){
+  if (!NATIVE || !NP.Bubble || !NP.Bubble.roadCheck || !load('roadwatch', true) || Date.now() - roadAt < 900000) return;
+  roadAt = Date.now();
+  NP.Bubble.roadCheck().then(r => {
+    roadLast = r; if (!r || r.level < 2) return;
+    $('msg').innerHTML = `<b>${r.title}</b>${r.text ? '<br>' + r.text : ''}${r.level === 3 ? '<br>لو المشوار مش ضروري أجّله.' : ''}`;
+  }).catch(() => {});
+}
+function roadWarnTrip(){                             // بدأت سواقة والطرق واقفة: نقولها مرة
+  if (roadLast && roadLast.level === 3 && Date.now() - roadLast.at < 3600e3) speak('خلي بالك، الطرق حواليك واقفة النهارده' + (roadLast.text && /مطر/.test(roadLast.text) ? ' بسبب المطر' : '') + '، ولو المشوار مش ضروري الأحسن تأجله');
+}
+if (NATIVE && NP.Bubble && NP.Bubble.roadWatch){
+  $('roadRow').hidden = false; $('roadNote').hidden = false; $('roadv').checked = load('roadwatch', true);
+  $('roadv').onchange = () => { put('roadwatch', $('roadv').checked); roadSync(); };
+  setTimeout(() => { roadSync(); roadBanner(); }, 3000);
+  if (NP.App) NP.App.addListener('appStateChange', st => { if (st.isActive) roadBanner(); else roadSync(); });
+}
 $('tkey').value = tkey();
-$('tkeySave').onclick = () => { try { localStorage.setItem('sekkati-tkey', $('tkey').value.trim()); } catch(e){} ttErr = 0; ttStatus();
+$('tkeySave').onclick = () => { try { localStorage.setItem('sekkati-tkey', $('tkey').value.trim()); } catch(e){} ttErr = 0; ttStatus(); try { roadSync(); } catch(e){}
   if (tkey()){ $('tkeyNote').textContent = '⏳ بجرّب المفتاح…'; ttRoutes({lat:30.0444, lon:31.2357}, {lat:30.0626, lon:31.2497}).then(r => { if (!r && !ttErr) ttErr = -1; ttStatus(); }); } };
 $('tkeyClear').onclick = () => { try { localStorage.removeItem('sekkati-tkey'); } catch(e){} $('tkey').value = ''; ttErr = 0; ttStatus(); };
 ttStatus();
@@ -2501,7 +2529,9 @@ $('clmic').onclick = async () => {
 /* التسجيل */
 let watchId = null, pts = [], tick = null, wl = null, t0 = 0;
 let bgWatch = null;
+let hereAt = 0;
 function onFix(p){
+  if (Date.now() - hereAt > 120000){ hereAt = Date.now(); put('lastHere', {lat:p.coords.latitude, lon:p.coords.longitude}); }
   pts.push({t:p.timestamp, lat:p.coords.latitude, lon:p.coords.longitude, acc:p.coords.accuracy, v:p.coords.speed});
   if (navOn) navUpdate(p);
   else { lastPos = {lat:p.coords.latitude, lon:p.coords.longitude};

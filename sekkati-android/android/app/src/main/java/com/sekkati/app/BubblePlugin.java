@@ -147,6 +147,29 @@ public class BubblePlugin extends Plugin {
         call.resolve(r);
     }
 
+    /** v75: {on, lat, lon, wlat, wlon, tkey}: watch the roads around home every 30 min (RoadWatch), even with the app closed. */
+    @PluginMethod
+    public void roadWatch(PluginCall call) {
+        boolean on = Boolean.TRUE.equals(call.getBoolean("on", true));
+        android.content.SharedPreferences.Editor e = RoadWatch.prefs(app()).edit().putBoolean("on", on);
+        Double lat = call.getDouble("lat"), lon = call.getDouble("lon"), wlat = call.getDouble("wlat"), wlon = call.getDouble("wlon");
+        if (lat != null && lon != null) e.putFloat("lat", lat.floatValue()).putFloat("lon", lon.floatValue());
+        if (wlat != null && wlon != null) e.putFloat("wlat", wlat.floatValue()).putFloat("wlon", wlon.floatValue());
+        else e.remove("wlat").remove("wlon");
+        e.putString("tkey", call.getString("tkey", "")).apply();
+        RoadWatch.schedule(app(), on);
+        call.resolve();
+    }
+
+    /** v75: look at the roads now (for the banner when the app opens). Resolves {level, title, text}. */
+    @PluginMethod
+    public void roadCheck(PluginCall call) {
+        new Thread(() -> {
+            try { call.resolve(new JSObject(RoadWatch.check(app()).toString())); }
+            catch (Exception ex) { call.reject(ex.getMessage()); }
+        }).start();
+    }
+
     /** The web layer says whether a trip is being recorded, so the drive notification isn't shown during one. */
     @PluginMethod
     public void recState(PluginCall call) {
