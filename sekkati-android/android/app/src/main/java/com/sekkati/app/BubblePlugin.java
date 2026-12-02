@@ -44,8 +44,10 @@ import com.getcapacitor.annotation.CapacitorPlugin;
 @CapacitorPlugin(name = "Bubble")
 public class BubblePlugin extends Plugin {
     private static final String[][] BUTTONS = {
-            {"voice", "🎤\nقول"}, {"radar", "📷\nرادار"}, {"toll", "💳\nكارتة"}, {"checkpoint", "🚓\nلجنة"},
-            {"mute", "🔊\nصوت"}, {"stop", "■\nإنهاء"}, {"open", "↗\nسكّتي"}};
+            {"voice", "🎤\nقول"}, {"write", "✍️\nاكتب"}, {"jam", "🚗\nزحمة"}, {"radar", "📷\nرادار"}, {"toll", "💳\nكارتة"},
+            {"checkpoint", "🚓\nلجنة"}, {"mute", "🔊\nصوت"}, {"stop", "■\nإنهاء"}, {"open", "↗\nسكّتي"}, {"close", "✕\nإخفاء"}};
+    /** v74: two rows of five so the menu fits a portrait phone. */
+    private static final int PER_ROW = 5;
 
     private final Handler main = new Handler(Looper.getMainLooper());
     private WindowManager wm;
@@ -564,12 +566,21 @@ public class BubblePlugin extends Plugin {
         root.addView(top);
 
         menu = new LinearLayout(app());
-        menu.setOrientation(LinearLayout.HORIZONTAL);
+        menu.setOrientation(LinearLayout.VERTICAL);
+        LinearLayout row = null;
         menu.setPadding(dp(5), dp(5), dp(5), dp(5));
         menu.setBackground(round(Color.parseColor("#F2121214"), 22));
         menu.setElevation(dp(8));
         menu.setVisibility(View.GONE);
-        for (String[] b : BUTTONS) {
+        for (int bi = 0; bi < BUTTONS.length; bi++) {
+            String[] b = BUTTONS[bi];
+            if (bi % PER_ROW == 0) {
+                row = new LinearLayout(app());
+                row.setOrientation(LinearLayout.HORIZONTAL);
+                LinearLayout.LayoutParams rl = new LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+                if (bi > 0) rl.topMargin = dp(4);
+                menu.addView(row, rl);
+            }
             TextView t = new TextView(app());
             t.setText(b[1]);
             t.setGravity(Gravity.CENTER);
@@ -581,15 +592,16 @@ public class BubblePlugin extends Plugin {
             bl.setMargins(dp(2), 0, dp(2), 0);
             final String id = b[0];
             t.setOnClickListener(v -> {
-                if ("open".equals(id)) openApp();
+                if ("open".equals(id) || "write".equals(id)) openApp();   // الكتابة محتاجة كيبورد، فبتتعمل جوه سكّتي
                 else if ("voice".equals(id)) startVoice();
                 else if ("mute".equals(id)) setMuted(!muted);
                 emit(id);
+                if ("close".equals(id)) { main.post(this::remove); return; }
                 if (!"mute".equals(id)) menu.setVisibility(View.GONE);
             });
             if ("mute".equals(id)) muteBtn = t;
             buttons.add(t);
-            menu.addView(t, bl);
+            row.addView(t, bl);
         }
         LinearLayout.LayoutParams ml = new LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
         ml.topMargin = dp(8);

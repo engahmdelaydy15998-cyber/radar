@@ -190,6 +190,12 @@ body.mapfull #mapBig,body.nav #mapBack{display:none}
 #nexit svg{width:16px;height:16px}
 .sheet{position:fixed;left:8px;right:8px;bottom:calc(env(safe-area-inset-bottom) + 76px);z-index:1001;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px}
 .sheet[hidden]{display:none}
+#noteDlg{z-index:1100;top:auto}
+#noteDlg textarea{width:100%;min-height:80px;font-size:17px;box-sizing:border-box}
+#noteDlg .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+#noteDlg .chips button{flex:0 0 auto;padding:6px 10px;font-size:14px}
+#recRpt .g{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+#recRpt .g button{font-size:13px;padding:8px 4px}
 .sheet .g{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .sheet .g button{padding:14px 4px;font-size:15px;background:var(--card2);color:var(--ink);border:1px solid var(--line)}
 #alt .row button:first-child{background:var(--ok);color:#050505}
@@ -261,6 +267,7 @@ body.mapfull #mapBig,body.nav #mapBack{display:none}
       <div class="stat"><b id="lv">0</b><span>كم/س</span></div>
     </div>
     <div style="margin-top:8px"><button class="big" id="rec">▶ ابدأ التسجيل</button></div>
+    <div id="recRpt" hidden style="margin-top:8px"><div style="font-size:14px;margin-bottom:6px">بلّغ عن حاجة على مكانك:</div><div class="g" id="recRptg"></div></div>
     <div class="note" id="recNote" style="margin-top:6px">بيسجّل مسارك والوقت والمسافة والوقفات (وقوف 8 ثواني أو أكتر) والسرعة، من غير شاشة القيادة. بعد ما توقف: تحليل الرحلة وهل فيه طريق أقصر، وبيزوّد عداد عربيتك، والطرق اللي بتمشيها كتير بتتقدّر بوقتك الحقيقي. ("ابدأ السواقة" اللي على الخريطة = نفس التسجيل + شاشة القيادة والتنبيهات.)</div>
   </div>
 
@@ -431,6 +438,12 @@ body.mapfull #mapBig,body.nav #mapBack{display:none}
   <div class="row" style="margin-top:0"><input id="clin" type="text" placeholder="اسأل Claude عن الطريق أو عن استخدام التطبيق"><button id="clgo" style="flex:0 0 auto">اسأل</button><button class="sec" id="clmic" style="flex:0 0 auto">🎤</button></div>
 </div>
 
+<div id="noteDlg" class="sheet" hidden>
+  <div style="font-size:15px;margin-bottom:6px">✍️ اكتب ملاحظة على مكانك دلوقتي (أو اضغط 🎤 وقول)</div>
+  <textarea id="noteTxt" placeholder="مثلاً: زحمة بسبب المطر، الطريق غرقان مية"></textarea>
+  <div class="chips" id="noteChips"></div>
+  <div class="row"><button id="noteOk">احفظ</button><button class="sec" id="noteMic">🎤 قول</button><button class="sec" id="noteNo">إلغاء</button></div>
+</div>
 <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 <script>
 /*CORE_START*/
@@ -652,7 +665,7 @@ function isNight(){                               // ليل = من المغرب 
 function overlaySet(text, level){                  // آخر محتوى للفقاعة؛ بتظهر بس والتطبيق في الخلفية
   overlayWant = text ? {text, level:level || 'info'} : null;
   if (!NATIVE || !NP.Bubble) return;
-  const night = isNight(), k = overlayWant && !appActive ? overlayWant.level + overlayWant.text + (voiceOn ? '' : 'm') + (night ? 'n' : '') : '';
+  const night = isNight(), k = overlayWant && !appActive && !bubbleOff ? overlayWant.level + overlayWant.text + (voiceOn ? '' : 'm') + (night ? 'n' : '') : '';
   if (k === overlayShown) return;
   overlayShown = k;
   if (k) NP.Bubble.show({...overlayWant, muted:!voiceOn, night}).catch(() => {}); else NP.Bubble.hide().catch(() => {});
@@ -681,7 +694,11 @@ function overlayAction(id){                        // أزرار الفقاعة 
   if (id === 'radar' || id === 'toll' || id === 'checkpoint'){ if (!lastPos) speak('لسه مستني الموقع'); else handleReport(id); }
   else if (id === 'mute'){ voiceOn = !voiceOn; $('nmute').innerHTML = voiceOn ? IC_VOL : IC_MUTE; if (!voiceOn){ sayQ.length = 0; if (NP.TextToSpeech) NP.TextToSpeech.stop().catch(() => {}); } else speak('الصوت رجع'); }
   else if (id === 'stop'){ if (navOn) exitNav(); else if (watchId !== null) stopRec(); }   // ملخص الرحلة بيتقال لوحده بعد الحفظ
+  else if (id === 'jam'){ if (!lastPos) speak('لسه مستني الموقع'); else handleReport('jam'); }
+  else if (id === 'write') openNote(true);         // الـ Java بيفتح سكّتي، والخانة بتبقى جاهزة للكتابة
+  else if (id === 'close'){ bubbleOff = true; overlayShown = ''; try { NP.Bubble.hide(); } catch(e){} speak('خفيت الفقاعة، هترجع لما تفتح سكّتي'); }
 }
+let bubbleOff = false;                             // v74: ✕ في الفقاعة بتخفيها لحد ما تفتح سكّتي تاني
 function ensureOverlay(){                          // إذن "الظهور فوق التطبيقات" مرة واحدة
   if (!NATIVE || !NP.Bubble || overlayAsked) return;
   overlayAsked = true;
@@ -716,7 +733,7 @@ if (NATIVE && NP.Bubble){
   battCheck();
   $('battBtn').onclick = () => NP.Bubble.requestBattery().catch(() => {});
 }
-if (NATIVE && NP.App) NP.App.addListener('appStateChange', st => { appActive = st.isActive; if (st.isActive) battCheck(); overlaySet(overlayWant && overlayWant.text, overlayWant && overlayWant.level); });
+if (NATIVE && NP.App) NP.App.addListener('appStateChange', st => { appActive = st.isActive; if (st.isActive){ battCheck(); bubbleOff = false; } overlaySet(overlayWant && overlayWant.text, overlayWant && overlayWant.level); });
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const arab = n => Math.round(n).toLocaleString('ar-EG');
 const fmtT = s => { s = Math.round(s); const h = Math.floor(s/3600), m = Math.floor(s%3600/60), x = s%60;
@@ -966,7 +983,7 @@ function followGoogle(){                           // لحد ما جودة طر�
   const url = `https://www.google.com/maps/dir/?api=1&origin=${start.lat},${start.lon}&destination=${dest.lat},${dest.lon}&travelmode=driving&dir_action=navigate`;
   if (NATIVE){                                     // في التطبيق: جوجل يوصّل، وسكّتي فوقه بالفقاعة والتنبيهات والتسجيل
     if (!$('name').value.trim()) $('name').value = 'متابعة جوجل إلى ' + (dest.name || 'الوجهة');
-    startFree();
+    startFree(); if (nav) nav.gdest = {lat:dest.lat, lon:dest.lon};
     (NP.AppLauncher ? NP.AppLauncher.openUrl({url}) : Promise.reject()).catch(() => { location.href = url; });
     return;
   }
@@ -1909,7 +1926,7 @@ function freeUpdate(p){
   $('nrem').textContent = fmtT((Date.now() - t0) / 1000);
   $('neta').textContent = arab(r.stops);
   $('nremkm').textContent = fmtD(r.dist);
-  autoGhost(r.dist); ghostTick(me, p.timestamp || Date.now()); poisAround(me); syncNear(me);
+  autoGhost(r.dist); ghostTick(me, p.timestamp || Date.now()); poisAround(me); syncNear(me); jamWatch(p, spd); ttFreeTick(spd);
   if (autoArrive(me, spd, r.dist)) return;
   mosqueTick(me, spd);
   const lead = minorLead(spd);
@@ -2088,16 +2105,31 @@ function fillSheet(id, withMic){
     const r = b.dataset.r;
     if (r === 'mic') return voiceReport();
     if (r === 'note'){                             // اسم محطة أو مكان بتقف عنده، بيتحفظ على الخريطة مكانك
-      hideSheets();
-      const t = (prompt('اكتب اسم المكان أو الملاحظة (مثلاً: محطة وطنية)') || '').trim();
-      if (t) saveNote(t);
-      return;
+      hideSheets(); openNote(); return;
     }
     if (r === 'alt') { hideSheets(); return suggestAlt(true); }
     handleReport(r);
   });
 }
-fillSheet('rptg', true); fillSheet('askg', true);
+fillSheet('rptg', true); fillSheet('askg', true); fillSheet('recRptg', true); $('recRptg').querySelector('[data-r=alt]').remove();
+/* v74: ملاحظة بالكتابة (أو بالصوت في نفس الخانة)، من شاشة القيادة أو كارت التسجيل أو زرار ✍️ في الفقاعة.
+   الكلام بيتفهم زي الفقاعة: "زحمة"/"رادار"… بلاغ، وأي كلام تاني ملاحظة على المكان */
+let noteBack = false;
+function openNote(fromBubble){
+  noteBack = !!fromBubble; $('noteTxt').value = ''; $('noteDlg').hidden = false;
+  setTimeout(() => { try { $('noteTxt').focus(); } catch(e){} }, 300);
+}
+$('noteChips').innerHTML = ['🚗 زحمة', '🌧️ مطر ومية', '💥 حادثة', '🕳️ طريق مكسر', '🚓 لجنة', '⛔ مقفول'].map(c => `<button class="sec">${c}</button>`).join('');
+$('noteChips').querySelectorAll('button').forEach(b => b.onclick = () => { const v = $('noteTxt').value.trim(), w = b.textContent.replace(/^\S+\s/, ''); $('noteTxt').value = v ? v + '، ' + w : w; });
+$('noteNo').onclick = () => { $('noteDlg').hidden = true; };
+$('noteMic').onclick = () => listen(8000).then(t => { if (t){ const v = $('noteTxt').value.trim(); $('noteTxt').value = v ? v + ' ' + t : t; } });
+$('noteOk').onclick = () => {
+  const t = $('noteTxt').value.trim(); $('noteDlg').hidden = true;
+  if (!t) return;
+  if (!lastPos && !pts.length){ speak('لسه مستني الموقع'); return; }
+  voiceFromBubble(t); if (parseReport(t) && t.split(/\s+/).length <= 5) saveNote(t, true);   // البلاغ القصير يتحفظ كمان ملاحظة بالنص اللي كتبته
+  if (noteBack && NATIVE && NP.App && NP.App.minimizeApp) setTimeout(() => NP.App.minimizeApp().catch(() => {}), 1200);   // رجوع لجوجل مابس
+};
 function hideSheets(){ ['ask', 'rpt', 'cl'].forEach(i => $(i).hidden = true); }
 $('nreport').onclick = () => { const h = $('rpt').hidden; hideSheets(); $('rpt').hidden = !h; };
 /* هدّيت فجأة من سرعة عالية؟ نسألك ونسمعك مرة واحدة، بدل ما المايك يفضل فاتح طول الطريق */
@@ -2309,6 +2341,58 @@ async function ttTick(){                           // بيتنادى من navUpd
     speak(`في طريق أسرع بحوالي ${Math.min(30, m)} دقيقة. تغيّر؟`);
   } finally { ttBusy = false; }
 }
+/* v74: الزحمة اللحظية من غير مسار في سكّتي (قيادة حرة، "جوجل + سجّل"، أو تسجيل بس):
+   ١) إنت نفسك في زحمة: ماشي أقل من ١٢ كم/س دقيقتين ونص واتحركت شوية (مش راكن) = بنسجّلها زحمة لوحدنا ونقولك.
+   ٢) قدامك زحمة (لو فيه مفتاح TomTom، كل ٣ دقايق): لو الوجهة معروفة (جوجل + سجّل) بنسأل على الطريق ليها،
+      ولو مفيش وجهة بنسأل عن سرعة الطريق دلوقتي على بعد ٧٠٠ م و٢ كم قدامك في نفس اتجاهك. */
+let jamRun = null, jamSaidAt = 0, ttFreeLast = 0;
+function jamWatch(p, spd){
+  const me = {lat:p.coords.latitude, lon:p.coords.longitude}, t = p.timestamp || Date.now();
+  if (spd > 25){ jamRun = null; return; }
+  if (spd >= 12) return;
+  if (!jamRun){ jamRun = {t, lat:me.lat, lon:me.lon}; return; }
+  if (t - jamRun.t < 180000 || hav(jamRun, me) < 40 || Date.now() - jamSaidAt < 600000) return;
+  if (jams.some(j => j.until > Date.now() && hav(j, me) < 400)){ jamRun = null; return; }
+  jamSaidAt = Date.now(); jamRun = null;
+  jams.push({lat:me.lat, lon:me.lon, kind:'jam', src:'auto', until:Date.now() + 3600e3}); save(); drawMarks();
+  speak('باين إننا في زحمة، سجلتها'); if (navOn) overlaySet('🚗 زحمة هنا · اتسجلت', 'warn');
+}
+const brgDiff = (a, b) => Math.abs(((a - b + 540) % 360) - 180);
+function aheadPt(p, d, h){ const a = h * Math.PI / 180; return {lat:p.lat + d * Math.cos(a) / 111320, lon:p.lon + d * Math.sin(a) / (111320 * Math.cos(p.lat * Math.PI / 180))}; }
+async function ttFlowAt(q, h){                     // سرعة الطريق دلوقتي عند نقطة؛ لازم الطريق اللي TomTom لقاه يبقى في نفس اتجاهك
+  const j = await ttFetch(`${TT}/traffic/services/4/flowSegmentData/absolute/10/json?point=${q.lat.toFixed(5)},${q.lon.toFixed(5)}&unit=KMPH&key=${encodeURIComponent(tkey())}`);
+  const f = j && j.flowSegmentData; if (!f || !f.freeFlowSpeed || !f.coordinates || !f.coordinates.coordinate) return null;
+  const C = f.coordinates.coordinate.map(c => ({lat:c.latitude, lon:c.longitude})); if (C.length < 2) return null;
+  let bi = 0; C.forEach((c, i) => { if (hav(c, q) < hav(C[bi], q)) bi = i; });
+  const a = C[Math.max(0, bi - 1)], b = C[Math.min(C.length - 1, Math.max(1, bi))], d = brgDiff(brg(a, b), h);
+  if (Math.min(d, 180 - d) > 35 || hav(C[bi], q) > 150) return null;   // طريق موازي أو كوبري تاني: نتجاهله
+  return {cur:f.currentSpeed, free:f.freeFlowSpeed, closed:f.roadClosure};
+}
+async function ttFreeTick(spd){
+  if (!tkey() || ttBusy || !lastPos || (nav && !nav.free) || Date.now() - ttFreeLast < 180000) return;
+  if (!(nav && nav.gdest) && spd < 20) return;                   // واقف أو زاحف: jamWatch هي اللي بتقول
+  ttBusy = true; ttFreeLast = Date.now();
+  try {
+    const D = nav && nav.gdest;                    // الوجهة اللي بعتناها لجوجل بس (مش أي وجهة قديمة متسجلة)
+    if (D && hav(lastPos, D) > 2000){
+      const rs = await ttRoutes(lastPos, D); const cur = rs && rs[0]; if (!cur) return;
+      const jam = cur.jams.find(s => s.delay >= 90); if (!jam) return;
+      let jd = 0; for (let i = 1; i <= jam.i && i < cur.P.length; i++) jd += hav(cur.P[i-1], cur.P[i]);
+      const jp = cur.P[jam.i] || cur.P[0];
+      if (jd > 150 && ttOnce('jam' + jp.lat.toFixed(3) + jp.lon.toFixed(3), 900000)){ speak('خلي بالك قدامك'); speak('زحمة ' + kmTxt(jd)); if (navOn) overlaySet('🚗 زحمة قدامك ' + kmTxt(jd), 'warn'); }
+      return;
+    }
+    if (D) return;
+    for (const d of [700, 2000]){
+      const q = aheadPt(lastPos, d, heading), f = await ttFlowAt(q, heading); if (!f) continue;
+      if (f.closed){ if (ttOnce('fc' + q.lat.toFixed(3) + q.lon.toFixed(3), 1800000)){ speak('خلي بالك قدامك'); speak('طريق مقفول ' + kmTxt(d)); } return; }
+      if (f.cur < f.free * 0.45 && f.cur < 30){
+        if (ttOnce('fj' + q.lat.toFixed(3) + q.lon.toFixed(3), 900000)){ speak('خلي بالك قدامك'); speak('زحمة ' + kmTxt(d)); if (navOn) overlaySet('🚗 زحمة قدامك ' + kmTxt(d) + ' · ' + arab(Math.round(f.cur)) + ' كم/س', 'warn'); }
+        return;
+      }
+    }
+  } finally { ttBusy = false; }
+}
 $('tkey').value = tkey();
 $('tkeySave').onclick = () => { try { localStorage.setItem('sekkati-tkey', $('tkey').value.trim()); } catch(e){} ttErr = 0; ttStatus();
   if (tkey()){ $('tkeyNote').textContent = '⏳ بجرّب المفتاح…'; ttRoutes({lat:30.0444, lon:31.2357}, {lat:30.0626, lon:31.2497}).then(r => { if (!r && !ttErr) ttErr = -1; ttStatus(); }); } };
@@ -2420,7 +2504,10 @@ let bgWatch = null;
 function onFix(p){
   pts.push({t:p.timestamp, lat:p.coords.latitude, lon:p.coords.longitude, acc:p.coords.accuracy, v:p.coords.speed});
   if (navOn) navUpdate(p);
-  else { const ll = [p.coords.longitude, p.coords.latitude]; if (mMe) mMe.setLngLat(ll); else mMe = addMk(mkEl('', 'me'), ll[0], ll[1]); try { map.easeTo({center:ll, duration:500}); } catch(e){} }
+  else { lastPos = {lat:p.coords.latitude, lon:p.coords.longitude};
+    const ph = p.coords.heading, pv = speedOf(p), q = pts[Math.max(0, pts.length - 4)];   // الاتجاه في التسجيل بس (من غير شاشة القيادة)
+    if (ph != null && !isNaN(ph) && pv > 5) heading = ph; else if (q && hav(q, lastPos) > 15) heading = brg(q, lastPos);
+    jamWatch(p, speedOf(p)); ttFreeTick(speedOf(p)); const ll = [p.coords.longitude, p.coords.latitude]; if (mMe) mMe.setLngLat(ll); else mMe = addMk(mkEl('', 'me'), ll[0], ll[1]); try { map.easeTo({center:ll, duration:500}); } catch(e){} }
 }
 function recNative(on){
   sensWeb(on);
@@ -2528,7 +2615,7 @@ async function startRec(){
   $('msg').textContent = ''; pts = []; t0 = Date.now();
   // العداد والزرار يبدأوا فوراً؛ طلب إبقاء الشاشة منوّرة ممكن يفضل معلّق في الـ WebView فمش بنستناه
   tick = setInterval(live, 1000); live();
-  $('rec').textContent = '■ إيقاف وحفظ'; $('rec').classList.add('red');
+  $('rec').textContent = '■ إيقاف وحفظ'; $('rec').classList.add('red'); $('recRpt').hidden = false; jamRun = null;
   if (!NATIVE && navigator.wakeLock) navigator.wakeLock.request('screen').then(x => { wl = x; }).catch(() => {});
   if (NATIVE) battCheck().then(ok => {
     if (!ok && !load('battAsked', false) && confirm('عشان الموبايل ما يوقفش التسجيل وانت على جوجل مابس، اسمح لسكّتي تشتغل في الخلفية (من غير قيود على البطارية). أفتح الإعدادات؟')){ put('battAsked', true); NP.Bubble.requestBattery().catch(() => {}); }
@@ -2560,7 +2647,7 @@ function stopRec(){
   else if (watchId !== 'bg') navigator.geolocation.clearWatch(watchId);
   clearInterval(tick);
   try { wl && wl.release(); } catch(e){}
-  $('rec').textContent = '▶ ابدأ التسجيل'; $('rec').classList.remove('red'); watchId = null; recNative(false);
+  $('rec').textContent = '▶ ابدأ التسجيل'; $('rec').classList.remove('red'); watchId = null; recNative(false); $('recRpt').hidden = true; if (!navOn) lastPos = null;
   $('recNote').textContent = 'اتحفظت. التحليل تحت في "📊 تحليل آخر رحلة".';
   if (!navOn && mMe){ mMe.remove(); mMe = null; }
   if (pts.length < 5){                              // من غير مواقع كفاية مفيش رحلة؛ نقول السبب بدل رسالة عامة
