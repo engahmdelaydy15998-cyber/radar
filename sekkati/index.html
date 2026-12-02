@@ -168,6 +168,12 @@ body.mapfull #mapBig,body.nav #mapBack{display:none}
 #nnext{position:fixed;top:calc(env(safe-area-inset-top) + 78px);right:8px;z-index:1000;background:#0a5442;color:#fff;border-radius:0 0 12px 12px;padding:4px 14px 6px;font-size:15px}
 #nnext b{font-size:20px}
 #nnext[hidden]{display:none}
+#nlanes{position:fixed;top:calc(env(safe-area-inset-top) + 78px);left:8px;z-index:1000;background:#0a5442;color:rgba(255,255,255,.45);border-radius:0 0 12px 12px;padding:3px 10px 5px;font-size:22px;direction:ltr;letter-spacing:4px}
+#nlanes b{color:#fff}
+#nlanes[hidden]{display:none}
+.sri small.tt{color:var(--route)}
+#leave{margin:6px 2px 2px;font-size:14px;line-height:1.7}
+#leave b.best{color:var(--route)}
 #nrad{position:fixed;top:calc(env(safe-area-inset-top) + 86px);left:12px;z-index:1000;background:var(--acc);color:#050505;border-radius:999px;padding:6px 14px;font-weight:700;box-shadow:0 4px 10px rgba(0,0,0,.4)}
 #nrad.warn{background:var(--bad);color:#fff}
 #nrad[hidden]{display:none}
@@ -230,6 +236,7 @@ body.mapfull #mapBig,body.nav #mapBack{display:none}
   <div id="tools">
     <button class="rb" id="mapBig" aria-label="كبّر الخريطة" title="كبّر الخريطة"><svg viewBox="0 0 24 24"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg></button>
     <button class="rb" id="tiles" aria-label="شكل الخريطة" title="شكل الخريطة"><svg viewBox="0 0 24 24"><path d="M11.99 18.54l-7.37-5.73L3 14.07l9 7 9-7-1.63-1.27-7.38 5.74zM12 16l7.36-5.73L21 9l-9-7-9 7 1.63 1.27L12 16z"/></svg></button>
+    <button class="rb" id="flowBtn" aria-label="الزحمة على الخريطة" title="الزحمة ملونة (TomTom)" hidden>🚦</button>
     <button class="rb" id="themeBtn" aria-label="فاتح أو غامق" title="فاتح أو غامق"></button>
     <button class="rb" id="srchBtn" aria-label="بحث" title="بحث">🔍</button>
     <button class="rb" id="noteBtn" aria-label="ملاحظة صوتية عن الطريق" title="قول ملاحظة عن الطريق">🎙</button>
@@ -346,7 +353,7 @@ body.mapfull #mapBig,body.nav #mapBack{display:none}
     <label id="roadRow" hidden style="display:flex;gap:8px;align-items:center;margin-top:10px;font-size:15px"><input type="checkbox" id="roadv" style="width:20px;height:20px"> 🌧️ نبّهني لو الطرق واقفة (مطر، غرق، زحمة شديدة) حتى والتطبيق مقفول</label>
     <div class="note" id="roadNote" hidden style="margin-top:4px">كل نص ساعة (من ٦ الصبح) بيبص على المطر وعلى الزحمة والطرق المقفولة حوالين البيت، ولو محفوظ "الشغل" بيشوف المشوار بياخد كام. لو الدنيا واقفة بيبعتلك إشعار "الأحسن ما تنزلش"، وإشعار تاني لما تفتح.</div>
     <div class="note" id="tkeyNote" style="margin-top:6px"></div>
-    <div class="note" style="margin-top:6px">اعمل حساب ببلاش في developer.tomtom.com وانسخ الـ API Key هنا. بيتخزن على موبايلك بس. بيرتّب الطرق بالزحمة دلوقتي، وفي القيادة بيسأل كل ٣ دقايق وينبّهك على الزحمة والحوادث والطرق المقفولة ويقولك لو في طريق أسرع.</div>
+    <div class="note" style="margin-top:6px">اعمل حساب ببلاش في developer.tomtom.com وانسخ الـ API Key هنا. بيتخزن على موبايلك بس. بيرتّب الطرق بالزحمة دلوقتي، وبيلوّن الزحمة على الخريطة (🚦)، وبيعرف حد السرعة وانت سايق من غير وجهة، و"امتى أخرج؟"، وتعليمات اللفّات والحارات بالعربي، والبنزينة والجراج والصيدلية القريبة (⛽). وفي القيادة بيسأل كل ٣ دقايق وينبّهك على الزحمة والحوادث والطرق المقفولة ويقولك لو في طريق أسرع.</div>
   </div>
 
   <div class="card">
@@ -402,6 +409,7 @@ body.mapfull #mapBig,body.nav #mapBack{display:none}
 <div id="nav" hidden>
   <div id="nbar"><div id="narrow">↑</div><div><div id="ndist">—</div><div id="ntext">—</div></div></div>
   <div id="nnext" hidden>ثم <b id="nnexta">↑</b></div>
+  <div id="nlanes" hidden></div>
   <div id="nrad" hidden></div>
   <div id="alt" class="sheet" hidden style="bottom:auto;top:calc(env(safe-area-inset-top) + 130px)">
     <div id="alttxt" style="font-size:15px"></div>
@@ -411,6 +419,11 @@ body.mapfull #mapBig,body.nav #mapBack{display:none}
     <div style="font-size:15px;margin-bottom:8px">واقفين ليه؟ اضغط أو قول بصوتك</div>
     <div class="g" id="askg"></div>
   </div>
+  <div id="findS" class="sheet" hidden>
+    <div class="row" id="findK"></div>
+    <div id="findR" style="margin-top:8px;max-height:40vh;overflow:auto"></div>
+    <div class="row" style="margin-top:6px"><button class="sec" id="findX">قفل</button></div>
+  </div>
   <div id="rpt" class="sheet" hidden>
     <div class="g" id="rptg"></div>
   </div>
@@ -418,6 +431,7 @@ body.mapfull #mapBig,body.nav #mapBack{display:none}
     <button class="rb" id="nback" aria-label="رجوع للخريطة" title="رجوع (الرحلة شغالة)">↩</button>
     <button class="rb" id="ncomp" aria-label="البوصلة" title="الخريطة على اتجاهك أو الشمال"><svg viewBox="0 0 24 24"><path d="M12 2 7 12h10z" fill="#ea4335"/><path d="M12 22 7 12h10z" fill="#9aa0a6"/></svg></button>
     <button class="rb" id="nmute" aria-label="الصوت"></button>
+    <button class="rb" id="nfind" aria-label="بنزينة أو جراج أو صيدلية" title="بنزينة / جراج / صيدلية على الطريق" hidden>⛽</button>
     <button class="rb" id="nclaude" aria-label="اسأل Claude"><svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM7 9h10v2H7V9zm6 5H7v-2h6v2zm4-6H7V6h10v2z"/></svg></button>
     <button class="rb pill" id="nreport" aria-label="إبلاغ"><svg viewBox="0 0 24 24"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg>إبلاغ</button>
   </div>
@@ -781,6 +795,7 @@ catch(e){ map = nop; ML = nop; $('map').innerHTML = '<div class="note" style="pa
 let routeGeo = {type:'FeatureCollection', features:[]};
 function ensureLayers(){
   try {
+    flowLayer();
     if (!map.getSource('routes')) map.addSource('routes', {type:'geojson', data:routeGeo});
     if (!map.getLayer('route-casing')) map.addLayer({id:'route-casing', type:'line', source:'routes', layout:{'line-cap':'round', 'line-join':'round'}, paint:{'line-color':cssVar('--route-casing'), 'line-width':['+', ['get', 'w'], 4]}});
     if (!map.getLayer('route')) map.addLayer({id:'route', type:'line', source:'routes', layout:{'line-cap':'round', 'line-join':'round'}, paint:{'line-color':['get', 'c'], 'line-width':['get', 'w']}});
@@ -1037,6 +1052,7 @@ function showSuggest(which, list, withActions){
   if (withActions){
     if (which === 'a') items.push({act:'gps', html:'<span>📍 موقعي الحالي</span>'});
     items.push({act:'pick', html:'<span>🗺 اختار من الخريطة</span>'});
+    if (tkey()) items.push({act:'find', html:FIND.map((f, i) => `<button class="sec fk" data-f="${i}">${f[0]} ${f[1]}</button>`).join(' ')});
     [['home', '🏠', 'البيت'], ['work', '💼', 'الشغل']].forEach(([k, ic, nm]) => {
       const f = load('fav:' + k, null);
       items.push(f ? {p:{...f, name:nm}, fav:k, html:`<span>${ic} <b>${nm}</b> <small>${esc(f.name || '')} · دوسة طويلة للتغيير</small></span><small>${ref ? arab(hav(ref, f)/1000) + ' كم' : ''}</small>`}
@@ -1050,8 +1066,13 @@ function showSuggest(which, list, withActions){
     put('fav:' + it.fav, null); favPending = it.fav; showSuggest(which, list, withActions);
     const el = $(which === 'a' ? 'qa' : 'qb'); el.placeholder = 'اكتب العنوان الجديد أو اختاره من الخريطة'; el.focus();
   });
+  $('sr').querySelectorAll('.fk').forEach(b => b.onclick = async e => {
+    e.stopPropagation(); const f = FIND[+b.dataset.f]; $('sr').innerHTML = `<div class="sri"><span>⏳ بدور على ${f[1]}…</span></div>`;
+    const r = await ttFind(f); if (!r || !r.length){ $('sr').innerHTML = `<div class="sri"><span>ما لقيتش ${f[1]} قريبة.</span></div>`; return; }
+    showSuggest(which, r, false);
+  });
   $('sr').querySelectorAll('.sri').forEach(d => d.onclick = () => {
-    const it = items[+d.dataset.i];
+    const it = items[+d.dataset.i]; if (it.act === 'find') return;
     if (it.act === 'fav'){ favPending = it.fav; $('sr').innerHTML = ''; const el = $(which === 'a' ? 'qa' : 'qb'); el.value = ''; el.placeholder = 'اكتب عنوان ' + (it.fav === 'home' ? 'البيت' : 'الشغل') + ' أو اختاره من الخريطة'; el.focus(); return; }
     if (it.act === 'gps'){ $('sr').innerHTML = ''; $('qa').blur(); useMyLocation(); }
     else if (it.act === 'pick'){ $('sr').innerHTML = ''; $('qa').blur(); $('qb').blur(); setMode(which); }
@@ -1313,7 +1334,7 @@ async function computeRoutes(a, b){
   const u = `${base}/${a.lon},${a.lat};${b.lon},${b.lat}?alternatives=3&overview=full&geometries=geojson&steps=true`;
   const via = pickHistoricalVia(a, b);        // تأكيد ظهور طريق مشيته فعلاً حتى لو OSRM ما رشّحوش
   const u2 = via ? `${base}/${a.lon},${a.lat};${via.lon},${via.lat};${b.lon},${b.lat}?overview=full&geometries=geojson&steps=true` : null;
-  const ttP = ttRoutes(a, b);                 // الزحمة الحية لو فيه مفتاح TomTom (بيتسأل مع OSRM في نفس الوقت)
+  const ttP = ttRoutes(a, b, null, true);     // الزحمة الحية لو فيه مفتاح TomTom (بيتسأل مع OSRM في نفس الوقت)
   const [j, j2] = await Promise.all([
     (async () => (await fetch(u)).json())(),
     u2 ? (async () => { try { return await (await fetch(u2)).json(); } catch(e){ return null; } })() : Promise.resolve(null)
@@ -1385,11 +1406,12 @@ function showRoutes(sel){
     ${x.r.via ? `<div class="via">عن طريق ${esc(x.r.via)}</div>` : ''}
     <div class="m">${why(x, sel)}</div>
     <div class="m">${facts}${s.observed || s.live != null ? '' : ' · تقدير'}</div></div>
-    <div class="act"><button id="startNav"><svg viewBox="0 0 24 24"><path d="M12 2L4.5 20.29l.71.71L12 18l6.79 3 .71-.71z"/></svg>ابدأ القيادة</button><button id="gfollow">جوجل + سجّل</button></div>` +
+    <div class="act"><button id="startNav"><svg viewBox="0 0 24 24"><path d="M12 2L4.5 20.29l.71.71L12 18l6.79 3 .71-.71z"/></svg>ابدأ القيادة</button><button id="gfollow">جوجل + سجّل</button>${tkey() ? '<button class="sec" id="leaveBtn">⏰ امتى أخرج؟</button>' : ''}</div><div id="leave"></div>` +
     results.map((y, k) => k === sel ? '' : `<div class="rt alt" data-k="${k}"><span><b>${arab(mins(y.s.adj))} د</b> <span class="k">${y.r.via ? 'عن طريق ' + esc(y.r.via) : 'بديل'}</span></span><span class="k">${arab(y.s.dist/1000)} كم</span></div>`).join('');
   $('res').querySelectorAll('.rt.alt').forEach(d => d.onclick = () => showRoutes(+d.dataset.k));
   $('startNav').onclick = () => startNav(sel);
   $('gfollow').onclick = followGoogle;
+  if ($('leaveBtn')) $('leaveBtn').onclick = () => leaveTimes(x);
   $('resX').onclick = closeRoutes;
 }
 function closeRoutes(){                            // زي X في جوجل: يقفل الطرق ويرجّع الخريطة فاضية
@@ -1620,7 +1642,13 @@ function setupNavRoute(rt){
     for (let i = from; i < D.length; i++){ const d = hav(D[i], st); if (d < bd){ bd = d; best = i; } if (bd < 15 && d > bd + 60) break; }
     st.at = cum[best]; from = best;
   });
-  return {D, cum, steps, pois:(rt.s.pois || []).map(r => ({...r})), total:cum[cum.length-1], adj:rt.s.adj, osrm:rt.s.osrm, via:rt.r.via,
+  const T = rt.r.tt || {};
+  if (T.ins) steps.forEach(st => { let b = null, bd = 40; T.ins.forEach(g => { const d = hav(g, st); if (d < bd){ bd = d; b = g; } }); if (b) st.ar = b.m; });
+  let lf = 0; const lanes = (T.lanes || []).map(L => {    // الحارات: نقطة البداية على طريقنا
+    let best = lf, bd = 1e12; for (let i = lf; i < D.length; i++){ const d = hav(D[i], L); if (d < bd){ bd = d; best = i; } if (bd < 15 && d > bd + 60) break; }
+    if (bd > 60) return null; lf = best; return {at:cum[best], l:L.l};
+  }).filter(Boolean);
+  return {D, cum, steps, lanes, pois:(rt.s.pois || []).map(r => ({...r})), total:cum[cum.length-1], adj:rt.s.adj, osrm:rt.s.osrm, via:rt.r.via,
           last:0, off:0, spoken:{}, rerouting:0, lastRe:0, arrived:false, slowSince:0, lastAsk:0, coords:rt.r.coords, rt};
 }
 function drawNavLine(rt, done){                   // done = اللي اتمشى (نقطة في nav.D): رمادي زي جوجل، والباقي أزرق
@@ -1929,7 +1957,7 @@ function freeUpdate(p){
   $('nrem').textContent = fmtT((Date.now() - t0) / 1000);
   $('neta').textContent = arab(r.stops);
   $('nremkm').textContent = fmtD(r.dist);
-  autoGhost(r.dist); ghostTick(me, p.timestamp || Date.now()); poisAround(me); syncNear(me); jamWatch(p, spd); ttFreeTick(spd);
+  autoGhost(r.dist); ghostTick(me, p.timestamp || Date.now()); poisAround(me); syncNear(me); jamWatch(p, spd); ttFreeTick(spd); ttLimTick(me, spd);
   if (autoArrive(me, spd, r.dist)) return;
   mosqueTick(me, spd);
   const lead = minorLead(spd);
@@ -1943,7 +1971,7 @@ function freeUpdate(p){
   const kind = np ? (np.kind || 'radar') : '', over = np && kind === 'radar' && np.max && spd > np.max + 3;
   $('nspdc').classList.toggle('over', !!over);
   $('nrad').hidden = !np;
-  overlaySet(np ? POI_IC[kind] + ' ' + POI_AR[kind] + ' بعد ' + fmtD(dp) + (np.max ? ' · الحد ' + arab(np.max) : '') : (ghost && ghost.txt ? '🔁 ' + ghost.txt : arab(Math.round(spd)) + ' كم/س · سكّتي شغالة'),
+  overlaySet(np ? POI_IC[kind] + ' ' + POI_AR[kind] + ' بعد ' + fmtD(dp) + (np.max ? ' · الحد ' + arab(np.max) : '') : (ghost && ghost.txt ? '🔁 ' + ghost.txt : arab(Math.round(spd)) + ' كم/س' + (speedLimitNow(me) ? ' · الحد ' + arab(speedLimitNow(me)) : ' · سكّتي شغالة')),
              np ? (over ? 'danger' : 'warn') : 'info');
   if (np){
     $('nrad').textContent = POI_IC[kind] + ' ' + POI_AR[kind] + ' بعد ' + fmtD(dp) + (np.max ? ' · الحد ' + arab(np.max) : '');
@@ -1986,15 +2014,19 @@ function navUpdate(p){
   } else nav.slowSince = 0;
   if (rem > 200) slowAsk(spd, me);
   hudTick(me, spd, here);
-  ttTick();
+  ttTick(); if (!nav.lims || !nav.lims.length) ttLimTick(me, spd);
 }
+const LANE_AR = {STRAIGHT:'↑', SLIGHT_RIGHT:'↗', RIGHT:'→', SHARP_RIGHT:'↘', SLIGHT_LEFT:'↖', LEFT:'←', SHARP_LEFT:'↙', LEFT_U_TURN:'↶', RIGHT_U_TURN:'↷'};
 function navRender(speed, off){
   const n = nav, here = n.cum[n.last], rem = Math.max(0, n.total - here);
   let k = n.steps.findIndex(s => s.at > here + 8); if (k < 0) k = n.steps.length - 1;
   const st = n.steps[k], dNext = Math.max(0, st.at - here);
   $('narrow').textContent = off ? '⟲' : arrowOf(st);
   $('ndist').textContent = off ? '' : fmtD(dNext);
-  $('ntext').textContent = off ? 'جاري إعادة حساب الطريق...' : instrOf(st);
+  $('ntext').textContent = off ? 'جاري إعادة حساب الطريق...' : (st.ar || instrOf(st));
+  const ln = !off && n.lanes && n.lanes.find(L => L.at - here < 600 && L.at - here > -40);
+  $('nlanes').hidden = !ln;
+  if (ln) $('nlanes').innerHTML = ln.l.map(l => { const a = LANE_AR[l.f || l.d[0]] || '↑'; return l.f ? '<b>' + a + '</b>' : (LANE_AR[l.d[0]] || '↑'); }).join('');
   $('nspd').textContent = arab(Math.round(speed || 0));
   const nx = n.steps[k + 1];
   $('nnext').hidden = !!off || !nx || nx.type === 'arrive' || nx.at - st.at > 400;
@@ -2168,6 +2200,7 @@ let limMem = null, overSince = 0, overSaid = 0;
 function speedLimitNow(me, here){
   if (nav && !nav.free && nav.lims && here != null){ const x = nav.lims.find(l => here >= l.a && here < l.b); if (x) return x.max; }
   if (limMem && me && hav(limMem, me) < 3000 && Date.now() - limMem.t < 600000) return limMem.max;
+  if (ttLim && me && hav(ttLim, me) < 900 && Date.now() - ttLim.t < 240000) return ttLim.max;
   return 0;
 }
 function speedWarn(me, spd, here, radar){
@@ -2243,17 +2276,22 @@ async function ttFetch(url, init){
     return r.ok ? await r.json() : null;
   } catch(e){ ttErr = -1; ttStatus(); return null; } finally { clearTimeout(to); }
 }
-async function ttRoutes(a, b, pts){                // pts = الطريق الحالي ([lon,lat]) عشان نعرف وقته بالزحمة ونجيب بدائل أحسن منه
-  const k = tkey(); if (!k) return null;
+async function ttRoutes(a, b, pts, guide){         // pts = الطريق الحالي ([lon,lat]) عشان نعرف وقته بالزحمة ونجيب بدائل أحسن منه
+  const k = tkey(); if (!k) return null;          // guide (التخطيط بس): تعليمات اللفّات بالعربي + الحارات (لو TomTom رفض الحارات مرة بنبطّلها)
+  const lanes = guide && !load('ttnolanes', 0);
   const q = `key=${encodeURIComponent(k)}&traffic=true&travelMode=car&routeType=fastest&computeTravelTimeFor=all&sectionType=traffic&sectionType=speedLimit&routeRepresentation=polyline&maxAlternatives=2`
-    + (pts ? '&alternativeType=betterRoute&minDeviationTime=120&minDeviationDistance=500' : '');
+    + (pts ? '&alternativeType=betterRoute&minDeviationTime=120&minDeviationDistance=500' : '') + (guide ? '&instructionsType=text&language=ar' : '') + (lanes ? '&sectionType=lanes' : '');
   const url = `${TT}/routing/1/calculateRoute/${a.lat.toFixed(6)},${a.lon.toFixed(6)}:${b.lat.toFixed(6)},${b.lon.toFixed(6)}/json?${q}`;
   const j = await ttFetch(url, pts ? {method:'POST', headers:{'Content-Type':'application/json'},
     body:JSON.stringify({supportingPoints:pts.map(([lo, la]) => ({latitude:la, longitude:lo}))})} : null);
+  if (!j && lanes && ttErr === 400){ put('ttnolanes', 1); return ttRoutes(a, b, pts, guide); }
   if (!j || !j.routes) return null;
   return j.routes.map(x => {
     const P = x.legs.flatMap(l => l.points).map(p => ({lat:p.latitude, lon:p.longitude})), S = x.summary;
-    return {P, live:S.travelTimeInSeconds, free:S.noTrafficTravelTimeInSeconds || S.travelTimeInSeconds, delay:Math.max(0, S.trafficDelayInSeconds || 0), len:S.lengthInMeters,
+    const ins = ((x.guidance && x.guidance.instructions) || []).filter(g => g.message && g.point).map(g => ({lat:g.point.latitude, lon:g.point.longitude, m:g.message}));
+    const ln = (x.sections || []).filter(s => s.sectionType === 'LANES' && s.lanes && s.lanes.length && P[s.startPointIndex])
+      .map(s => ({lat:P[s.startPointIndex].lat, lon:P[s.startPointIndex].lon, l:s.lanes.map(l => ({d:l.directions || [], f:l.follow || ''}))}));
+    return {P, ins, lanes:ln, live:S.travelTimeInSeconds, free:S.noTrafficTravelTimeInSeconds || S.travelTimeInSeconds, delay:Math.max(0, S.trafficDelayInSeconds || 0), len:S.lengthInMeters,
       jams:(x.sections || []).filter(s => s.sectionType === 'TRAFFIC').map(s => ({i:s.startPointIndex, j:s.endPointIndex, delay:s.delayInSeconds || 0})),
       lims:(x.sections || []).filter(s => s.sectionType === 'SPEED_LIMIT' && s.maxSpeedLimitInKmh).map(s => ({i:s.startPointIndex, j:s.endPointIndex, max:Math.round(s.maxSpeedLimitInKmh)}))};
   });
@@ -2273,7 +2311,7 @@ async function ttMerge(routes, tt, a, b){
   routes.forEach((r, i) => {
     let best = null, bs = 0.8;
     Ts.forEach((T, k) => { const v = sim(Ds[i], T); if (v > bs){ bs = v; best = tt[k]; } });
-    if (best) r.tt = {live:best.live, delay:best.delay, free:best.free};
+    if (best) r.tt = {live:best.live, delay:best.delay, free:best.free, ins:best.ins && best.ins.length ? best.ins : undefined, lanes:best.lanes && best.lanes.length ? best.lanes : undefined};
   });
   return routes;
 }
@@ -2423,9 +2461,100 @@ if (NATIVE && NP.Bubble && NP.Bubble.roadWatch){
 }
 $('tkey').value = tkey();
 $('tkeySave').onclick = () => { try { localStorage.setItem('sekkati-tkey', $('tkey').value.trim()); } catch(e){} ttErr = 0; ttStatus(); try { roadSync(); } catch(e){}
+  $('flowBtn').hidden = $('nfind').hidden = !tkey();
   if (tkey()){ $('tkeyNote').textContent = '⏳ بجرّب المفتاح…'; ttRoutes({lat:30.0444, lon:31.2357}, {lat:30.0626, lon:31.2497}).then(r => { if (!r && !ttErr) ttErr = -1; ttStatus(); }); } };
-$('tkeyClear').onclick = () => { try { localStorage.removeItem('sekkati-tkey'); } catch(e){} $('tkey').value = ''; ttErr = 0; ttStatus(); };
+$('tkeyClear').onclick = () => { try { localStorage.removeItem('sekkati-tkey'); } catch(e){} $('tkey').value = ''; ttErr = 0; ttStatus(); $('flowBtn').hidden = $('nfind').hidden = true; flowSet(false); };
 ttStatus();
+
+/* v76: باقي خدمات TomTom (نفس المفتاح):
+   ١) الزحمة ملونة على خريطتنا (Traffic Flow tiles) بزرار 🚦، وبتتجدد كل ٣ دقايق.
+   ٢) حد السرعة من غير مسار: Reverse Geocode بـ returnSpeedLimit كل دقيقة أو كل ٧٠٠ م (لو ٥ مرات ورا بعض مفيش حد، بنبطّأ لكل ٥ دقايق).
+   ٣) "امتى أخرج؟": نفس الطريق المختار بـ departAt (دلوقتي، +٣٠د، +١س، +٢س).
+   ٤-٥) تعليمات اللفّات بالعربي والحارات: في ttRoutes (guide) وبتتربط بالطريق في setupNavRoute.
+   ٦) ⛽ بنزينة / جراج / صيدلية: قريب منك، أو على الطريق لو فيه طريق (searchAlongRoute). */
+let flowOn = load('ttflow', false), flowT = 0;
+function flowUrl(){ return `${TT}/traffic/map/4/tile/flow/${isDark() ? 'relative0-dark' : 'relative0'}/{z}/{x}/{y}.png?tileSize=256&key=${encodeURIComponent(tkey())}&t=${Math.floor(Date.now() / 180000)}`; }
+function flowLayer(){
+  try {
+    const want = flowOn && tkey();
+    if (!want){ if (map.getLayer('ttflow')) map.removeLayer('ttflow'); if (map.getSource('ttflow')) map.removeSource('ttflow'); return; }
+    if (!map.getSource('ttflow')) map.addSource('ttflow', {type:'raster', tiles:[flowUrl()], tileSize:256, maxzoom:18, attribution:'© TomTom'});
+    if (!map.getLayer('ttflow')) map.addLayer({id:'ttflow', type:'raster', source:'ttflow', paint:{'raster-opacity':0.85}}, map.getLayer('route-casing') ? 'route-casing' : undefined);
+  } catch(e){}
+}
+function flowSet(on){
+  flowOn = on; put('ttflow', on); $('flowBtn').classList.toggle('on', on); flowLayer();
+  clearInterval(flowT); if (on) flowT = setInterval(() => { try { const s = map.getSource('ttflow'); if (s && s.setTiles && !document.hidden) s.setTiles([flowUrl()]); } catch(e){} }, 180000);
+}
+$('flowBtn').hidden = !tkey(); $('flowBtn').onclick = () => flowSet(!flowOn);
+if (flowOn && tkey()) flowSet(true);
+
+let ttLim = null, ttLimAt = 0, ttLimFrom = null, ttLimMiss = 0;
+async function ttLimTick(me, spd){
+  if (!tkey() || spd < 15 || !me) return;
+  const gap = ttLimMiss >= 5 ? 300000 : 60000, now = Date.now();
+  if (now - ttLimAt < 20000 || (now - ttLimAt < gap && ttLimFrom && hav(ttLimFrom, me) < 700)) return;
+  ttLimAt = now; ttLimFrom = me;
+  const j = await ttFetch(`${TT}/search/2/reverseGeocode/${me.lat.toFixed(5)},${me.lon.toFixed(5)}.json?key=${encodeURIComponent(tkey())}&returnSpeedLimit=true&heading=${Math.round(heading || 0)}&radius=40`);
+  const a = j && j.addresses && j.addresses[0] && j.addresses[0].address, v = a && a.speedLimit, m = v && /([\d.]+)\s*(KPH|MPH)/i.exec(v);
+  if (!m){ ttLimMiss++; return; }
+  ttLimMiss = 0; const max = Math.round(+m[1] * (/MPH/i.test(m[2]) ? 1.609 : 1));
+  if (max >= 20 && max <= 140) ttLim = {lat:me.lat, lon:me.lon, max, t:now};
+}
+
+const tIso = d => d.toISOString().replace(/\.\d+Z$/, 'Z');
+async function leaveTimes(x){
+  const el = $('leave'); if (!el || !start || !dest) return;
+  el.textContent = '⏳ بشوف الزحمة على مواعيد مختلفة…';
+  const C = x.r.coords, st = Math.ceil(C.length / 150), pts = C.filter((_, i) => i % st === 0 || i === C.length - 1);
+  const k = encodeURIComponent(tkey()), body = JSON.stringify({supportingPoints:pts.map(([lo, la]) => ({latitude:la, longitude:lo}))});
+  const offs = [0, 30, 60, 120];
+  const res = await Promise.all(offs.map(async m => {
+    const when = m ? tIso(new Date(Date.now() + m * 60000)) : 'now';
+    const j = await ttFetch(`${TT}/routing/1/calculateRoute/${start.lat.toFixed(6)},${start.lon.toFixed(6)}:${dest.lat.toFixed(6)},${dest.lon.toFixed(6)}/json?key=${k}&traffic=true&travelMode=car&routeType=fastest&routeRepresentation=none&departAt=${when}`,
+      {method:'POST', headers:{'Content-Type':'application/json'}, body});
+    const S = j && j.routes && j.routes[0] && j.routes[0].summary; return S ? {m, sec:S.travelTimeInSeconds} : null;
+  }));
+  const ok = res.filter(Boolean); if (!ok.length){ el.textContent = 'TomTom مردش دلوقتي، جرّب كمان شوية.'; return; }
+  const best = ok.reduce((a, b) => b.sec < a.sec - 120 ? b : a);
+  const hm = d => d.toLocaleTimeString('ar-EG', {hour:'numeric', minute:'2-digit'});
+  el.innerHTML = ok.map(r => { const go = new Date(Date.now() + r.m * 60000), at = new Date(go.getTime() + r.sec * 1000);
+    const t = `${r.m ? 'الساعة ' + hm(go) : 'دلوقتي'}: ${arab(Math.round(r.sec / 60))} د، توصل ${hm(at)}`; return r === best ? `<b class="best">★ ${t}</b>` : t; }).join('<br>')
+    + `<br><small>${best.m ? 'الأحسن تخرج الساعة ' + hm(new Date(Date.now() + best.m * 60000)) + ' (توفّر ' + arab(Math.round((ok[0].sec - best.sec) / 60)) + ' د)' : 'الأحسن تخرج دلوقتي'}</small>`;
+}
+
+const FIND = [['⛽', 'بنزينة', 'petrol station'], ['🅿️', 'جراج', 'parking'], ['💊', 'صيدلية', 'pharmacy']];
+async function ttFind(f){                           // على الطريق لو فيه طريق (قيادة أو مختار)، وإلا قريب منك
+  const k = encodeURIComponent(tkey()), me = lastPos || start || (map.getCenter ? {lat:map.getCenter().lat, lon:map.getCenter().lng} : null); if (!me) return null;
+  let C = null;
+  if (nav && !nav.free && nav.D) C = nav.D.slice(nav.last).map(p => [p.lon, p.lat]);
+  else if (!navOn && results.length) C = results[selIdx].r.coords;
+  const toP = x => ({lat:x.position.lat, lon:x.position.lon, name:(x.poi && x.poi.name) || f[1], icon:f[0], tt:1,
+    sub:[x.address && (x.address.streetName || x.address.municipalitySubdivision), x.detourTime != null ? 'لفة زيادة ' + arab(Math.max(1, Math.round(x.detourTime / 60))) + ' د' : ''].filter(Boolean).join(' · ')});
+  if (C && C.length > 1){
+    const st = Math.ceil(C.length / 300), P = C.filter((_, i) => i % st === 0 || i === C.length - 1).map(([lo, la]) => ({lat:la, lon:lo}));
+    const j = await ttFetch(`${TT}/search/2/searchAlongRoute/${encodeURIComponent(f[2])}.json?key=${k}&maxDetourTime=600&limit=10&language=ar`,
+      {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({route:{points:P}})});
+    if (j && j.results && j.results.length) return j.results.map(toP);
+  }
+  const j = await ttFetch(`${TT}/search/2/categorySearch/${encodeURIComponent(f[2])}.json?key=${k}&lat=${me.lat.toFixed(5)}&lon=${me.lon.toFixed(5)}&radius=8000&limit=10&language=ar`);
+  return j && j.results ? j.results.map(toP).sort((a, b) => hav(me, a) - hav(me, b)) : null;
+}
+$('nfind').hidden = !tkey();
+$('nfind').onclick = () => {
+  $('findS').hidden = false; $('findR').innerHTML = '';
+  $('findK').innerHTML = FIND.map((f, i) => `<button class="sec" data-f="${i}">${f[0]} ${f[1]}</button>`).join('');
+  $('findK').querySelectorAll('button').forEach(b => b.onclick = async () => {
+    const f = FIND[+b.dataset.f]; $('findR').textContent = '⏳ بدور…';
+    const r = await ttFind(f); if (!r || !r.length){ $('findR').textContent = 'ما لقيتش ' + f[1] + ' قريبة.'; speak('ما لقيتش ' + f[1] + ' قريبة'); return; }
+    const me = lastPos || r[0];
+    $('findR').innerHTML = r.slice(0, 6).map((x, i) => `<div class="sri" data-i="${i}"><span>${x.icon} <b>${esc(x.name)}</b>${x.sub ? ' <small>' + esc(x.sub) + '</small>' : ''}</span><small>${arab(hav(me, x) / 1000)} كم</small></div>`).join('');
+    speak('أقرب ' + f[1] + ' ' + kmTxt(hav(me, r[0])));
+    $('findR').querySelectorAll('.sri').forEach(d => d.onclick = () => { const x = r[+d.dataset.i];
+      window.open(`https://www.google.com/maps/dir/?api=1&destination=${x.lat},${x.lon}&travelmode=driving`, '_blank'); $('findS').hidden = true; });
+  });
+};
+$('findX').onclick = () => { $('findS').hidden = true; };
 
 /* اقتراح طريق بديل: نقارن الباقي من الطريق الحالي ببدائل من مكانك */
 let altCand = null;
