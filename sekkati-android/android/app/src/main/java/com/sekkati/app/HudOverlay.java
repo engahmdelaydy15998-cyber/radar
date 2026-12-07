@@ -69,18 +69,21 @@ class HudOverlay {
             try { wm.updateViewLayout(strip, stripP); } catch (Exception ignored) { }
         }
         if (strip != null) {
-            strip.setVisibility(text == null || text.isEmpty() ? View.GONE : View.VISIBLE);
+            strip.setVisibility(!visible || text == null || text.isEmpty() ? View.GONE : View.VISIBLE);
             strip.setText(text);
             GradientDrawable g = (GradientDrawable) strip.getBackground();
-            g.setColor(over ? Color.parseColor("#E6D93025") : Color.parseColor(night ? "#A6202124" : "#B3FFFFFF"));
-            g.setStroke(dp(1), Color.parseColor(over ? "#FFFF8A80" : night ? "#665FD3A0" : "#330B7A6B"));
+            g.setColor(over ? Color.parseColor("#E6D93025") : Color.parseColor(night ? "#D91B2836" : "#E6FFFFFF"));
+            g.setStroke(dp(1), Color.parseColor(over ? "#FFFF8A80" : night ? "#998AB4F8" : "#661A73E8"));
             strip.setTextColor(over ? Color.WHITE : Color.parseColor(night ? "#E8EAED" : "#202124"));
         }
         if (showRadar && radar == null) {
             radar = new RadarView(ctx);
             radarP = params(0, 0, 0);
             radarLand = placeRadar();
-            Spot.draggable(ctx, "radar", radar, wm, radarP, null);
+            Spot.draggable(ctx, "radar", radar, wm, radarP, () -> {     // ضغطة = يكبر/يصغر (بيتحفظ)
+                big = !big; ctx.getSharedPreferences("overlay_pos", Context.MODE_PRIVATE).edit().putBoolean("radar_big", big).apply();
+                radar.requestLayout(); try { wm.updateViewLayout(radar, radarP); } catch (Exception ignored) { }
+            });
             try { wm.addView(radar, radarP); } catch (Exception e) { radar = null; }
         } else if (showRadar && radarLand != Spot.land(ctx)) {
             radarLand = placeRadar();
@@ -89,7 +92,10 @@ class HudOverlay {
             try { wm.removeView(radar); } catch (Exception ignored) { }
             radar = null;
         }
-        if (radar != null) { radar.items = items; radar.invalidate(); }
+        if (radar != null) {   // فاضي = مخفي (الدايرة الفاضية كانت بتاخد مكان على الفاضي)
+            radar.items = items; radar.invalidate();
+            radar.setVisibility(visible && items != null && items.length() > 0 ? View.VISIBLE : View.GONE);
+        }
     }
 
     /* Default spots, away from Google's buttons (they sit on the sides, mirrored in Arabic) and its bottom card:
@@ -106,12 +112,31 @@ class HudOverlay {
                 : Spot.apply(ctx, "radar", radarP, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL, 0, dp(108));
     }
 
+    /** v77: hidden (not removed) while Google Maps isn't on screen (BubblePlugin's foreground check). */
+    private boolean visible = true;
+    void setVisible(boolean v) {
+        visible = v;
+        if (strip != null) strip.setVisibility(v && strip.getText().length() > 0 ? View.VISIBLE : View.GONE);
+        if (radar != null) radar.setVisibility(v && radar.items != null && radar.items.length() > 0 ? View.VISIBLE : View.GONE);
+    }
+    boolean active() { return strip != null || radar != null; }
+
     void hide() {
         if (wm == null) return;
         if (strip != null) { try { wm.removeView(strip); } catch (Exception ignored) { } strip = null; }
         if (radar != null) { try { wm.removeView(radar); } catch (Exception ignored) { } radar = null; }
     }
 
+    private boolean big;
+    private static int kindColor(String e) {
+        if (e.contains("📷")) return Color.parseColor("#E6EA4335");      // رادار: أحمر
+        if (e.contains("🚦")) return Color.parseColor("#E6FBBC04");      // إشارة: أصفر
+        if (e.contains("〰")) return Color.parseColor("#E6FA7B17");      // مطب: برتقالي
+        if (e.contains("💳")) return Color.parseColor("#E61A73E8");      // كارتة: أزرق
+        if (e.contains("🚓")) return Color.parseColor("#E69334E6");      // لجنة: بنفسجي
+        if (e.contains("⛔") || e.contains("🚗")) return Color.parseColor("#E6D93025");
+        return Color.parseColor("#E634A853");
+    }
     private class RadarView extends View {
         JSONArray items = new JSONArray();
         private final Paint fill = new Paint(Paint.ANTI_ALIAS_FLAG), line = new Paint(Paint.ANTI_ALIAS_FLAG),
@@ -122,18 +147,20 @@ class HudOverlay {
             super(c);
             line.setStyle(Paint.Style.STROKE);
             ic.setTextAlign(Paint.Align.CENTER);
+            big = c.getSharedPreferences("overlay_pos", Context.MODE_PRIVATE).getBoolean("radar_big", false);
         }
 
         @Override
-        protected void onMeasure(int w, int h) { int s = dp(112); setMeasuredDimension(s, s); }
+        protected void onMeasure(int w, int h) { int s = dp(big ? 160 : 104); setMeasuredDimension(s, s); }
 
         @Override
         protected void onDraw(Canvas cv) {
             float s = getWidth(), cx = s / 2f, cy = s / 2f, R = s / 2f - dp(3);
-            fill.setColor(Color.parseColor(night ? "#73202124" : "#73FFFFFF"));
+            // ألوان ملاحة جوجل: كحلي بالليل وأبيض بالنهار، والحلقة أزرق جوجل
+            fill.setColor(Color.parseColor(night ? "#B31B2836" : "#B3FFFFFF"));
             cv.drawCircle(cx, cy, R, fill);
             line.setStrokeWidth(dp(1.5f));
-            line.setColor(Color.parseColor(night ? "#995FD3A0" : "#990B7A6B"));
+            line.setColor(Color.parseColor(night ? "#B38AB4F8" : "#B31A73E8"));
             cv.drawCircle(cx, cy, R, line);
             line.setStrokeWidth(dp(1));
             line.setColor(Color.parseColor(night ? "#4DE8EAED" : "#4D202124"));
@@ -150,7 +177,10 @@ class HudOverlay {
                 double d = Math.min(RANGE, o.optDouble("d", 0)), a = Math.toRadians(o.optDouble("a", 0));
                 float r = (float) (d / RANGE) * (R - dp(10));
                 float x = cx + (float) (Math.sin(a) * r), y = cy - (float) (Math.cos(a) * r);
-                cv.drawText(o.optString("ic", "•"), x, y + dp(6), ic);
+                String e = o.optString("ic", "•");
+                fill.setColor(kindColor(e));               // دايرة ملونة ورا كل أيقونة عشان تبان على أي خلفية
+                cv.drawCircle(x, y, dp(big ? 13 : 11), fill);
+                cv.drawText(e, x, y + dp(6), ic);
             }
         }
     }

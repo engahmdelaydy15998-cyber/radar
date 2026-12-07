@@ -476,6 +476,7 @@ public class BubblePlugin extends Plugin {
             pill.setTextColor("danger".equals(level) ? Color.WHITE : Color.parseColor("#1a1a1a"));
             ((GradientDrawable) head.getBackground()).setStroke(dp(3), Color.parseColor("danger".equals(level) ? "#FF5A6E" : alert ? "#F5C451" : night ? "#8AB4F8" : "#1A73E8"));
             setMuted(m);
+            root.setVisibility(fgShown ? View.VISIBLE : View.GONE); fgStart();
         });
         call.resolve();
     }
@@ -500,7 +501,70 @@ public class BubblePlugin extends Plugin {
         main.post(() -> {
             if (!on || !allowed()) { hud.hide(); return; }
             hud.show(text, over, items, nightArg != null ? nightArg : systemNight(), showRadar);
+            hud.setVisible(fgShown); fgStart();
         });
+        call.resolve();
+    }
+
+    /* v77: الفقاعة والشريط والرادار بيبانوا بس وجوجل مابس (أو سكّتي) قدامك. لما تصغّر جوجل (صورة في صورة) أو تفتح أي تطبيق تاني
+       بيستخبوا، ويرجعوا لما ترجع لجوجل. ده محتاج إذن "الوصول لبيانات الاستخدام" (بنعرف اسم التطبيق اللي قدام بس، مش بنقرا شاشته). */
+    private String fgPkg; private long fgFrom; private boolean fgRun, fgShown = true;
+    private boolean usageOk() {
+        try {
+            android.app.AppOpsManager ao = (android.app.AppOpsManager) app().getSystemService(Context.APP_OPS_SERVICE);
+            int m = Build.VERSION.SDK_INT >= 29
+                    ? ao.unsafeCheckOpNoThrow(android.app.AppOpsManager.OPSTR_GET_USAGE_STATS, android.os.Process.myUid(), app().getPackageName())
+                    : ao.checkOpNoThrow(android.app.AppOpsManager.OPSTR_GET_USAGE_STATS, android.os.Process.myUid(), app().getPackageName());
+            return m == android.app.AppOpsManager.MODE_ALLOWED;
+        } catch (Exception e) { return false; }
+    }
+    private boolean fgOnly() { return app().getSharedPreferences("overlay_pos", Context.MODE_PRIVATE).getBoolean("fg_only", true); }
+    private final Runnable fgTick = new Runnable() {
+        @Override public void run() {
+            if (root == null && !hud.active()) { fgRun = false; return; }
+            boolean show = true;
+            if (fgOnly() && usageOk()) {
+                try {
+                    android.app.usage.UsageStatsManager um = (android.app.usage.UsageStatsManager) app().getSystemService(Context.USAGE_STATS_SERVICE);
+                    long now = System.currentTimeMillis();
+                    android.app.usage.UsageEvents ev = um.queryEvents(fgFrom > 0 ? fgFrom : now - 600000, now);
+                    android.app.usage.UsageEvents.Event e = new android.app.usage.UsageEvents.Event();
+                    while (ev.hasNextEvent()) { ev.getNextEvent(e); if (e.getEventType() == android.app.usage.UsageEvents.Event.MOVE_TO_FOREGROUND) fgPkg = e.getPackageName(); }
+                    fgFrom = now;
+                } catch (Exception ignored) { }
+                show = fgPkg == null || fgPkg.startsWith("com.google.android.apps.maps") || fgPkg.equals(app().getPackageName());
+            }
+            if (show != fgShown) {
+                fgShown = show;
+                if (root != null) root.setVisibility(show ? View.VISIBLE : View.GONE);
+                hud.setVisible(show);
+            }
+            main.postDelayed(this, 1200);
+        }
+    };
+    private void fgStart() { if (!fgRun) { fgRun = true; main.postDelayed(fgTick, 600); } }
+
+    @PluginMethod
+    public void canUsage(PluginCall call) {
+        JSObject r = new JSObject(); r.put("value", usageOk()); r.put("on", fgOnly()); call.resolve(r);
+    }
+
+    @PluginMethod
+    public void requestUsage(PluginCall call) {
+        try {
+            Intent i = new Intent(Settings.ACTION_USAGE_ACCESS_SETTINGS);
+            if (Build.VERSION.SDK_INT >= 29) i.setData(Uri.parse("package:" + app().getPackageName()));
+            i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+            try { app().startActivity(i); } catch (Exception e) { i.setData(null); app().startActivity(i); }
+        } catch (Exception ignored) { }
+        call.resolve();
+    }
+
+    @PluginMethod
+    public void fgOnly(PluginCall call) {
+        boolean on = !Boolean.FALSE.equals(call.getBoolean("on", true));
+        app().getSharedPreferences("overlay_pos", Context.MODE_PRIVATE).edit().putBoolean("fg_only", on).apply();
+        if (!on) main.post(() -> { fgShown = true; if (root != null) root.setVisibility(View.VISIBLE); hud.setVisible(true); });
         call.resolve();
     }
 
@@ -531,7 +595,7 @@ public class BubblePlugin extends Plugin {
 
     private void applyTheme() {
         if (root == null) return;
-        ((GradientDrawable) head.getBackground()).setColor(Color.parseColor(night ? "#202124" : "#FFFFFF"));
+        ((GradientDrawable) head.getBackground()).setColor(Color.parseColor(night ? "#1B2836" : "#FFFFFF"));
         head.setTextColor(Color.parseColor(night ? "#5FD3A0" : "#0B7A6B"));
         ((GradientDrawable) menu.getBackground()).setColor(Color.parseColor(night ? "#F2202124" : "#F7FFFFFF"));
         for (TextView t : buttons) {

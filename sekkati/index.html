@@ -321,7 +321,8 @@ body.mapfull #mapBig,body.nav #mapBack{display:none}
     <div class="note" id="wakeNote" style="margin-bottom:8px"></div>
     </div>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="hudv" style="width:20px;height:20px"> 🪟 شريط شفاف فوق جوجل مابس باللي جاي قدامك</label>
-    <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="hudr" style="width:20px;height:20px"> 🎯 رادار صغير شفاف (الحاجات اللي حواليك على اتجاهك)</label>
+    <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="hudr" style="width:20px;height:20px"> 🎯 رادار صغير شفاف (الحاجات اللي حواليك على اتجاهك، اضغط عليه يكبر أو يصغر)</label>
+    <label id="fgRow" hidden style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="fgv" style="width:20px;height:20px"> 👁 تظهر بس وجوجل مابس قدامي (تستخبى لما تصغّره أو تفتح تطبيق تاني)</label>
     <div class="note" style="margin-bottom:8px">✋ الفقاعة والشريط والرادار الصغير: اسحب أي واحد بصباعك لمكان فاضي فوق جوجل، وسكّتي هيفتكر مكانه (للطولي والأفقي كل واحد لوحده).</div>
     <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:15px"><input type="checkbox" id="mosqv" style="width:20px;height:20px"> 🕌 قولّي على المساجد اللي قدامي وقت الصلاة</label>
     <div class="note" id="gemvNote" style="margin-bottom:8px"></div>
@@ -1528,6 +1529,18 @@ function voiceInfo(){
 }
 $('gemv').onchange = () => { gemVoice = $('gemv').checked; put('gemvoice', gemVoice); };
 $('hudv').checked = hudOn; $('hudv').onchange = () => { hudOn = $('hudv').checked; put('hud', hudOn); };
+function fgAsk(force){                              // v77: إذن "الوصول لبيانات الاستخدام" عشان نعرف جوجل مابس قدام ولا لأ
+  if (!NATIVE || !NP.Bubble || !NP.Bubble.canUsage) return;
+  NP.Bubble.canUsage().then(r => {
+    $('fgRow').hidden = false; $('fgv').checked = r.on && r.value;
+    if (r.on && !r.value && (force || !load('fgasked', false))){ put('fgasked', true);
+      if (confirm('عشان الفقاعة والرادار يستخبوا لما جوجل مابس مش قدامك، اسمح لسكّتي بـ"الوصول لبيانات الاستخدام" (بنعرف اسم التطبيق اللي قدامك بس). أفتح الإعدادات؟')) NP.Bubble.requestUsage(); }
+  }).catch(() => {});
+}
+if (NATIVE && NP.Bubble && NP.Bubble.canUsage){
+  fgAsk(false);
+  $('fgv').onchange = () => { const on = $('fgv').checked; NP.Bubble.fgOnly({on}).catch(() => {}); if (on) fgAsk(true); };
+}
 $('hudr').checked = hudRadar; $('hudr').onchange = () => { hudRadar = $('hudr').checked; put('hudradar', hudRadar); };
 $('onev').checked = oneVoice; $('onev').onchange = () => { oneVoice = $('onev').checked; put('onevoice', oneVoice); };
 $('vboost').value = String(vBoost); $('vboost').onchange = () => { vBoost = +$('vboost').value; put('vboost', vBoost); speak('ده الصوت الجديد'); };
