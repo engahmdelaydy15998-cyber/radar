@@ -802,7 +802,7 @@ function ensureLayers(){
     flowLayer();
     if (!map.getSource('routes')) map.addSource('routes', {type:'geojson', data:routeGeo});
     if (!map.getLayer('route-glow')) map.addLayer({id:'route-glow', type:'line', source:'routes', filter:['==', ['get', 'g'], 1], layout:{'line-cap':'round', 'line-join':'round'},   // v81: توهّج تحت خط الملاحة بالليل زي جوجل
-      paint:{'line-color':['get', 'c'], 'line-opacity':0.55, 'line-blur':['interpolate', ['linear'], ['zoom'], 12, 4, 17, 10], 'line-width':['interpolate', ['exponential', 1.5], ['zoom'], 11, 8, 16, 26, 19, 60]}});
+      paint:{'line-color':['get', 'c'], 'line-opacity':0.7, 'line-blur':['interpolate', ['linear'], ['zoom'], 12, 4, 17, 10], 'line-width':['interpolate', ['exponential', 1.5], ['zoom'], 11, 8, 16, 26, 19, 60]}});
     if (!map.getLayer('route-casing')) map.addLayer({id:'route-casing', type:'line', source:'routes', layout:{'line-cap':'round', 'line-join':'round'}, paint:{'line-color':['coalesce', ['get', 'cc'], cssVar('--route-casing')], 'line-width':['interpolate', ['exponential', 1.5], ['zoom'], 11, ['*', ['+', ['get', 'w'], 4], 0.45], 16, ['+', ['get', 'w'], 4], 19, ['*', ['+', ['get', 'w'], 4], 2.2]]}});
     if (!map.getLayer('route')) map.addLayer({id:'route', type:'line', source:'routes', layout:{'line-cap':'round', 'line-join':'round'}, paint:{'line-color':['get', 'c'], 'line-width':['interpolate', ['exponential', 1.5], ['zoom'], 11, ['*', ['get', 'w'], 0.45], 16, ['get', 'w'], 19, ['*', ['get', 'w'], 2.2]]}});
   } catch(e){}
@@ -1673,7 +1673,7 @@ function setupNavRoute(rt){
   return {D, cum, steps, lanes, pois:(rt.s.pois || []).map(r => ({...r})), total:cum[cum.length-1], adj:rt.s.adj, osrm:rt.s.osrm, via:rt.r.via,
           last:0, off:0, spoken:{}, rerouting:0, lastRe:0, arrived:false, slowSince:0, lastAsk:0, coords:rt.r.coords, rt};
 }
-const navBlue = () => isDark() ? '#6fb1ff' : '#1a73e8', navBlueC = () => isDark() ? '#0d2a66' : '#0b4fb3';   // أزرق جوجل الواضح (أفتح بالليل)
+const navBlue = () => isDark() ? '#6fb1ff' : '#1a73e8', navBlueC = () => isDark() ? '#2b5fc4' : '#0b4fb3';   // أزرق جوجل الواضح (أفتح بالليل)
 function drawNavLine(rt, done){                   // done = اللي اتمشى (نقطة في nav.D): رمادي زي جوجل، والباقي أزرق
   if (!nav || !done || !nav.D) return drawRoutes([{coords:rt.r.coords, c:navBlue(), cc:navBlueC(), w:11, g:isDark()}]);
   const P = nav.D.map(q => [q.lon, q.lat]), k = Math.min(done, P.length - 1);
