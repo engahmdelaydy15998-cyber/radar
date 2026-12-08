@@ -39,6 +39,11 @@ const PATH = Array.from({ length: 40 }, (_, i) => [29.9890 + i * 0.00045, 31.231
     await wait(i < PATH.length - 1 ? 250 : 0);
   }
   await idle(5000); await shot('3-drive-night');
+  // night drive with a route line (glow + bright blue ahead, faded grey behind), like Google at night
+  await page.evaluate((P) => { applyTheme('dark'); const done = P.map(p => [p[1], p[0]]), last = P[P.length - 1];
+    const ahead = Array.from({ length: 30 }, (_, i) => [last[1] - i * 0.00003 + (i > 18 ? (i - 18) * 0.0004 : 0), last[0] + i * 0.00045]);
+    drawRoutes([{ coords: done, c: '#5a6170', cc: '#2c323c', w: 9 }, { coords: ahead, c: navBlue(), cc: navBlueC(), w: 11, g: true }]); }, PATH);
+  await idle(4000); await shot('3b-route-night');
   await page.evaluate(() => applyTheme('light')); await idle(4000); await shot('4-drive-day');
 
   // a manual zoom-out: the camera stops following and the re-center button shows
