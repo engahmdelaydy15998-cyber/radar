@@ -1,0 +1,33 @@
+name: sekkati-image
+
+# Generates images with Gemini from the newest sekkati/ai-review/img/req-N.md and commits img/out-N-K.png.
+on:
+  push:
+    paths:
+      - "sekkati/ai-review/img/req-*.md"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sekkati-image
+  cancel-in-progress: false
+
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 tools/sekkati_image.py
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "Claude"; git config user.email "noreply@anthropic.com"
+          git add sekkati/ai-review/img/ || true
+          git diff --cached --quiet && exit 0
+          git commit -m "sekkati: generated images"
+          for i in 1 2 3; do git pull --rebase origin ${GITHUB_REF_NAME} && git push origin HEAD:${GITHUB_REF_NAME} && break; sleep 5; done
