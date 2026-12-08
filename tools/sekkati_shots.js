@@ -21,7 +21,7 @@ const PATH = Array.from({ length: 40 }, (_, i) => [29.9890 + i * 0.00045, 31.231
     navigator.geolocation.watchPosition = cb => { window.__cb = cb; return 7; };
     navigator.geolocation.getCurrentPosition = cb => cb({ timestamp: Date.now(), coords: { latitude: 29.989, longitude: 31.231, accuracy: 5 } });
     navigator.geolocation.clearWatch = () => {};
-    try { localStorage.setItem('spotsInit', 'true'); } catch (e) {}
+    try { localStorage.setItem('spotsInit', 'true'); localStorage.setItem('onboarded', 'true'); } catch (e) {}
   });
   const page = await ctx.newPage(); const errs = [];
   page.on('pageerror', e => errs.push(String(e)));
