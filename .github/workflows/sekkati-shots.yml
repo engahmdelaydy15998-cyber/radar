@@ -7,6 +7,7 @@ on:
     paths:
       - "sekkati/ai-review/shoot-*.txt"
       - "tools/sekkati_shots.js"
+      - "sekkati/ai-review/video-*.txt"
   workflow_dispatch:
 
 permissions:
@@ -32,6 +33,12 @@ jobs:
           fc-list | grep -i -c arab || sudo apt-get install -y fonts-noto-core fonts-noto-ui-core >/dev/null
       - name: Screenshots
         run: node tools/sekkati_shots.js
+      - name: Drive video
+        if: hashFiles('sekkati/ai-review/video-*.txt') != ''
+        run: |
+          node tools/sekkati_video.js
+          ffmpeg -y -loglevel error -i sekkati/ai-review/shots/drive.webm -vf "scale=390:-2" -c:v libx264 -pix_fmt yuv420p -movflags +faststart sekkati/ai-review/shots/drive.mp4
+          rm -f sekkati/ai-review/shots/drive.webm
       - name: Commit
         run: |
           git config user.name "Claude"; git config user.email "noreply@anthropic.com"
