@@ -839,7 +839,7 @@ function themeMap(){                               // لابلات عربي بس
 /* ألوان الخريطة زي جوجل مابس: نهاري فاتح وليلي (ألوان وضع جوجل الليلي)، شوارع واضحة وكلام عليه هالة.
    بنلوّن على حسب نوع الطبقة (source-layer بتاع OpenMapTiles) مش اسمها، فبيشتغل مع أي ستايل OSM فيكتور. */
 const PAL = {
-  day:  {bg:'#f5f3ef', park:'#cfe8c4', water:'#a8d2f2', bld:'#e7e4de', bld3:'#ebe8e2', minor:'#ffffff', minorC:'#d9d9d9', major:'#ffffff', majorC:'#c4c4c4', hw:'#fcd98a', hwC:'#e1b04f',
+  day:  {bg:'#eef0f3', park:'#c6e8c0', water:'#9ed4f5', bld:'#e2e4e8', bld3:'#e6e8ec', minor:'#ffffff', minorC:'#d3d6db', major:'#ffffff', majorC:'#bfc4ca', hw:'#ffd666', hwC:'#e0a526',
          rail:'#c6c6c6', txt:'#3c4043', halo:'#ffffff', road:'#5f6368', wtxt:'#3d78b5', poi:'#70757a', border:'#a99fc7'},
   night:{bg:'#1f2835', park:'#22363a', water:'#0f1b2d', bld:'#283243', bld3:'#2e394b', minor:'#485263', minorC:'#161d27', major:'#5d6a7e', majorC:'#161d27', hw:'#9c8558', hwC:'#3a3122',
          rail:'#3a4352', txt:'#dfe3ea', halo:'#18202b', road:'#aab3c0', wtxt:'#6f8db0', poi:'#d59563', border:'#62708c'}};
@@ -1673,7 +1673,7 @@ function setupNavRoute(rt){
   return {D, cum, steps, lanes, pois:(rt.s.pois || []).map(r => ({...r})), total:cum[cum.length-1], adj:rt.s.adj, osrm:rt.s.osrm, via:rt.r.via,
           last:0, off:0, spoken:{}, rerouting:0, lastRe:0, arrived:false, slowSince:0, lastAsk:0, coords:rt.r.coords, rt};
 }
-const navBlue = () => isDark() ? '#6fb1ff' : '#1a73e8', navBlueC = () => isDark() ? '#2b5fc4' : '#0b4fb3';   // أزرق جوجل الواضح (أفتح بالليل)
+const navBlue = () => isDark() ? '#6fb1ff' : '#1a73e8', navBlueC = () => isDark() ? '#2b5fc4' : '#1557b8';   // أزرق جوجل الواضح (أفتح بالليل)
 function drawNavLine(rt, done){                   // done = اللي اتمشى (نقطة في nav.D): رمادي زي جوجل، والباقي أزرق
   if (!nav || !done || !nav.D) return drawRoutes([{coords:rt.r.coords, c:navBlue(), cc:navBlueC(), w:11, g:isDark()}]);
   const P = nav.D.map(q => [q.lon, q.lat]), k = Math.min(done, P.length - 1);

@@ -44,6 +44,9 @@ const PATH = Array.from({ length: 40 }, (_, i) => [29.9890 + i * 0.00045, 31.231
     const ahead = Array.from({ length: 30 }, (_, i) => [last[1] - i * 0.00003 + (i > 18 ? (i - 18) * 0.0004 : 0), last[0] + i * 0.00045]);
     drawRoutes([{ coords: done, c: '#5a6170', cc: '#2c323c', w: 9 }, { coords: ahead, c: navBlue(), cc: navBlueC(), w: 11, g: true }]); }, PATH);
   await idle(4000); await shot('3b-route-night');
+  await page.evaluate(() => { driveTheme.on = false; applyTheme('light'); driveTheme.on = true; paintMap(); const f = routeGeo.features; drawRoutes([{ coords: f[0].geometry.coordinates, c: '#a0a4aa', cc: '#80868b', w: 9 }, { coords: f[1].geometry.coordinates, c: navBlue(), cc: navBlueC(), w: 11 }]); });
+  await idle(4000); await shot('3c-route-day');
+  await page.evaluate(() => applyTheme('dark'));
   await page.evaluate(() => applyTheme('light')); await idle(4000); await shot('4-drive-day');
 
   // a manual zoom-out: the camera stops following and the re-center button shows
