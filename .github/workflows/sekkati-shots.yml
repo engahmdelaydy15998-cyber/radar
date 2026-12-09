@@ -37,6 +37,7 @@ jobs:
         if: hashFiles('sekkati/ai-review/video-*.txt') != ''
         run: |
           node tools/sekkati_video.js
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           ffmpeg -y -loglevel error -i sekkati/ai-review/shots/drive.webm -vf "scale=390:-2" -c:v libx264 -pix_fmt yuv420p -movflags +faststart sekkati/ai-review/shots/drive.mp4
           rm -f sekkati/ai-review/shots/drive.webm
       - name: Commit
