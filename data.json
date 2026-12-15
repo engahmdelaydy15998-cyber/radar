@@ -1,7 +1,863 @@
 {
- "updated": "2026-12-14T13:57:50Z",
+ "updated": "2026-12-15T11:59:08Z",
  "demo": false,
  "items": [
+  {
+   "id": "gh-1497698664",
+   "cat": "arch",
+   "src": "GitHub",
+   "ts": "2026-12-15T11:41:12Z",
+   "t": "Zhenko-J/Ivaldi-Revit-Skill: Agent skill for Revit: build family shapes with true arcs, fillets and voids through any…",
+   "s": "0 نجمة، لغة Python",
+   "tags": [
+    "Add-in"
+   ],
+   "url": "https://github.com/Zhenko-J/Ivaldi-Revit-Skill",
+   "h": "سكيل آيغنت جديدة لتوليد أشكال Revit",
+   "x": "أدوات بايثون جديدة لتصميم أشكال Revit العضوية والـ families بدقة عالية.",
+   "tg": [
+    "Revit",
+    "Agent",
+    "BIM"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "rss-httpswwwdezeencom20261215weirdestgadgets2026review",
+   "cat": "arch",
+   "src": "Dezeen",
+   "ts": "2026-12-15T10:00:00Z",
+   "t": "The 10 weirdest and wildest gadgets of 2026",
+   "s": "A colour-sensing toaster, an AI toothbrush and a focus timer developed by an overstimulated design student feature in this roundup looking back at the year in…",
+   "tags": [
+    "AEC"
+   ],
+   "url": "https://www.dezeen.com/2026/12/15/weirdest-gadgets-2026-review/"
+  },
+  {
+   "id": "yt-kGjdoeadiss",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-12-15T09:40:11Z",
+   "t": "📈 More architects are using AI than ever before, but is the quality of design actually improving?",
+   "s": "In Episode 77 of Designing Forward, Carlos Bañon joins Hamid Hasanzade to discuss the gap between AI adoption and design quality, highlighting the im…",
+   "tags": [
+    "Parametric Architecture"
+   ],
+   "url": "https://www.youtube.com/shorts/kGjdoeadiss"
+  },
+  {
+   "id": "hn-50902382",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-15T08:37:12Z",
+   "t": "Beal's Conjecture Solved [pdf]",
+   "s": "82 نقطة، 64 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+   "url2": "https://news.ycombinator.com/item?id=50902382"
+  },
+  {
+   "id": "hn-50901955",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-15T07:26:51Z",
+   "t": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
+   "s": "15 نقطة، 6 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant",
+   "url2": "https://news.ycombinator.com/item?id=50901955"
+  },
+  {
+   "id": "gh-1497409915",
+   "cat": "agents",
+   "src": "GitHub",
+   "ts": "2026-12-15T07:17:07Z",
+   "t": "icodehq/opensky: Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runti…",
+   "s": "180 نجمة، لغة غير محددة",
+   "tags": [
+    "جديد كلياً"
+   ],
+   "url": "https://github.com/icodehq/opensky",
+   "h": "بديل مفتوح المصدر لـ OpenAI Computer-Use",
+   "x": "أداة local-first لتشغيل المهام الآلية عبر الأجهزة بحرية ومجاناً.",
+   "tg": [
+    "OpenSource",
+    "Agents"
+   ],
+   "tp": "oss"
+  },
+  {
+   "id": "yt-8_f1rlEDdZc",
+   "cat": "agents",
+   "src": "YouTube",
+   "ts": "2026-12-15T07:15:33Z",
+   "t": "DeepSeek V4.1 Flash is INSANE, OpenAI Skydive Solved Computer Use, Kling 4.5 & Grok 4.8! AI NEWS",
+   "s": "Try Kling 4.5 free on Higgsfield. You get two quick previews and a full HD video even on the free plan, plus up to 75% off today: https://higgsfield.…",
+   "tags": [
+    "WorldofAI"
+   ],
+   "url": "https://www.youtube.com/watch?v=8_f1rlEDdZc"
+  },
+  {
+   "id": "yt-I_DQY3v5Hfo",
+   "cat": "agents",
+   "src": "YouTube",
+   "ts": "2026-12-15T06:37:02Z",
+   "t": "What xQc Gets Right About AI",
+   "s": "Get 1,000 free credits from today’s sponsor, Firecrawl 👉 https://firecrawl.dev/ff The code FORWARDFUTURE is applied automatically when you sign up th…",
+   "tags": [
+    "Matthew Berman"
+   ],
+   "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo"
+  },
+  {
+   "id": "hn-50901512",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-15T06:10:31Z",
+   "t": "Oracle said it sold Microsoft's abandoned GPUs",
+   "s": "13 نقطة، 0 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+   "url2": "https://news.ycombinator.com/item?id=50901512"
+  },
+  {
+   "id": "gn-chungbukdevelopmentcorpmovestoadoptlhsaibimtechnology",
+   "cat": "arch",
+   "src": "Seoul Economic Daily",
+   "ts": "2026-12-15T04:45:24Z",
+   "t": "Chungbuk Development Corp. Moves to Adopt LH's AI BIM Technology",
+   "s": "",
+   "tags": [
+    "AI + AEC"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc0d0YTJBSXRIdmQtLWdRTmFobzhVV0xqSkExUUtMZXVGWmlPYk9NZmdoRTBhS2xvLXoxT3JlRG83Yll6cXdxenAySlVFU3JHRWNIdmtYaGRvZURkeVU2WEV0S0RGOU1Xc0MzMUhBbS0zUS1oR1V0WFVvNV9FdmI2M0hVTGdra1ZnLTlTWXpFcjRMZWEteWdnVw?oc=5",
+   "h": "توسع اعتماد تكنولوجيا الـ AI-BIM هندسياً",
+   "x": "شركة Chungbuk تتبنى تقنيات الـ BIM المدعومة بالذكاء الاصطناعي لتطوير مشاريع البناء.",
+   "tg": [
+    "BIM",
+    "AI"
+   ],
+   "tp": "arch"
+  },
+  {
+   "id": "gn-buildingtomorrowwithforesightroleoftechnologyandaiinconstruc",
+   "cat": "arch",
+   "src": "kpmg.com",
+   "ts": "2026-12-15T04:36:23Z",
+   "t": "Building tomorrow with foresight: Role of technology and AI in construction",
+   "s": "",
+   "tags": [
+    "AI + AEC"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM21Cel9sYi1QaUdXeE8xdjFPcXRUekpBWnYtOTJuMURCWTBrc1Q5SHFmSGxBTFNXTFpPM01GWU1wMzFBRnJjLTVKd2c0WHUwMERSLTItb0JqQVBPeHltS1FZQzdxZ2hTU3piWmFDOEs3a3Y0aTZXNnRjZ1FCMlRhU2pjVkhtWV80RnJJbkZ1dXZPd21QenZmb09lbVlFQXphei1LVkZLQUdjQVJySm5KWDYtTEk4U2xBdFpR?oc=5"
+  },
+  {
+   "id": "rss-warchdailycom1189829printedmatter15architecturebooksfrom2026",
+   "cat": "arch",
+   "src": "ArchDaily",
+   "ts": "2026-12-15T04:00:00Z",
+   "t": "Printed Matter: 15 Architecture Books from 2026",
+   "s": "Much of the 2026 architectural discourse occurred online, as artificial intelligence infiltrated architectural offices, ateliers, institutions, and schools fas…",
+   "tags": [
+    "AEC"
+   ],
+   "url": "https://www.archdaily.com/1189829/printed-matter-15-architecture-books-from-2026"
+  },
+  {
+   "id": "hn-50900524",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-15T03:22:07Z",
+   "t": "Volvo delivers 5,000th electric semi",
+   "s": "13 نقطة، 4 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://electrek.co/2025/06/29/volvo-delivers-5000th-electric-semi-with-little-fanfare-sending-a-big-message/",
+   "url2": "https://news.ycombinator.com/item?id=50900524"
+  },
+  {
+   "id": "gh-1497116370",
+   "cat": "agents",
+   "src": "GitHub",
+   "ts": "2026-12-15T01:30:06Z",
+   "t": "EschatiaLabs/localdive: The open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Li…",
+   "s": "108 نجمة، لغة Python",
+   "tags": [
+    "جديد كلياً"
+   ],
+   "url": "https://github.com/EschatiaLabs/localdive"
+  },
+  {
+   "id": "hn-50899739",
+   "cat": "agents",
+   "src": "Hacker News",
+   "ts": "2026-12-15T01:24:02Z",
+   "t": "Brazil's Nubank will provide an MCP server for AI agents",
+   "s": "65 نقطة، 29 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://nu-mcp.nubank.com.br/?lang=en",
+   "url2": "https://news.ycombinator.com/item?id=50899739"
+  },
+  {
+   "id": "hn-50899404",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-15T00:41:50Z",
+   "t": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "s": "681 نقطة، 305 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "url2": "https://news.ycombinator.com/item?id=50899404"
+  },
+  {
+   "id": "hn-50899332",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-15T00:34:16Z",
+   "t": "The internet is losing its mind over a blue 5-gallon pail",
+   "s": "15 نقطة، 4 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/",
+   "url2": "https://news.ycombinator.com/item?id=50899332"
+  },
+  {
+   "id": "yt-kqCv05HrLrU",
+   "cat": "co",
+   "src": "YouTube",
+   "ts": "2026-12-15T00:13:44Z",
+   "t": "Rachmaninoff – Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey",
+   "s": "You asked for the full performance from our GPT-6.3 Astra demo. Here it is! Jonah Kim and Christine McLeavey perform the Andante, the third movement…",
+   "tags": [
+    "OpenAI"
+   ],
+   "url": "https://www.youtube.com/watch?v=kqCv05HrLrU"
+  },
+  {
+   "id": "yt-SNiOGPa752Q",
+   "cat": "long",
+   "src": "YouTube",
+   "ts": "2026-12-15T00:08:48Z",
+   "t": "GPT-6.3 Astra is WAY Better Than I Expected!",
+   "s": "OpenAI released GPT-6.3 Astra and it's really good! (NOT Sponsored) Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsl…",
+   "tags": [
+    "Matt Wolfe"
+   ],
+   "url": "https://www.youtube.com/watch?v=SNiOGPa752Q"
+  },
+  {
+   "id": "hn-50899093",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-15T00:05:28Z",
+   "t": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+   "s": "114 نقطة، 91 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+   "url2": "https://news.ycombinator.com/item?id=50899093"
+  },
+  {
+   "id": "gh-1497050842",
+   "cat": "code",
+   "src": "GitHub",
+   "ts": "2026-12-15T00:03:35Z",
+   "t": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent f…",
+   "s": "1705 نجمة، لغة Python",
+   "tags": [
+    "مشروع جديد"
+   ],
+   "url": "https://github.com/walidboulanouar/freefall"
+  },
+  {
+   "id": "af-httpssimonwillisonnet2026Dec14refactoringtables",
+   "cat": "agents",
+   "src": "Simon Willison",
+   "ts": "2026-12-14T23:52:55Z",
+   "t": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+   "s": "",
+   "tags": [
+    "مدونة"
+   ],
+   "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/"
+  },
+  {
+   "id": "yt-jqRJYfaDUGs",
+   "cat": "co",
+   "src": "YouTube",
+   "ts": "2026-12-14T23:15:51Z",
+   "t": "How to Build a QA Testing Agent with LangSmith Managed Agents",
+   "s": "Ishaan Lal, Education Engineer at LangChain, built Quinn, a QA engineer agent, with Managed Agents in about ten minutes. His team's homemade Tetris g…",
+   "tags": [
+    "LangChain"
+   ],
+   "url": "https://www.youtube.com/watch?v=jqRJYfaDUGs"
+  },
+  {
+   "id": "hn-50898615",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-14T23:11:50Z",
+   "t": "Canadian bird declared extinct for first time in 100 years",
+   "s": "20 نقطة، 2 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.cbc.ca/news/science/eskimo-curlew-extinct-9.7460446",
+   "url2": "https://news.ycombinator.com/item?id=50898615"
+  },
+  {
+   "id": "af-httpssimonwillisonnet2026Dec14sarahdrasner",
+   "cat": "agents",
+   "src": "Simon Willison",
+   "ts": "2026-12-14T23:01:10Z",
+   "t": "Quoting Sarah Drasner",
+   "s": "",
+   "tags": [
+    "مدونة"
+   ],
+   "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
+  },
+  {
+   "id": "yt-HyCI00V-rDA",
+   "cat": "co",
+   "src": "YouTube",
+   "ts": "2026-12-14T22:52:47Z",
+   "t": "Steve Way + Danny Kurtzman React to Skydive in ChatGPT",
+   "s": "“If I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had. But I’m so grateful that…",
+   "tags": [
+    "OpenAI"
+   ],
+   "url": "https://www.youtube.com/watch?v=HyCI00V-rDA"
+  },
+  {
+   "id": "af-httpssimonwillisonnet2026Dec14sqliteutils",
+   "cat": "agents",
+   "src": "Simon Willison",
+   "ts": "2026-12-14T22:41:58Z",
+   "t": "sqlite-utils 4.4",
+   "s": "",
+   "tags": [
+    "مدونة"
+   ],
+   "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/"
+  },
+  {
+   "id": "yt-4Zr0Y6hK1TQ",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-12-14T22:25:48Z",
+   "t": "Is Claude Sabotaging Your Work?",
+   "s": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co…",
+   "tags": [
+    "Matthew Berman"
+   ],
+   "url": "https://www.youtube.com/shorts/4Zr0Y6hK1TQ"
+  },
+  {
+   "id": "gh-1496974666",
+   "cat": "agents",
+   "src": "GitHub",
+   "ts": "2026-12-14T22:23:08Z",
+   "t": "saadkamal/opensky: An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. C…",
+   "s": "352 نجمة، لغة JavaScript",
+   "tags": [
+    "جديد كلياً"
+   ],
+   "url": "https://github.com/saadkamal/opensky"
+  },
+  {
+   "id": "hn-50897446",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-14T21:31:50Z",
+   "t": "Cloudflare Announces $8.6B Agreement with Leading AI Company",
+   "s": "27 نقطة، 11 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+   "url2": "https://news.ycombinator.com/item?id=50897446"
+  },
+  {
+   "id": "hn-50897382",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-14T21:26:40Z",
+   "t": "Has Junhan Sun cracked JEPA?",
+   "s": "15 نقطة، 4 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://twitter.com/gocacheme/status/2132418091724533980",
+   "url2": "https://news.ycombinator.com/item?id=50897382"
+  },
+  {
+   "id": "yt-PG61RxSb-Sk",
+   "cat": "co",
+   "src": "YouTube",
+   "ts": "2026-12-14T21:03:59Z",
+   "t": "Behind the scenes of Dear Upstairs Neighbors",
+   "s": "Explore the creative process behind an animated film created by Pixar and DreamWorks alums, an Academy award-winner and AI researchers at Google Deep…",
+   "tags": [
+    "Google DeepMind"
+   ],
+   "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk"
+  },
+  {
+   "id": "hn-50896804",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-14T20:43:21Z",
+   "t": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+   "s": "357 نقطة، 107 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://github.com/ds-kimi/keytremor",
+   "url2": "https://news.ycombinator.com/item?id=50896804"
+  },
+  {
+   "id": "gn-hubeiscienceandtechnologymuseumusesspiralformandbiminwuhan",
+   "cat": "arch",
+   "src": "Mjengo Hub",
+   "ts": "2026-12-14T20:32:28Z",
+   "t": "Hubei Science and Technology Museum uses spiral form and BIM in Wuhan",
+   "s": "",
+   "tags": [
+    "AI + AEC"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOURzRnBqek1FT0FZcVhJRjBwVEt6bDJaNjluLXo2MXJXRzFmSUZOV1Q2c2g3WWlkRS1ZalowSUJJRUVKMnVhYTBQdEVwTjcxQkpjNHVucEVwem1qR0k5dWYyVU1tbjhxOVQzNDVHd2JtVUxkRkd4TEhDMm55R0dTWkR4STZVdXY1X05HUWZjdmEyYUR0WXpZVm9oS0VNNURTZFg0cHRBLUxyTm92Wi1Bd0l6WGQ?oc=5"
+  },
+  {
+   "id": "yt-S4__F57bbEg",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-12-14T20:31:28Z",
+   "t": "What Is an AI Token?",
+   "s": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co…",
+   "tags": [
+    "Matthew Berman"
+   ],
+   "url": "https://www.youtube.com/shorts/S4__F57bbEg"
+  },
+  {
+   "id": "hn-50896494",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-14T20:22:41Z",
+   "t": "\"The Witcher 4\" will receive full Ukrainian voice acting",
+   "s": "27 نقطة، 9 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://dev.ua/en/news/the-witcher-4-will-receive-full-ukrainian-voice-acting-the-first-time-among-aaa-games-from-a-foreign-studio-geralt-will-be-voiced-by-oleksandr-kobzar-and-lady-gaga-will-appear-in-the-game",
+   "url2": "https://news.ycombinator.com/item?id=50896494"
+  },
+  {
+   "id": "hn-50896194",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-14T20:04:48Z",
+   "t": "Ant Colony Simulation",
+   "s": "147 نقطة، 34 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://antcolonysimulation.com/",
+   "url2": "https://news.ycombinator.com/item?id=50896194"
+  },
+  {
+   "id": "yt-BalH_JG-ARY",
+   "cat": "long",
+   "src": "YouTube",
+   "ts": "2026-12-14T20:00:20Z",
+   "t": "Learn Reactjs #67 - Handle Login Loading State",
+   "s": "Handle Login Loading State Lessons & Assignments: https://elzero.org/courses/reactjs Text Course: https://elzero.org/text-courses/reactjs",
+   "tags": [
+    "Elzero Web School"
+   ],
+   "url": "https://www.youtube.com/watch?v=BalH_JG-ARY"
+  },
+  {
+   "id": "yt-PTuBIC_1tmc",
+   "cat": "co",
+   "src": "YouTube",
+   "ts": "2026-12-14T19:52:50Z",
+   "t": "Meet Skydive in ChatGPT",
+   "s": "You speak. Skydive does. Introducing Skydive in ChatGPT, a whole new way of using your computer. Just tell it what you want, by speaking or typing, a…",
+   "tags": [
+    "OpenAI"
+   ],
+   "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc"
+  },
+  {
+   "id": "yt-ViBiAM9XSzo",
+   "cat": "co",
+   "src": "YouTube",
+   "ts": "2026-12-14T19:36:56Z",
+   "t": "Ask LangSmith Engine: Investigate and Fix Your Agent in One Chat",
+   "s": "You can now chat with LangSmith Engine in LangSmith and in Slack. Kick off long-running investigations and turn findings into improvements from where…",
+   "tags": [
+    "LangChain"
+   ],
+   "url": "https://www.youtube.com/watch?v=ViBiAM9XSzo"
+  },
+  {
+   "id": "yt-suIHOhNhgao",
+   "cat": "co",
+   "src": "YouTube",
+   "ts": "2026-12-14T19:31:56Z",
+   "t": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
+   "s": "Sam Altman, Ari Weinstein, Ryan Hileman, Luke Miles, Hanson Wang, and Tomer introduce and demo Skydive.",
+   "tags": [
+    "OpenAI"
+   ],
+   "url": "https://www.youtube.com/watch?v=suIHOhNhgao"
+  },
+  {
+   "id": "hn-50895419",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-14T19:25:33Z",
+   "t": "Technical Review at Oxide",
+   "s": "398 نقطة، 123 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://rfd.shared.oxide.computer/rfd/0801",
+   "url2": "https://news.ycombinator.com/item?id=50895419"
+  },
+  {
+   "id": "hn-50895017",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-14T19:02:44Z",
+   "t": "Skydive",
+   "s": "1470 نقطة، 1245 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://openai.com/index/meet-skydive/",
+   "url2": "https://news.ycombinator.com/item?id=50895017"
+  },
+  {
+   "id": "gn-ikepthittingmyclaudecodelimitsoigavetheboringhalfoftheworkto",
+   "cat": "agents",
+   "src": "XDA",
+   "ts": "2026-12-14T19:00:21Z",
+   "t": "I kept hitting my Claude Code limit, so I gave the boring half of the work to a local model",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTVoSHNoRWQ2VGpBcjJIRmlSVWZ6ellaMEIxNTFPbXQzZC1ZZmZINEZBd1JCTnotVHZndVlWdnNmNHNJY0hUNVBlNUVkV3RvNFZ1SXZMS0h1QmRiTjFoc3pJSHBodG55QjM3TlNJZkc1ZUVEeGhpbjZQTXR6dkh0ZXpzSjF0U2JSSlp0RjAyV2wwZFJJT05ySnN4dURqZWFueFFkVDgwT3FYOVp2TDBpWU5kSVdRbXN3YkE?oc=5"
+  },
+  {
+   "id": "hn-50894740",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-14T18:45:56Z",
+   "t": "Simulating iOS and Android",
+   "s": "230 نقطة، 31 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://peachsim.com/why",
+   "url2": "https://news.ycombinator.com/item?id=50894740"
+  },
+  {
+   "id": "hn-50893962",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-14T18:00:33Z",
+   "t": "I cut GTA Online loading times by 70% (2021)",
+   "s": "364 نقطة، 156 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+   "url2": "https://news.ycombinator.com/item?id=50893962"
+  },
+  {
+   "id": "gn-deepseekscheapestaimodeljustbeatgpt62solandclaudeopus55onaco",
+   "cat": "agents",
+   "src": "The New Stack",
+   "ts": "2026-12-14T17:53:27Z",
+   "t": "DeepSeek’s cheapest AI model just beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6VFRWMTRnbGFfdjVZR3J6WU5MWkFVTnI3M05zcVphOTRzeFhRNlRiZUk3WHRUaDRWTU54c1Q5Wnp3ZDdfM2NxdzExaVVoQnJabzM3LXo1Y1FBNnRPemRyRjRRSQ?oc=5"
+  },
+  {
+   "id": "yt-kQf7sUyjQ_o",
+   "cat": "long",
+   "src": "YouTube",
+   "ts": "2026-12-14T17:44:23Z",
+   "t": "OpenAI just crashed Anthropic's trillion-dollar party...",
+   "s": "Every agent needs proper tools. Apify MCP gives yours thousands of them, ready to run. Use code FIRESHIPMCP for $25 in free credits: https://apify.it…",
+   "tags": [
+    "Fireship"
+   ],
+   "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o"
+  },
+  {
+   "id": "hn-50893482",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-14T17:30:05Z",
+   "t": "Microsoft disruption causes IndiGo flight cancellations impacting 51,000",
+   "s": "16 نقطة، 3 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.suramya.com/blog/2026/12/yet-another-microsoft-azure-disruption-causes-indigo-flight-cancellations-impacting-over-51000-passengers/",
+   "url2": "https://news.ycombinator.com/item?id=50893482"
+  },
+  {
+   "id": "gn-awsopensourcestokenomicsframeworktocontrolaiagentcosts",
+   "cat": "agents",
+   "src": "infoq.com",
+   "ts": "2026-12-14T17:26:40Z",
+   "t": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zMkFsV3hKY3gxdkYxbktOTXNGYm1nQWlWWklaYkpmbFA2eVZ2Y2YtTFdtUXBvWGFpb1R3MmJvSXl6TWJLNzRJbld1NnJOcVhqTG5td1gySElRSTBmSXBid1VCX2o0VFk?oc=5"
+  },
+  {
+   "id": "hn-50893397",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-14T17:25:06Z",
+   "t": "Show HN: Grad – open-source post-training stack for developers",
+   "s": "202 نقطة، 22 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://github.com/gradiated/grad",
+   "url2": "https://news.ycombinator.com/item?id=50893397"
+  },
+  {
+   "id": "hn-50893169",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-14T17:12:31Z",
+   "t": "Gemini Agent",
+   "s": "555 نقطة، 267 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://gemini.google/overview/agent/",
+   "url2": "https://news.ycombinator.com/item?id=50893169"
+  },
+  {
+   "id": "hn-50892425",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-14T16:33:46Z",
+   "t": "Why birth rates are falling",
+   "s": "42 نقطة، 217 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.publicnotice.co/p/birth-rates-trump-katie-miller",
+   "url2": "https://news.ycombinator.com/item?id=50892425"
+  },
+  {
+   "id": "hn-50892409",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-14T16:32:17Z",
+   "t": "Tell Congress: No ID Checks for Open Models",
+   "s": "497 نقطة، 106 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+   "url2": "https://news.ycombinator.com/item?id=50892409"
+  },
+  {
+   "id": "yt-Z7DGtitGhp4",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-12-14T16:04:39Z",
+   "t": "How Mozilla uses GPT‑6 Cyber to strengthen Firefox’s defenses",
+   "s": "Decades of security engineering meet OpenAI’s GPT‑6 Cyber. Mozilla Distinguished Engineer Brian Grinstead shares how his team is building on its exis…",
+   "tags": [
+    "OpenAI"
+   ],
+   "url": "https://www.youtube.com/shorts/Z7DGtitGhp4"
+  },
+  {
+   "id": "yt-dl9dNV0OlAs",
+   "cat": "co",
+   "src": "YouTube",
+   "ts": "2026-12-14T16:01:46Z",
+   "t": "LVMH and OpenAI | Bringing AI to every Maison",
+   "s": "How do you put AI in the hands of every employee while keeping human expertise at the heart of luxury? At Adopt AI in Paris, Franck Le Moal, Group IT…",
+   "tags": [
+    "OpenAI"
+   ],
+   "url": "https://www.youtube.com/watch?v=dl9dNV0OlAs"
+  },
+  {
+   "id": "hn-50891904",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-14T16:01:18Z",
+   "t": "LLM Memory Calculator",
+   "s": "127 نقطة، 20 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+   "url2": "https://news.ycombinator.com/item?id=50891904"
+  },
+  {
+   "id": "yt-sVEzsWaDf6k",
+   "cat": "long",
+   "src": "YouTube",
+   "ts": "2026-12-14T16:00:34Z",
+   "t": "Learn Reactjs #66 - Send Login Data With POST",
+   "s": "Send Login Data With POST Lessons & Assignments: https://elzero.org/courses/reactjs Text Course: https://elzero.org/text-courses/reactjs",
+   "tags": [
+    "Elzero Web School"
+   ],
+   "url": "https://www.youtube.com/watch?v=sVEzsWaDf6k"
+  },
+  {
+   "id": "yt-yoO4l_9WDzg",
+   "cat": "co",
+   "src": "YouTube",
+   "ts": "2026-12-14T16:00:08Z",
+   "t": "Real-time voice translation on Zoom, in your own voice",
+   "s": "Translate your voice in real time on a Zoom call, and keep your own voice and tone. In this tutorial, I speak English, and the other side of the call…",
+   "tags": [
+    "AssemblyAI"
+   ],
+   "url": "https://www.youtube.com/watch?v=yoO4l_9WDzg"
+  },
+  {
+   "id": "hn-50891739",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-14T15:50:47Z",
+   "t": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+   "s": "71 نقطة، 42 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://news.ycombinator.com/item?id=50891739",
+   "url2": ""
+  },
+  {
+   "id": "yt-X0dchaShHMQ",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-12-14T15:42:33Z",
+   "t": "How to Run Coding Agents Across a Whole Team",
+   "s": "I leaked an API key live on stream once. With Databricks Unity Gateway, your whole team runs their coding agents through one governed path, whether t…",
+   "tags": [
+    "Cole Medin"
+   ],
+   "url": "https://www.youtube.com/shorts/X0dchaShHMQ"
+  },
+  {
+   "id": "yt-3OWGetv_zGk",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-12-14T15:24:39Z",
+   "t": "This “Evil” AI App Just Raised $70M",
+   "s": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://future…",
+   "tags": [
+    "Matt Wolfe"
+   ],
+   "url": "https://www.youtube.com/shorts/3OWGetv_zGk"
+  },
+  {
+   "id": "hn-50891170",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-14T15:18:16Z",
+   "t": "Show HN: Pomar – Small, fast compiling, system programming language",
+   "s": "59 نقطة، 73 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://bbodi.github.io/pomarlang/",
+   "url2": "https://news.ycombinator.com/item?id=50891170"
+  },
+  {
+   "id": "hn-50890747",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-14T14:50:12Z",
+   "t": "Ask HN: How do you deal with AI anxiety?",
+   "s": "633 نقطة، 714 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://news.ycombinator.com/item?id=50890747",
+   "url2": ""
+  },
+  {
+   "id": "hn-50890206",
+   "cat": "agents",
+   "src": "Hacker News",
+   "ts": "2026-12-14T14:10:09Z",
+   "t": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+   "s": "46 نقطة، 1 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://github.com/gnawbit/tabretake",
+   "url2": "https://news.ycombinator.com/item?id=50890206"
+  },
+  {
+   "id": "hn-50890125",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-14T14:03:34Z",
+   "t": "Anthropic CEO Dario Amodei says he talks to his horse when making big decisions",
+   "s": "13 نقطة، 4 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/billionaire-ai-mogul-dario-amodei-says-he-talks-to-his-horse-when-making-big-decisions-you-can-just-ask-them-what-they-think-and-read-the-expression-on-their-face",
+   "url2": "https://news.ycombinator.com/item?id=50890125"
+  },
+  {
+   "id": "hn-50890044",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-14T13:59:18Z",
+   "t": "DeepSeek v4.1 Flash 1214 after an hour of use",
+   "s": "176 نقطة، 69 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+   "url2": "https://news.ycombinator.com/item?id=50890044"
+  },
   {
    "id": "yt-e-Vftd4R9Rs",
    "cat": "long",
@@ -20,6 +876,19 @@
     "WebDev"
    ],
    "tp": "courses"
+  },
+  {
+   "id": "hn-50889337",
+   "cat": "agents",
+   "src": "Hacker News",
+   "ts": "2026-12-14T13:06:50Z",
+   "t": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+   "s": "30 نقطة، 3 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://github.com/skillland-io/skill-validator",
+   "url2": "https://news.ycombinator.com/item?id=50889337"
   },
   {
    "id": "gn-5selfhostedaiagentsyoucanrunonfreetiers",
@@ -149,6 +1018,19 @@
    "url2": "https://news.ycombinator.com/item?id=50888820"
   },
   {
+   "id": "hn-50888817",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-14T12:19:29Z",
+   "t": "AI Doomer arguments are surprisingly unpersuasive",
+   "s": "13 نقطة، 6 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://blog.caseyhandmer.com/2026/12/13/ai-doomer-arguments-are-surprisingly-unpersuasive-given-that-persuasion-is-a-skill-that-can-be-learned/",
+   "url2": "https://news.ycombinator.com/item?id=50888817"
+  },
+  {
    "id": "hn-50888693",
    "cat": "agents",
    "src": "Hacker News",
@@ -168,6 +1050,18 @@
     "AI"
    ],
    "tp": "agents"
+  },
+  {
+   "id": "gh-1496227107",
+   "cat": "arch",
+   "src": "GitHub",
+   "ts": "2026-12-14T11:23:17Z",
+   "t": "andreev777/Crystal.UI: Crystal UI in XAML & WPF, for C#",
+   "s": "1 نجمة، لغة C#",
+   "tags": [
+    "Add-in"
+   ],
+   "url": "https://github.com/andreev777/Crystal.UI"
   },
   {
    "id": "yt-gLwz6-wDPt0",
@@ -226,6 +1120,18 @@
     "AI"
    ],
    "tp": "agents"
+  },
+  {
+   "id": "gn-dxcandlangchainadvanceagenticaiharnessesformissioncriticalit",
+   "cat": "agents",
+   "src": "Eastern Progress",
+   "ts": "2026-12-14T08:32:12Z",
+   "t": "DXC and LangChain Advance Agentic AI Harnesses for Mission-Critical IT Operations",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVFJMRGtHdy12TThIX2V1TDF0NldzR1M2ejZfQ004NUtFVzhIa2h1Q1VSUHZQdGNGVmhXUFRUR0FXX3B2akF3bFY2QkhFR1ZUVm1hcWRhV0huV05EZVV3ZmpFOEl5QWF1Q1lzWDc0cVZpbVF6bFEwb2JuRjI3amtVaDV4M1k5UUJnQUEycmVGYXVaZzJubWNZRXdZeTk2NVZ4NzU3MmRKalZUcGpmcFpjOGxabmliZlNSMVBicVZyOUJZWjlPLXAzcG5UVWJhRDA5eGxGU2liRlpOa1FxS2ZHbEF5RFc5S2VVeDBnRWM2XzVyTVAtN0E?oc=5"
   },
   {
    "id": "yt-pcAHBLaR3jY",
@@ -966,6 +1872,18 @@
    "ta": "توسيع نطاق الذكاء الاصطناعي التوليدي للمؤسسات بأمان: البنى الهجينة، وحوكمة الثقة، وتقوية واجهة برمجة التطبيقات + الفيديو"
   },
   {
+   "id": "gh-1494771949",
+   "cat": "agents",
+   "src": "GitHub",
+   "ts": "2026-12-13T07:54:08Z",
+   "t": "off-grid-ai/qwen4-phone: Turn the old Android phone in your drawer into your own private AI. Your coding agent set…",
+   "s": "49 نجمة، لغة C",
+   "tags": [
+    "جديد كلياً"
+   ],
+   "url": "https://github.com/off-grid-ai/qwen4-phone"
+  },
+  {
    "id": "yt-iNTfcbblf2Y",
    "cat": "agents",
    "src": "YouTube",
@@ -1021,6 +1939,18 @@
     "Security"
    ],
    "tp": "oss"
+  },
+  {
+   "id": "gn-chatgptvsclaudepricing500provs420api2026",
+   "cat": "agents",
+   "src": "shattered.io",
+   "ts": "2026-12-13T05:15:33Z",
+   "t": "ChatGPT vs Claude Pricing: $500 Pro vs $4/$20 API [2026]",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa3dHdllwYVNQTVVxUVlzLThOd2JESW5NNWJwTzhKaUhsMUZZM05oYUx1eHNINXR1alQtclBjQzNyeHlJYzlpa3JYRW91YU1rZlM0ekVpT2syTEljVkdTTGZKQm1sNTVfWE93ZUo4RkhVa2IzYXVmZjFKSVBOM1RvQndXVzZwQzVPa3c?oc=5"
   },
   {
    "id": "hn-50872798",
@@ -1607,6 +2537,18 @@
    "tp": "news"
   },
   {
+   "id": "gn-chatgptplusvsprowhatdoyougetwiththesepricysubscriptionplans",
+   "cat": "agents",
+   "src": "Engadget",
+   "ts": "2026-12-12T14:30:00Z",
+   "t": "ChatGPT Plus Vs Pro: What Do You Get With These Pricy Subscription Plans?",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT0hRS0dZUFNxbzNseDJaS2hqdkNaeFd3TV8wUXp1SDF5YUt5QlBCVUx3dTNqOF9EU0t6dXBMSTJVMjAzcmc5Y2Z5dXN1WXp1M3F2cjQ3bHc4Uks2V252T0lUemRmTnJlMm9PdENRREpIc29XNXNmYWJIMHMyUTh2dUhKaFhlY2ZDdGxOWEpXNA?oc=5"
+  },
+  {
    "id": "yt-c0Q4TW7bVcY",
    "cat": "reels",
    "src": "YouTube",
@@ -1685,6 +2627,42 @@
    "ta": "زليج: موقفنا من ريكس والمنطق الفائق"
   },
   {
+   "id": "gn-glmpricing2026apirates18codingplanfreemodels",
+   "cat": "agents",
+   "src": "Fello AI",
+   "ts": "2026-12-12T08:00:00Z",
+   "t": "GLM Pricing 2026: API Rates, $18 Coding Plan & Free Models",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rWFFmeW5aZ3drSDhVdHM5YkZIRkVTZmo3ZWZBS0tackhuWFMzeEN4MG4tMnhGa1B0eFJpNHhxN1BOS3Zhczhj?oc=5"
+  },
+  {
+   "id": "gn-deepseekvschatgpt2026comparisonverdict",
+   "cat": "agents",
+   "src": "Fello AI",
+   "ts": "2026-12-12T08:00:00Z",
+   "t": "DeepSeek vs ChatGPT: 2026 Comparison & Verdict",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUzlHdWMwbUUxMlJGU2NwWTd2eHEzdkJsM1ZHdjVhNnJCX053UUE2cFd4azJjUkFZZERLR1NrZW5OLTZRTFZnZWFLS1UzVHF4VHc?oc=5"
+  },
+  {
+   "id": "gn-claudecodeeffortlevelswhattheydowhichtouse",
+   "cat": "agents",
+   "src": "Fello AI",
+   "ts": "2026-12-12T08:00:00Z",
+   "t": "Claude Code Effort Levels: What They Do, Which to Use",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LQVJQNkxDc0xObFpNZG5SajlvbTBDRkwxdEtpTUpOT0F6WVZpTTJBX01ZdU0wbFR1R25RaXdEMng3Vmt6c0xOQVZiWXdoSmdRYlBNZW5sMk5KQQ?oc=5"
+  },
+  {
    "id": "hn-50863489",
    "cat": "arch",
    "src": "Hacker News",
@@ -1731,6 +2709,18 @@
    "url": "https://eprint.iacr.org/2026/3187",
    "url2": "https://news.ycombinator.com/item?id=50862852",
    "ta": "خوارزمية زمنية أسية لللوغاريتم المنفصل للمنحنى الإهليلجي"
+  },
+  {
+   "id": "gn-cursorvsclaudecode8vs20entryplans2026",
+   "cat": "agents",
+   "src": "shattered.io",
+   "ts": "2026-12-12T03:55:22Z",
+   "t": "Cursor vs Claude Code: $8 vs $20 Entry Plans [2026]",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1WXZCOEFPbWJld2JvclBQTjF3OGxkcC1qa002RklSUUF1WVc4ei1vSlI3S2swSVBYZXdhUGd1T2pUVmlHbWdNRW8wbFNIbGlDdXkyYzhuUUJaT0hI?oc=5"
   },
   {
    "id": "gh-1493468849",
@@ -3062,6 +4052,30 @@
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1MOGhtY1VqUno5c2htZEg3LW1qaU1IM2I2MlFNN1FsRDBiOW5DR0N2V013MXB1M2Nhbm04?oc=5"
   },
   {
+   "id": "gn-autodesknasdaqgsadskstockforecastanalystpredictions",
+   "cat": "arch",
+   "src": "Simply Wall St",
+   "ts": "2026-12-11T08:00:00Z",
+   "t": "Autodesk (NasdaqGS:ADSK) Stock Forecast & Analyst Predictions",
+   "s": "",
+   "tags": [
+    "AI + AEC"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0WGgtNGdPVk8tZmQ1a1hoUmUwWHRRVFBTM0ljV3czaEdWZzhBdDdHS2ZKWXRVWHVfTWdWc3p6RUsxWkFNUTYyTXZPbzJSRFhoZUVQdzNZeFJvbGFhVkxsR1U4TjdQeERTRHVEU2ZkTWNXWExNbmhV?oc=5"
+  },
+  {
+   "id": "gn-codexvscursorwhichtousenowthatcursorisgrokbuild",
+   "cat": "agents",
+   "src": "Fello AI",
+   "ts": "2026-12-11T08:00:00Z",
+   "t": "Codex vs Cursor: Which to Use Now That Cursor Is Grok Build",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SazZWeTdSRDVRWlU3dFFxV2pEcXFaSXBNSXF2dkdVa0o5TU1NcnJILTQ5VzAyV1M1M3d1OWIyXzhVbkRJZ3lFRGNnamU?oc=5"
+  },
+  {
    "id": "yt-6StKxZGYEDA",
    "cat": "agents",
    "src": "YouTube",
@@ -3115,6 +4129,18 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DVms4VERwLS1mVkpjb1Z6RHpZX1BIY3JMTDI1LXZNOTJ0SnRPOFBWOGZsV2d6bU5UX3RQaEJBbVBfRHJ6UE5adktUbHdOOUNPUTNTUUZUbFVsMUktaEJ6MFlnc0VMNFlicWdOSFE3dmgzLV9yc1E?oc=5",
    "ta": "شركة Rapidus اليابانية تطلق منصة الذكاء الاصطناعي التوأم الرقمية \"DREAM\"، لتسريع دعم التصميم لدفع الإنتاج الضخم إلى الأمام"
+  },
+  {
+   "id": "gh-1492224522",
+   "cat": "agents",
+   "src": "GitHub",
+   "ts": "2026-12-11T05:19:36Z",
+   "t": "Intelfy-Co/virality-skills: Agent skills for making games people click on, built on Intelfy's free game data API. Fir…",
+   "s": "500 نجمة، لغة Python",
+   "tags": [
+    "جديد كلياً"
+   ],
+   "url": "https://github.com/Intelfy-Co/virality-skills"
   },
   {
    "id": "gh-1492220007",
@@ -3427,6 +4453,18 @@
    "url": "https://architosh.com/2026/12/autodesk-makes-essentials-version-of-forma-better-for-small-firms/",
    "ta": "تعمل شركة Autodesk على جعل إصدار Essentials من Forma أفضل للشركات الصغيرة",
    "sa": "تعمل Autodesk على تعزيز فوائد عملاء AutoCAD LT وRevit LT وRevit LT Suite من خلال توفير الإصدار الأساسي من Autodesk Forma Data Management."
+  },
+  {
+   "id": "gh-1491741400",
+   "cat": "arch",
+   "src": "GitHub",
+   "ts": "2026-12-10T19:14:19Z",
+   "t": "limberthquispe91-max/rhino-3d-config: Customize Rhino 3D toolbars, aliases, and templates every new model.",
+   "s": "197 نجمة، لغة HTML",
+   "tags": [
+    "أداة مفتوحة المصدر"
+   ],
+   "url": "https://github.com/limberthquispe91-max/rhino-3d-config"
   },
   {
    "id": "hn-50842713",
@@ -3899,6 +4937,18 @@
    "ta": "قياس مستوى LLMs المحلي الصغير لتصنيف النصوص باستخدام Scikit-Ollama"
   },
   {
+   "id": "gn-autodeskexpandsaccesstoformadatamanagementessentials",
+   "cat": "arch",
+   "src": "Autodesk News",
+   "ts": "2026-12-10T15:05:52Z",
+   "t": "Autodesk expands access to Forma Data Management Essentials",
+   "s": "",
+   "tags": [
+    "AI + AEC"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNemtoNlMyODZia3NVNm5fR08xU2dLYjFGN0xYRFAtdV96MF9BS0JHY1FXNEVqeXhpa2JfWDB4RDgxUzltZEVsenF1S0sydmtTNHQ5UV9fWWR1U3FneTc0SXNTclQwWlpQWW83dGluMEF4VWwxOHQ5d3dEbmdzQU9Sc05YRHVBLVFwdkh3bkY4Tm9ZcHgyTGxqMTNQXzBlYzlwTEhQV1c5QTE0WlpCY25r?oc=5"
+  },
+  {
    "id": "hn-50839045",
    "cat": "arch",
    "src": "Hacker News",
@@ -4251,6 +5301,18 @@
    "sa": "❤️ تحقق من Lambda هنا وقم بالتسجيل في GPU Cloud الخاصة بهم: https://lambda.com/papers 📝 الورقة متاحة هنا: https://zhoujingyu.com/nedo/ حاول..."
   },
   {
+   "id": "gh-1491071071",
+   "cat": "agents",
+   "src": "GitHub",
+   "ts": "2026-12-10T09:19:36Z",
+   "t": "montimazumder14-del/coregold-usdt-vcc-mckinsey-12t-ai-economy-34b-ai-coding-tools-finops-guide: 麦肯锡全球研究院最新报告显示，AI 经济蕴含 12 万亿美元潜在价值，2026 年企业向 AI 编程工具投入约 340 亿美元且 AI 原生公司占据 96% 份额——深度拆解研发…",
+   "s": "61 نجمة، لغة غير محددة",
+   "tags": [
+    "جديد كلياً"
+   ],
+   "url": "https://github.com/montimazumder14-del/coregold-usdt-vcc-mckinsey-12t-ai-economy-34b-ai-coding-tools-finops-guide"
+  },
+  {
    "id": "hn-50835309",
    "cat": "code",
    "src": "Hacker News",
@@ -4304,1282 +5366,6 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaVJ5RVNMWkNUSWpaTnVEWi1ZZDNQVlQ5SkhpSGhwdWgxbVlSa2lSOVdOTDdDNUw4WXdEcnhndDA4Q2ZhYTlTbDR2dXRTNFJPNmdJajRkejl5UVFLVkt1R3BtNldSdFJJNHpJUWNNWkphUUxKYTlOa3hwOVVJSGswSWRvcFVHZHN6LVBkM2J1UFNmc2w1eTlTalQ1TnpEYjd4cDg2UlZ3?oc=5",
    "ta": "Nokia RAN Digital Twin: 3 شركات تصمم شبكة 5G حية"
-  },
-  {
-   "id": "gn-openclawollamasetuprunlocalaimodelsonavps",
-   "cat": "agents",
-   "src": "Hostinger",
-   "ts": "2026-12-10T08:00:00Z",
-   "t": "OpenClaw Ollama setup: Run local AI models on a VPS",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjdUw5UzlxQVJyVkFjMjdaRnA4eWxsWk1aSGZGcjVBWi1WWng0RVd3OWthRXdwSmRFa25vOFMzUXVCVkFhVjRieWRKX2J1SWh1MHV5TWJ6dFVDSl9OMWFCeGY1dFdfdw?oc=5",
-   "ta": "إعداد OpenClaw Ollama: تشغيل نماذج الذكاء الاصطناعي المحلية على VPS"
-  },
-  {
-   "id": "gn-whatisstrataailocalaiappmacsetupvsollama",
-   "cat": "agents",
-   "src": "Fello AI",
-   "ts": "2026-12-10T08:00:00Z",
-   "t": "What Is Strata AI? Local AI App, Mac Setup, vs Ollama",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBseHlEYlZxWE9uYjl1Q0tlbjlmU0RuTnpsaU0xV2MtMm9IY1dzdnAwYzJWbWxud3Zzd1FUdzdfRl9ValpB?oc=5",
-   "ta": "ما هو ستراتا الذكاء الاصطناعي؟ تطبيق الذكاء الاصطناعي المحلي، إعداد Mac، مقابل Ollama"
-  },
-  {
-   "id": "gn-claudecoworkvsclaudecodedifferencesandwhichtouse",
-   "cat": "agents",
-   "src": "Fello AI",
-   "ts": "2026-12-10T08:00:00Z",
-   "t": "Claude Cowork vs Claude Code: Differences and Which to Use",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1odnJITUE5Q1ZhMUlmV0R3X2RRUzVzV3Vma3YwR1dBWXNJWmRjRWdvUS16cEdTZmFLNFM1bE9YT0pybGM2M3pmZUVuMWNjTmFORHA0VEw3enlQbzN5SVE?oc=5",
-   "ta": "كلود كوورك ضد كلود كود: الاختلافات وأيهما يجب استخدامه"
-  },
-  {
-   "id": "gn-chaosacquiresswedensfinchtopushaiintoearlybuildingdesign",
-   "cat": "arch",
-   "src": "Dealroom",
-   "ts": "2026-12-10T07:42:18Z",
-   "t": "Chaos acquires Sweden's Finch to push AI into early building design",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUZ6QWE1blZpQkd6Ymh3TC1ON1Jkb1lhY3pTSmlaa09KUzd6WkpGc3RSbUtCUUpTRF9kdW1fQWgtSDVod1dLdE9uYUdPMml2TVpweFVEXzJaQUdSNzhMTW16akpfMllIandZVmNHeDRMZjY1aUY3THktcWtVSUNuMGl6WXJneHdzb3AxeFdZMUNlbjE0eTBCZ2lwMGphWjNBNlZN?oc=5",
-   "h": "Chaos تستحوذ على Finch لتعزيز التصميم المعماري",
-   "x": "استحواذ استراتيجي يدمج الـ AI في مراحل التصميم المبكر، مما يغير قواعد اللعبة في الـ BIM.",
-   "tg": [
-    "Chaos",
-    "Finch",
-    "Design"
-   ],
-   "tp": "arch",
-   "ta": "تستحوذ شركة Chaos على شركة Finch السويدية لدفع الذكاء الاصطناعي إلى التصميم المبكر للمباني"
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Dec10claudemodel4",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-12-10T07:35:15Z",
-   "t": "Quoting Claude Model 4",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-   "h": "قراءة في قدرات Claude Model 4",
-   "x": "تحليل تقني لأداء النموذج الجديد وكيفية الاستفادة منه في أتمتة المهام المعقدة.",
-   "tg": [
-    "Claude",
-    "LLM"
-   ],
-   "tp": "agents",
-   "ta": "نقلا عن كلود نموذج 4"
-  },
-  {
-   "id": "gn-buildinginformationmodelingbimextractionsoftware",
-   "cat": "arch",
-   "src": "openPR.com",
-   "ts": "2026-12-10T07:17:38Z",
-   "t": "Building Information Modeling (BIM) Extraction Software",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNlpUbW1FMXNSSTNSenhuWnFZNk9aRzItSUlrTUtmeHlHUERFV01Gemt1aW83N1JiLTdpUlU4UnpuaUgtYXpqWVdyMFRJVFMtNW5ySnlYS3FYeVBCZVpsM3REM0thaFc1dDNiNmtzOFlYelMzUEhERHJkNm4wTlJyNWl5TnZGTUgwTFFibzF6eFVjdWc?oc=5",
-   "h": "تطور برمجيات استخراج بيانات الـ BIM",
-   "x": "أدوات جديدة ترفع كفاءة استخراج البيانات من نماذج الـ BIM لدعم اتخاذ القرار.",
-   "tg": [
-    "BIM",
-    "Data"
-   ],
-   "tp": "arch",
-   "ta": "برامج استخراج نمذجة معلومات البناء (BIM)."
-  },
-  {
-   "id": "gh-1490915852",
-   "cat": "arch",
-   "src": "GitHub",
-   "ts": "2026-12-10T06:47:23Z",
-   "t": "BrevityCoach/BrevityTools: Brevity Tools per Autodesk® Revit® – Suite gratuita di applicazioni per l'automazione, la…",
-   "s": "1 نجمة، لغة غير محددة",
-   "tags": [
-    "Add-in"
-   ],
-   "url": "https://github.com/BrevityCoach/BrevityTools",
-   "h": "BrevityTools: إضافة مجانية لأتمتة Revit",
-   "x": "مجموعة أدوات مفتوحة المصدر لزيادة إنتاجيتك داخل Revit عبر أتمتة المهام المتكررة.",
-   "tg": [
-    "Revit",
-    "Automation"
-   ],
-   "tp": "addins",
-   "ta": "BrevityCoach/BrevityTools: أدوات Brevity لـ Autodesk® Revit® - مجموعة مجانية من التطبيقات للأتمتة،..."
-  },
-  {
-   "id": "hn-50834275",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-10T06:20:01Z",
-   "t": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
-   "s": "15 نقطة، 0 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://github.com/apple-aiml-research/ml-simplefold",
-   "url2": "https://news.ycombinator.com/item?id=50834275",
-   "h": "Simplefold2: طفرة في نمذجة الجزيئات الحيوية",
-   "x": "استخدام الـ Transformers في محاكاة الهياكل الحيوية، تقنية قد تتقاطع مستقبلاً مع التصميم التوليدي.",
-   "tg": [
-    "Transformers",
-    "Modeling"
-   ],
-   "tp": "arch",
-   "ta": "Simplefold2: الطي الجزيئي الحيوي الفعال مع المحولات"
-  },
-  {
-   "id": "rss-httpswwwdezeencom20261210sansaifont",
-   "cat": "arch",
-   "src": "Dezeen",
-   "ts": "2026-12-10T06:00:00Z",
-   "t": "Sans AI font designed to read as \"complete nonsense\" for machine learning",
-   "s": "Type design studio Public Letters, in collaboration with the Royal Melbourne Institute of Technology, has developed Sans AI, a font that was purposely designed…",
-   "tags": [
-    "AEC"
-   ],
-   "url": "https://www.dezeen.com/2026/12/10/sans-ai-font/",
-   "h": "خط Sans AI: تحدي جديد لخوارزميات الـ Machine Learning",
-   "x": "تصميم خط يربك الـ AI، مما يفتح نقاشاً حول حدود الـ Machine Learning في قراءة النصوص.",
-   "tg": [
-    "AI",
-    "Design"
-   ],
-   "tp": "news",
-   "ta": "تم تصميم خط Sans AI ليُقرأ على أنه \"هراء كامل\" للتعلم الآلي",
-   "sa": "قام استوديو تصميم الكتابة Public Letters، بالتعاون مع معهد ملبورن الملكي للتكنولوجيا، بتطوير Sans AI، وهو خط تم تصميمه عمدًا..."
-  },
-  {
-   "id": "gn-siliconlabsandantmicroenablevirtualhardwaretoacceleratesoftw",
-   "cat": "agents",
-   "src": "TradingView",
-   "ts": "2026-12-10T05:01:00Z",
-   "t": "Silicon Labs and Antmicro Enable Virtual Hardware to Accelerate Software Development, Network Testing, and AI Agent Workflows",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNcTFNM3hrM3MwSnNrZEdZQlNtMXJsOEhJT3EyWmVSNW8tYk9NZUdkTnJ5ZVpqYm56a19DeDRzVVY1RVZkTGJ3TkVCTXoxcDdmcFZmVXdCcjlhV2ZBZmdKUU5xd1R3TWM4TE9Ya3R1c0oydGhyR0pZMmJPTmEzLXlHYml4RzFSNVlwU2p5LXRmUHlSdFYtWHdfUHlJdmUxNGFmUGNfOUljR0ZoU3BIcUs1cElwNFV6bEVWNDB6Q2RxQ2lsR0J0cEttNHdhaE9fWlBjb3BaNFk3UkJpOFRoZHZwQmRPTjFLeHJLVV9va1RteER3aDJrX2oza1BYWjN6XzVhdG1PRzY1ckpkVzlPY0t5MGt3?oc=5",
-   "h": "هاردوير افتراضي لتسريع سير عمل الـ AI Agents",
-   "x": "بيئة تطوير افتراضية جديدة تسرع من اختبار وتطوير الـ AI Agents في بيئات معقدة.",
-   "tg": [
-    "VirtualHardware",
-    "Agents"
-   ],
-   "tp": "agents",
-   "ta": "تعمل Silicon Labs وAntmicro على تمكين الأجهزة الافتراضية من تسريع تطوير البرامج واختبار الشبكات وسير عمل وكيل الذكاء الاصطناعي"
-  },
-  {
-   "id": "gn-digitaltwinresearchsurgesinconstructionreviewof741studiesfin",
-   "cat": "arch",
-   "src": "Bioengineer.org",
-   "ts": "2026-12-10T05:00:26Z",
-   "t": "Digital Twin Research Surges in Construction, Review of 741 Studies Finds",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWlkRjFCR0pKNFpkZE9yZGJQZnNlS0xoM084cnViQU1iWktrclhlWC0yZFQyV285dTAxb1FudUt4ZnllbC16LXpDeTNoZXNHZEhlQ0dBbG1KSG9KZW9jMm5tb1lXcEtxWEJ0SlBvYUNLRGZFSklOaE5oUWVxU2pUbmFRXzY5MjEyajY5VTJGNTdWWXhqTnpVYV9LLWZTZw?oc=5",
-   "h": "طفرة في أبحاث الـ Digital Twin في التشييد",
-   "x": "مراجعة شاملة تؤكد تحول الـ Digital Twin من مفهوم نظري إلى واقع ملموس في إدارة المشاريع.",
-   "tg": [
-    "DigitalTwin",
-    "Construction"
-   ],
-   "tp": "arch",
-   "ta": "تزايد أبحاث التوأم الرقمي في مجال البناء، مراجعة لـ 741 دراسة"
-  },
-  {
-   "id": "hn-50833479",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-10T04:24:35Z",
-   "t": "A bill to provide for federal oversight of frontier AI [pdf]",
-   "s": "328 نقطة، 218 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-   "url2": "https://news.ycombinator.com/item?id=50833479",
-   "ta": "مشروع قانون لتوفير الرقابة الفيدرالية على الذكاء الاصطناعي الحدودي [pdf]"
-  },
-  {
-   "id": "yt-wxKtyHbCT1w",
-   "cat": "agents",
-   "src": "YouTube",
-   "ts": "2026-12-10T04:09:24Z",
-   "t": "Why Claude's Creators Deleted their Agent Instructions",
-   "s": "Try Grok Bot here: https://x.ai/bot?utm_source=youtube&utm_medium=integration&utm_campaign=grok-bot&utm_content=matthew-berman This video is sponsore…",
-   "tags": [
-    "Matthew Berman"
-   ],
-   "url": "https://www.youtube.com/watch?v=wxKtyHbCT1w",
-   "ta": "لماذا قام منشئو Claude بحذف تعليمات الوكيل الخاصة بهم",
-   "sa": "جرب Grok Bot هنا: https://x.ai/bot?utm_source=youtube&utm_medium=integration&utm_campaign=grok-bot&utm_content=matthew-berman هذا الفيديو برعاية…"
-  },
-  {
-   "id": "hn-50833351",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-10T04:06:18Z",
-   "t": "American Bar Association Stripped of Ability to Accredit Law Schools",
-   "s": "24 نقطة، 12 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.wsj.com/us-news/education/american-bar-association-stripped-of-ability-to-accredit-law-schools-7b13da4f",
-   "url2": "https://news.ycombinator.com/item?id=50833351",
-   "ta": "تجريد نقابة المحامين الأمريكية من قدرتها على اعتماد كليات الحقوق"
-  },
-  {
-   "id": "hn-50833292",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-10T03:56:34Z",
-   "t": "Neuralink Receives FDA Approval to Launch First Brain Implant Study",
-   "s": "27 نقطة، 5 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/",
-   "url2": "https://news.ycombinator.com/item?id=50833292",
-   "ta": "حصلت شركة Neuralink على موافقة إدارة الغذاء والدواء الأمريكية (FDA) لإطلاق أول دراسة لزراعة الدماغ"
-  },
-  {
-   "id": "gn-awsjustreleasedafreelocalversionofawsaiagentsbuiltithereshow",
-   "cat": "agents",
-   "src": "HackerNoon",
-   "ts": "2026-12-10T03:06:03Z",
-   "t": "AWS Just Released a Free Local Version of AWS: AI Agents Built It - Here's How to Use It",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT1FpVldtZmo0WEZwRkZ2VWQ2YW1BX3hWTWsxSGszeDNnOXdPb3NXQ01yY1ZVOUo0dU44RU5Eb1VDeUVNNDZzOUwza1Q1RUlhWHZtdlljZHhva3B5Z3ljdGZEdXMyM2ppZ2RQUlBjNmZpazgzQ2J5YjZjOWFqakhCSVVNMld6bXhZckpvQWxIZGZiYmYzVTQxOEMzSDBMeHdHbWliTEZySXlhRWs?oc=5",
-   "ta": "أصدرت AWS للتو إصدارًا محليًا مجانيًا من AWS: قام وكلاء الذكاء الاصطناعي بتصميمه - إليك كيفية استخدامه"
-  },
-  {
-   "id": "gn-twosubscriptionoffersonarchicadproducts",
-   "cat": "arch",
-   "src": "Architecture & Design",
-   "ts": "2026-12-10T03:05:52Z",
-   "t": "Two subscription offers on Archicad products",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVWs4TzYxTGJ6LVJwR1hzUnljMjI4YVBxbk9mckswVUxWV1pwb1hWMktaeHk1NWhxRjVISmVhSVlNUHR4RnNSRDB1MFpiMTRsdVB6WmE1aURzYkFsS0xFSlNDb0tsZnZJdGtoX0Z0VFZHNjV4ZGlNT2o2a0RzN1AtN3luSGtlVWg0V1h2ZjdhRVAwZGVTR2NuZlBvaEhWM0FKQm5Zc0JQZm9CSk1UTGRSRjZHa1FGMVBJY3Vz?oc=5",
-   "ta": "عرضين للاشتراك في منتجات أرشيكاد"
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Dec10donate",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-12-10T01:39:20Z",
-   "t": "PSF Fundraiser campaign for 2026",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Dec/10/donate/",
-   "ta": "حملة PSF لجمع التبرعات لعام 2026"
-  },
-  {
-   "id": "yt-pswPMk4qqr4",
-   "cat": "long",
-   "src": "YouTube",
-   "ts": "2026-12-10T01:00:06Z",
-   "t": "Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)",
-   "s": "Anthropic plants fake keys to catch its own AI agents, and it's one of the easiest security wins you can add to your coding agent right now. Your gua…",
-   "tags": [
-    "Cole Medin"
-   ],
-   "url": "https://www.youtube.com/watch?v=pswPMk4qqr4",
-   "ta": "الأنثروبيك شاركت للتو دفاعًا عبقريًا ضد العملاء المارقين (قم بإعداد هذا الآن)",
-   "sa": "تزرع Anthropic مفاتيح مزيفة للقبض على عملاء الذكاء الاصطناعي الخاصين بها، وهي واحدة من أسهل المكاسب الأمنية التي يمكنك إضافتها إلى وكيل البرمجة الخاص بك الآن. غايتك…"
-  },
-  {
-   "id": "hn-50831660",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-10T00:43:23Z",
-   "t": "The x86-64 levels do not match the hardware",
-   "s": "118 نقطة، 75 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
-   "url2": "https://news.ycombinator.com/item?id=50831660",
-   "ta": "مستويات x86-64 لا تتطابق مع الأجهزة"
-  },
-  {
-   "id": "hn-50831582",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-10T00:34:37Z",
-   "t": "Oil Wells Hidden in Plain Sight in L.A",
-   "s": "113 نقطة، 52 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://lamag.com/technology/hidden-oil-wells/",
-   "url2": "https://news.ycombinator.com/item?id=50831582",
-   "ta": "آبار النفط مخبأة على مرأى من الجميع في لوس أنجلوس"
-  },
-  {
-   "id": "hn-50831549",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-10T00:31:06Z",
-   "t": "Texas lost half of its $10M Bitcoin investment",
-   "s": "25 نقطة، 5 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.texastribune.org/2026/12/09/texas-bitcoin-fund-loss-hacking-artificial-intelligence/",
-   "url2": "https://news.ycombinator.com/item?id=50831549",
-   "ta": "خسرت تكساس نصف استثماراتها في البيتكوين البالغة 10 ملايين دولار"
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Dec9runninglocalllms",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-12-09T23:56:27Z",
-   "t": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-   "ta": "تشغيل LLMs المحلية مثل Qwen داخل Datasette لتحليل البيانات وإنشاء تطبيقات مخصصة (Advent Day 9)"
-  },
-  {
-   "id": "gn-powerdesignresolves2000bimclashesbeforeinstallationattampasp",
-   "cat": "arch",
-   "src": "Wisevoter",
-   "ts": "2026-12-09T23:50:00Z",
-   "t": "Power Design Resolves 2,000 BIM Clashes Before Installation at Tampa's Pendry Tower",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcW5FR1Y1UW5QTVRKYmliaFFPcHpVTkxhN1pxbFR5T1dBdXZpTm55clFnMVljNXg3dkFOYXhMZHN4d0VqLUxTb24yNWU2UXJrQUZrT3NOQ0tya1dEcHkyT2swYkFfcDViMXFJUHBQcmQwSFFkWWRWeldLWGYzV3lscUpmbTIydGprT2VIN0RuYWswVTZjMWl4azcxOGNrZw?oc=5",
-   "ta": "يعمل تصميم الطاقة على حل 2000 مشكلة من اشتباكات BIM قبل التثبيت في برج Pendry في تامبا"
-  },
-  {
-   "id": "gh-1490554910",
-   "cat": "code",
-   "src": "GitHub",
-   "ts": "2026-12-09T23:12:19Z",
-   "t": "fiendpelicanmarch/OllamaDesktop: Windows desktop interface for Ollama with local LLM chat, model management, conversation…",
-   "s": "592 نجمة، لغة غير محددة",
-   "tags": [
-    "مشروع جديد"
-   ],
-   "url": "https://github.com/fiendpelicanmarch/OllamaDesktop",
-   "ta": "fiendpelicanmarch/OllamaDesktop: واجهة سطح مكتب Windows لـ Ollama مع دردشة LLM المحلية وإدارة النماذج والمحادثة..."
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Dec9datasettellamaservermac",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-12-09T22:58:54Z",
-   "t": "datasette-llama-server-mac 1.1.1a0",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-   "ta": "قاعدة بيانات اللاما خادم ماك 1.1.1a0"
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Dec9datasettellamaserver",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-12-09T22:49:53Z",
-   "t": "datasette-llama-server 0.1a0",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-   "ta": "خادم مجموعة البيانات اللاما 0.1a0"
-  },
-  {
-   "id": "hn-50830140",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-09T22:38:06Z",
-   "t": "Google AI Ultra plan in eligible coding agents",
-   "s": "84 نقطة، 94 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "url2": "https://news.ycombinator.com/item?id=50830140",
-   "ta": "خطة Google AI Ultra في وكلاء الترميز المؤهلين"
-  },
-  {
-   "id": "yt-UiZvk0CbId4",
-   "cat": "long",
-   "src": "YouTube",
-   "ts": "2026-12-09T22:22:11Z",
-   "t": "Anthropic's mathematician is hiding his work from OpenAI...",
-   "s": "Paper gives your coding agent a design canvas built on real HTML and CSS. Try it: https://paper.design/?utm_source=youtube&utm_medium=sponsor&utm_cam…",
-   "tags": [
-    "Fireship"
-   ],
-   "url": "https://www.youtube.com/watch?v=UiZvk0CbId4",
-   "ta": "عالم الرياضيات الأنثروبي يخفي عمله عن OpenAI...",
-   "sa": "يمنح الورق وكيل الترميز الخاص بك لوحة تصميم مبنية على HTML وCSS حقيقيين. جربه: https://paper.design/?utm_source=youtube&utm_medium=sponsor&utm_cam…"
-  },
-  {
-   "id": "gh-1490508481",
-   "cat": "agents",
-   "src": "GitHub",
-   "ts": "2026-12-09T22:12:08Z",
-   "t": "warpdotdev/open-factory-spec: Open Factory Spec is an open, declarative specification for building software factories.",
-   "s": "667 نجمة، لغة غير محددة",
-   "tags": [
-    "جديد كلياً"
-   ],
-   "url": "https://github.com/warpdotdev/open-factory-spec",
-   "ta": "warpdotdev/open-factory-spec: Open Factory Spec هي مواصفات تعريفية مفتوحة لبناء مصانع البرمجيات."
-  },
-  {
-   "id": "gn-autodeskatbarclaystechconferenceaipushandgrowthplan",
-   "cat": "arch",
-   "src": "Investing.com",
-   "ts": "2026-12-09T22:11:01Z",
-   "t": "Autodesk at Barclays tech conference: ai push and growth plan",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZWJJWHU3eXZEeTg4VFpVSERONjlGeThhQ0ZXM1pGYzY0SWJWamRuOVFtMDRqZk9qN3pmX0dYZGtOYVNlZktHbHlUNzZjaWRBV3dkbWdIOHBOYmJ2ZUJxbXM4dGF2UWcyYlNfWGRZQVNZdUJ1MkRteUtZRkQ2NnVBZkFYY0s5R0c2bWd5eVZvXzlyWkFfRE1YTTgzUkh3TzRsclJSeVZWVWhIbEZ3OEhUd1YxVEFaczA?oc=5",
-   "ta": "أوتوديسك في مؤتمر باركليز للتكنولوجيا: خطة دفع الذكاء الاصطناعي والنمو"
-  },
-  {
-   "id": "gn-autodeskatbarclaystechconferenceaipushandgrowthplanbyinvesti",
-   "cat": "arch",
-   "src": "Investing.com UK",
-   "ts": "2026-12-09T22:06:00Z",
-   "t": "Autodesk at Barclays tech conference: ai push and growth plan By Investing.com",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaS1ISnA0NkZIbVVhZzhXX25tcVMxTFhmZElaX2Q2MVhPQzlnbk9hNlRUdE1BQTNRQTFLd1dWbmlvcHkwbGc0YnZvdWo0ZXI4LUZ1TFNuNnZTRnNEM2NtRk1SMzloWjNVdjhDRlo5eGhJV0tEZm14RWI1MG5SUXp4RUJfVEFMQmY3R1J2M0VUeFNwSDlHb2NoblJSTHVVWFVKUUJfSGc4S0JfazIzYXRrZHlSSGoxRXhibHlOZWd3?oc=5",
-   "ta": "أوتوديسك في مؤتمر باركليز للتكنولوجيا: خطة دفع الذكاء الاصطناعي والنمو بواسطة Investing.com"
-  },
-  {
-   "id": "hn-50829626",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-09T22:02:28Z",
-   "t": "The Last Boring Slide",
-   "s": "88 نقطة، 85 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
-   "url2": "https://news.ycombinator.com/item?id=50829626",
-   "ta": "الشريحة المملة الأخيرة"
-  },
-  {
-   "id": "hn-50829443",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-09T21:50:25Z",
-   "t": "Anthropic announces Explore, a Claude artifacts app store",
-   "s": "139 نقطة، 87 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://claude.com/resources/articles/explore-artifacts",
-   "url2": "https://news.ycombinator.com/item?id=50829443",
-   "ta": "تعلن Anthropic عن Explore، وهو متجر تطبيقات Claude artifacts"
-  },
-  {
-   "id": "yt-8Goad9DKtM0",
-   "cat": "co",
-   "src": "YouTube",
-   "ts": "2026-12-09T21:33:10Z",
-   "t": "Build decision workflows with Decisions API",
-   "s": "OpenAI’s Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding. See how to set a con…",
-   "tags": [
-    "OpenAI"
-   ],
-   "url": "https://www.youtube.com/watch?v=8Goad9DKtM0",
-   "ta": "إنشاء مسارات عمل القرار باستخدام واجهة برمجة التطبيقات (Decisions API).",
-   "sa": "توضح إيزابيل والاس من OpenAI كيفية استخدام Decisions API لتوجيه تذكرة الدعم للفوترة أو دعم المنتج أو الإعداد. شاهد كيفية ضبط…"
-  },
-  {
-   "id": "hn-50829203",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-09T21:32:49Z",
-   "t": "US Congress Hid an Encryption Fight Inside the Defense Bill",
-   "s": "13 نقطة، 1 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://reclaimthenet.org/ndaa-encryption-threat",
-   "url2": "https://news.ycombinator.com/item?id=50829203",
-   "ta": "أخفى الكونجرس الأمريكي معركة التشفير داخل مشروع قانون الدفاع"
-  },
-  {
-   "id": "hn-50828826",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-09T21:04:49Z",
-   "t": "13 Quantum Computers with 1450 Qubits Could Crack a Bitcoin Key in 21 Seconds",
-   "s": "84 نقطة، 2 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
-   "url2": "https://news.ycombinator.com/item?id=50828826"
-  },
-  {
-   "id": "yt--wBg-FJt6VM",
-   "cat": "co",
-   "src": "YouTube",
-   "ts": "2026-12-09T21:04:03Z",
-   "t": "What If Adding a Teammate Was As Easy As Writing a Job Description?",
-   "s": "The Crew is a set of four agents that live in a team's Slack, built with LangSmith Managed Agents. Scout, the marketing agent, posts a weekly competi…",
-   "tags": [
-    "LangChain"
-   ],
-   "url": "https://www.youtube.com/watch?v=-wBg-FJt6VM",
-   "ta": "ماذا لو كانت إضافة زميل في الفريق أمرًا سهلاً مثل كتابة الوصف الوظيفي؟",
-   "sa": "The Crew عبارة عن مجموعة مكونة من أربعة عملاء يعيشون في منطقة Slack الخاصة بالفريق، وقد تم إنشاؤها باستخدام وكلاء LangSmith Managed Agents. سكاوت، وكيل التسويق، ينشر مسابقة أسبوعية…"
-  },
-  {
-   "id": "hn-50828791",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-09T21:02:22Z",
-   "t": "How much water and electricity does AI use?",
-   "s": "239 نقطة، 258 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-   "url2": "https://news.ycombinator.com/item?id=50828791",
-   "ta": "ما هي كمية الماء والكهرباء التي يستخدمها الذكاء الاصطناعي؟"
-  },
-  {
-   "id": "gn-powerdesignresolves2000bimclashesatpendrytampa",
-   "cat": "arch",
-   "src": "Construction Owners",
-   "ts": "2026-12-09T20:51:57Z",
-   "t": "Power Design Resolves 2,000 BIM Clashes at Pendry Tampa",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMHZRaEI3emxuT243SkVMTTZ4QktLRDRZTWZDeGR5dnZMMWJ2UmljdDdzMk1Wb3JIVzZNU1VkdXVhZ1MxRGRqbVVZQkw4Q0Q4aWFGZGRDc1pKaW5OQmhDWTlNTE5RdjU0MHd5T2QydWlzM0lNUEdyWUNFYXEzNC1MeGpBTWExRkZfQkxYc1ZucS1fSS1haGVlcFNuWk5BXzdlTUE1emM4TXNfX2p3ZzMyVlB3TQ?oc=5",
-   "ta": "تصميم الطاقة يحل 2000 اشتباك BIM في Pendry Tampa"
-  },
-  {
-   "id": "gn-quantinuumoutlinesbidirectionalaiandquantumarchitecturelinki",
-   "cat": "arch",
-   "src": "Quantum Computing Report",
-   "ts": "2026-12-09T20:30:01Z",
-   "t": "Quantinuum Outlines Bidirectional AI and Quantum Architecture Linking LLM Algorithm Discovery and GenQAI Circuit Synthesis",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRzFvZFRhQmJkNExOd0JTMm9mMnpObzZkeUpPT3F6NHB6SFhhdVJaVHpfRHpVYVJKSlNGenZmN1A5cklrZ29kZ1NqVFN1cW14ZmtSMG03eXVyTEdfX3c1Y0VnVlpDSGZwTEdqNnV4ZWFrT3Z3LVpJU3RXdW96dFY2LUs2VGhoQlhyczNlZ3dhVjFJTnhOZnNVX1BMbWtWT201dndWemozRGdXMmF3bDFERGRVTDlxM29GY1c1Q2k5aUY0ZFNqdjA1bnJpMlFQWlVRMkhHUG4ySGg5R0dWMzljcmNPYTl5YWJ5M2ExNVRZc9IB9AFBVV95cUxQMm1ESmgxV054dUd0dXIzVkdKeXE0eWhCVW4wTkM1Rlgyd2lBQWl2eTlZN3daSmluRGFzdDdRMXlVbDY5UE5XVVZLMUJ1enNtcTB0RElreXROOVNLU2dqTk9XYno2UXVtb0liSmFaWjdwZ2M0SVR3WWpkRW5BcTE3V1hnRlc3eEtaMk1kaEduZTZPb1dIckZlRHFDMGhVN2tfbHkyWDFrNlFSTlBuMkd5Q0RnZV9HLWw2LTdYcTZEN1RTR3ZwWjNSeUMxRGl5d2hvR1MxZk5YREpRTHpwNkFyb1hqdzJJQ1Z4eDljQ3ZLRk1aZFhE?oc=5",
-   "ta": "يحدد Quantinuum الذكاء الاصطناعي ثنائي الاتجاه والهندسة الكمومية التي تربط بين اكتشاف خوارزمية LLM وتوليف دوائر GenQAI"
-  },
-  {
-   "id": "gn-claudecodeforgetssoonernowandthatmightbeexactlywhatyoursessi",
-   "cat": "agents",
-   "src": "MakeUseOf",
-   "ts": "2026-12-09T20:00:17Z",
-   "t": "Claude Code forgets sooner now, and that might be exactly what your sessions need",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTHVTNk40ZHpDdThZOENzbmd4OU8xMWpEeDA5MzVYcURIQWVhajl0SFAtTW1YM3Ywbzc3SkNMQWwxVWx2RXNrNnFEbEw3cFlwd2JDeVMtTElENEF5M1QtZ200YkpKUmw0dV9NbWZ4NGItVzRZWDdlRm84RW1ZSEUzYw?oc=5",
-   "ta": "ينسى كلود كود عاجلاً الآن، وقد يكون هذا هو بالضبط ما تحتاجه جلساتك"
-  },
-  {
-   "id": "yt-tFy9VPSs1Xw",
-   "cat": "reels",
-   "src": "YouTube",
-   "ts": "2026-12-09T20:00:15Z",
-   "t": "Honest review of the \"most realistic\" AI ever...",
-   "s": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://future…",
-   "tags": [
-    "Matt Wolfe"
-   ],
-   "url": "https://www.youtube.com/shorts/tFy9VPSs1Xw",
-   "ta": "مراجعة صادقة للذكاء الاصطناعي \"الأكثر واقعية\" على الإطلاق...",
-   "sa": "مشاركة آخر الأخبار والتطورات في مجال الذكاء الاصطناعي اكتشف المزيد: 🛠️ اكتشف أدوات وأخبار الذكاء الاصطناعي: https://futuretools.io/ 📰 النشرة الإخبارية الأسبوعية: https://future…"
-  },
-  {
-   "id": "gn-aicodingagentsecuritystartswithleastagencyidira",
-   "cat": "agents",
-   "src": "Palo Alto Networks",
-   "ts": "2026-12-09T19:43:18Z",
-   "t": "AI Coding Agent Security Starts With Least Agency | Idira",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ2VyU1FNSW9Lc0czX3AzS2VXTVIwSFJlNkNRb05tSkIzSkd5UTI4NXJsZWlLdHNTakF4UjJlX1QtbnROWWpmMDk1ZUZTTkQwNjVQUkRxcEJES3hjZHYxZ1djdi1DOUF0Z2RhdHNmMllPYmN0bnFwOVBGbzQ4Z2NSbUhRdFpCaGZCMVNXQkRDRklzMi1QOE1XWEZR?oc=5",
-   "ta": "يبدأ أمان وكيل ترميز الذكاء الاصطناعي بأقل وكالة | إديرا"
-  },
-  {
-   "id": "hn-50826852",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-09T18:48:27Z",
-   "t": "France bill would jail Monero and crypto-mixer users for five years",
-   "s": "143 نقطة، 116 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
-   "url2": "https://news.ycombinator.com/item?id=50826852",
-   "ta": "من شأن مشروع القانون الفرنسي أن يسجن مستخدمي Monero ومستخدمي خلاطات العملات المشفرة لمدة خمس سنوات"
-  },
-  {
-   "id": "rss-kstationshpexpandsaiworkstationrangeandbuildsoutmcpcadskills",
-   "cat": "arch",
-   "src": "AEC Magazine",
-   "ts": "2026-12-09T18:45:36Z",
-   "t": "HP expands AI workstation range and builds out MCP CAD skills",
-   "s": "HP Z2 Mini G3a and HP ZBook Ultra G3a 16-inch offer up to 160 GB to the GPU to run CAD, LLMs, and MCP server on single device The post HP expands AI workstatio…",
-   "tags": [
-    "AEC"
-   ],
-   "url": "https://aecmag.com/workstations/hp-expands-ai-workstation-range-and-builds-out-mcp-cad-skills/",
-   "h": "محطات عمل HP الجديدة تدعم CAD و MCP",
-   "x": "أجهزة HP ZBook و Z2 تتيح تشغيل نماذج الذكاء الاصطناعي و MCP servers محلياً لمهندسي الـ BIM.",
-   "tg": [
-    "Hardware",
-    "CAD",
-    "MCP"
-   ],
-   "tp": "mcp",
-   "ta": "تقوم HP بتوسيع نطاق محطة عمل الذكاء الاصطناعي وبناء مهارات MCP CAD",
-   "sa": "يوفر كل من HP Z2 Mini G3a وHP ZBook Ultra G3a مقاس 16 بوصة ما يصل إلى 160 جيجابايت لوحدة معالجة الرسومات لتشغيل CAD وLLMs وخادم MCP على جهاز واحد."
-  },
-  {
-   "id": "hn-50826766",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-09T18:43:50Z",
-   "t": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-   "s": "57 نقطة، 24 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://twitter.com/i/trending/2130681329087906197",
-   "url2": "https://news.ycombinator.com/item?id=50826766",
-   "ta": "وافق الرئيس التنفيذي لشركة Anthropic على استخدام تورنت للكتب المقرصنة للتدريب على الذكاء الاصطناعي"
-  },
-  {
-   "id": "hn-50826435",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-09T18:24:12Z",
-   "t": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-   "s": "115 نقطة، 37 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "url2": "https://news.ycombinator.com/item?id=50826435",
-   "ta": "يعمل Kimi K3.1 Pro بشكل مشابه لـ Claude Mythos 5 في نطاقاتنا السيبرانية الجديدة"
-  },
-  {
-   "id": "hn-50826406",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-09T18:22:51Z",
-   "t": "Proofs for Free",
-   "s": "89 نقطة، 19 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://elm-lang.org/news/proofs-for-free",
-   "url2": "https://news.ycombinator.com/item?id=50826406",
-   "ta": "البراهين مجانا"
-  },
-  {
-   "id": "hn-50826329",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-09T18:18:31Z",
-   "t": "Trump is using a children's privacy payout to build a monument to himself",
-   "s": "60 نقطة، 27 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.publicnotice.co/p/trump-arch-funding-tiktok-settlement",
-   "url2": "https://news.ycombinator.com/item?id=50826329",
-   "ta": "يستخدم ترامب أموال خصوصية الأطفال لبناء نصب تذكاري لنفسه"
-  },
-  {
-   "id": "hn-50826279",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-09T18:14:52Z",
-   "t": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
-   "s": "18 نقطة، 5 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://neovim.io/news/release-0.13/",
-   "url2": "https://news.ycombinator.com/item?id=50826279",
-   "ta": "Neovim 0.13: Multicursor، Remote-SSH، vim.async"
-  },
-  {
-   "id": "yt-Inf8K0wTALQ",
-   "cat": "reels",
-   "src": "YouTube",
-   "ts": "2026-12-09T18:14:05Z",
-   "t": "Who can build for the web? Netlify’s Matt Biilmann on Codex",
-   "s": "Netlify co-founder and CEO Matt Biilmann sees anyone comfortable with a spreadsheet as a potential web app builder. He explains how people use coding…",
-   "tags": [
-    "OpenAI"
-   ],
-   "url": "https://www.youtube.com/shorts/Inf8K0wTALQ",
-   "ta": "من يمكنه البناء للويب؟ مات بيلمان من Netlify على Codex",
-   "sa": "يرى مات بيلمان، المؤسس المشارك والرئيس التنفيذي لشركة Netlify، أن أي شخص يشعر بالارتياح تجاه جداول البيانات هو منشئ تطبيقات الويب المحتمل. يشرح كيف يستخدم الناس البرمجة…"
-  },
-  {
-   "id": "yt-q3b7xJ_6svY",
-   "cat": "co",
-   "src": "YouTube",
-   "ts": "2026-12-09T18:10:59Z",
-   "t": "How coding agents like Codex are expanding Netlify’s audience",
-   "s": "Thanks to Codex and other coding agents, Netlify is onboarding an average of 95,000 new users a day. Netlify helps people publish apps on the web and…",
-   "tags": [
-    "OpenAI"
-   ],
-   "url": "https://www.youtube.com/watch?v=q3b7xJ_6svY",
-   "ta": "كيف يعمل وكلاء البرمجة مثل Codex على توسيع نطاق جمهور Netlify",
-   "sa": "بفضل Codex ووكلاء البرمجة الآخرين، تقوم Netlify باستقبال ما متوسطه 95000 مستخدم جديد يوميًا. تساعد Netlify الأشخاص على نشر التطبيقات على الويب و..."
-  },
-  {
-   "id": "yt--sltx43yKww",
-   "cat": "co",
-   "src": "YouTube",
-   "ts": "2026-12-09T17:54:56Z",
-   "t": "LangSmith Managed Agents: Build and Deploy Persistent Agents",
-   "s": "LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents without spending months on the harness and runtime…",
-   "tags": [
-    "LangChain"
-   ],
-   "url": "https://www.youtube.com/watch?v=-sltx43yKww",
-   "h": "بناء ونشر Agents بسهولة مع LangSmith",
-   "x": "أداة جديدة تتيح لك تطوير وتشغيل persistent agents دون إهدار الوقت في إعداد الـ runtime.",
-   "tg": [
-    "Agents",
-    "AI"
-   ],
-   "tp": "agents",
-   "ta": "وكلاء LangSmith المدارين: بناء ونشر الوكلاء الدائمين",
-   "sa": "يوفر برنامج LangSmith Managed Agents للفرق مسارًا بسيطًا لبناء الوكلاء المستمرين ونشرهم وتحسينهم دون الحاجة إلى قضاء أشهر في استخدام الأدوات ووقت التشغيل..."
-  },
-  {
-   "id": "gh-1490235976",
-   "cat": "agents",
-   "src": "GitHub",
-   "ts": "2026-12-09T17:33:10Z",
-   "t": "OjasMor/haven-health: Haven: a private, on-device health companion for your whole family, on your Mac. Free and…",
-   "s": "47 نجمة، لغة Python",
-   "tags": [
-    "جديد كلياً"
-   ],
-   "url": "https://github.com/OjasMor/haven-health",
-   "ta": "OjasMor/haven-health: Haven: رفيق صحي خاص على الجهاز لجميع أفراد عائلتك، على جهاز Mac الخاص بك. مجاني و…"
-  },
-  {
-   "id": "hn-50825485",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-09T17:17:44Z",
-   "t": "Fourteen US sailors took their lives during Iran war, Navy confirms",
-   "s": "81 نقطة، 33 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
-   "url2": "https://news.ycombinator.com/item?id=50825485",
-   "ta": "تؤكد البحرية الأمريكية أن 14 بحارًا أمريكيًا انتحروا خلال حرب إيران"
-  },
-  {
-   "id": "gn-thenextchapterofaiinarchitectureandinteriordesign",
-   "cat": "arch",
-   "src": "I+S Design",
-   "ts": "2026-12-09T17:12:26Z",
-   "t": "The Next Chapter of AI in Architecture and Interior Design",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM1luMnF0cnlnTHZlRFozLUdPaFB6aGNGUTdUTU83S0JvT1FkeWJRWFJsN2pvRHExZjVfeGtpUjhUR0dCaG4yaG16a3FvRW5Za1pmbERFZllla3ZuSzh2cm9VRE1FbTZqeklWTllkRzhlc3I2Vzd4bkJpU0J3Y2dLelN4ajlKX2lqNGR5UDVJRk5TYVp2cjV2dDB0LUxHMG9INHJVT244QTZUbll0Slctemd6OWRSU09HbmFLRVRrTFpVY045?oc=5",
-   "h": "الفصل القادم للـ AI في العمارة",
-   "x": "كيف يغير الذكاء الاصطناعي مستقبل التصميم المعماري والديكور الداخلي.",
-   "tg": [
-    "AI",
-    "Architecture",
-    "Design"
-   ],
-   "tp": "arch",
-   "ta": "الفصل التالي من الذكاء الاصطناعي في الهندسة المعمارية والتصميم الداخلي"
-  },
-  {
-   "id": "hn-50825328",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-09T17:06:21Z",
-   "t": "Anthropic tries to block Claude from being used to crack security systems",
-   "s": "166 نقطة، 159 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-   "url2": "https://news.ycombinator.com/item?id=50825328",
-   "ta": "يحاول أنثروبيك منع استخدام كلود لاختراق أنظمة الأمان"
-  },
-  {
-   "id": "gn-localstacklauncheslocalsaasapplicationemulatorssodevelopersa",
-   "cat": "agents",
-   "src": "Yahoo Finance",
-   "ts": "2026-12-09T17:00:00Z",
-   "t": "LocalStack Launches Local SaaS Application Emulators so Developers and AI Agents Can Validate Integrations Faster and More Securely",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeDRzQkFlcDBTM01IaENsMkV0TXc5U1l1UG1wRF9SMm9wZXFndktXTkZQTnhwYVVfZWVhbjFmOVJqd2t5a1JRcXZST0ZMbjM3aGswZl9zU0xHUlBkQWtTOWFZb1YwZk1wR0JNSXZWUXhrSGNJZjNNSG9ZUG5DeGdjdVZFcGhIanNGZnVHRXhwQWhvVUNQRTBYamdsS1VKR2lpT01WUTlaVXY5UQ?oc=5",
-   "ta": "LocalStack تطلق محاكيات تطبيقات SaaS المحلية حتى يتمكن المطورون ووكلاء الذكاء الاصطناعي من التحقق من عمليات التكامل بشكل أسرع وأكثر أمانًا"
-  },
-  {
-   "id": "hn-50824941",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-09T16:43:20Z",
-   "t": "AI's water use is colossal – scientists are now revealing just how big",
-   "s": "45 نقطة، 49 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.nature.com/articles/d41586-026-04017-8",
-   "url2": "https://news.ycombinator.com/item?id=50824941",
-   "ta": "يعد استخدام الذكاء الاصطناعي للمياه هائلاً، ويكشف العلماء الآن عن حجمه"
-  },
-  {
-   "id": "hn-50824844",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-09T16:37:34Z",
-   "t": "Musk's AI data center pollution visible from space: 69 turbines, 19x the limit",
-   "s": "20 نقطة، 2 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
-   "url2": "https://news.ycombinator.com/item?id=50824844",
-   "ta": "تلوث مركز بيانات Musk للذكاء الاصطناعي مرئي من الفضاء: 69 توربينًا، أي 19 ضعفًا من الحد الأقصى"
-  },
-  {
-   "id": "gn-localailearningseriesfromrunningmodelstobuildingaiagents",
-   "cat": "agents",
-   "src": "AMD",
-   "ts": "2026-12-09T16:14:00Z",
-   "t": "Local AI Learning Series: From Running Models to Building AI Agents",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbkV6UVpFdmpKcEVaY1pKUldCeEpURXh4X2FtYVM0enJJcDVkdTdjUGJWUzFRVzdma3lVV1Uzci1qa3V1QUNiOW55Ujlyek84clAwZXYxRlpNTlhnU2RqQWdMWlVEeE9ERS1JNEJ4X3l3cHY0V0RUUE1rcURNZkdDVktPNWN3VS1iWnpQWnRhZUE3VWx2Z0phRDN6NXE0UE1Eb0E?oc=5",
-   "h": "سلسلة تعلم الـ Local AI وبناء الـ Agents",
-   "x": "دورة عملية من AMD تبدأ معك من تشغيل النماذج حتى بناء الـ AI agents.",
-   "tg": [
-    "Local AI",
-    "Agents",
-    "AMD"
-   ],
-   "tp": "agents",
-   "ta": "سلسلة تعلم الذكاء الاصطناعي المحلية: من تشغيل النماذج إلى بناء وكلاء الذكاء الاصطناعي"
-  },
-  {
-   "id": "yt-bRoCyo4TNN0",
-   "cat": "long",
-   "src": "YouTube",
-   "ts": "2026-12-09T15:58:08Z",
-   "t": "Hermes Agent 2.0: The Biggest Update of the Year! Full Tutorial",
-   "s": "🔗 Hermes: https://www.hostinger.fr/hermes2 🎁 Promo code: GOHERMES Hermes Agent 2.0 is here with its biggest update yet! A native Mac app, multi-agent…",
-   "tags": [
-    "Dr Firas"
-   ],
-   "url": "https://www.youtube.com/watch?v=bRoCyo4TNN0",
-   "h": "تحديث Hermes Agent 2.0 الجديد",
-   "x": "تعرف على أحدث تحديثات الـ agent وكيف تستفيد منه في مهامك البرمجية.",
-   "tg": [
-    "Hermes",
-    "Agents",
-    "Tutorial"
-   ],
-   "tp": "agents",
-   "ta": "وكيل هيرميس 2.0: أكبر تحديث لهذا العام! البرنامج التعليمي الكامل",
-   "sa": "🔗 Hermes: https://www.hostinger.fr/hermes2 🎁 الرمز الترويجي: GOHERMES Hermes Agent 2.0 هنا مع أكبر تحديث له حتى الآن! تطبيق Mac أصلي، متعدد الوكلاء..."
-  },
-  {
-   "id": "gn-howmuchdoesaicostin2026thecompletepricingcomparison",
-   "cat": "agents",
-   "src": "Fello AI",
-   "ts": "2026-12-09T15:53:35Z",
-   "t": "How Much Does AI Cost in 2026? The Complete Pricing Comparison",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OMVVYdjlTQWNCRFM0elFCdWNIOU5pTm5KQUNOWGc4RjlqbUlHU2J3NjhiQk96UTNZYTJWSVFYUEU4bDhNU1ZRSnc0VnlTQjVQVXVKdA?oc=5",
-   "h": "تكلفة الـ AI في عام 2026",
-   "x": "مقارنة شاملة لأسعار أدوات ونماذج الذكاء الاصطناعي لمساعدتك في اتخاذ القرار.",
-   "tg": [
-    "AI Pricing",
-    "Cost",
-    "Tools"
-   ],
-   "tp": "news",
-   "ta": "ما هي تكلفة الذكاء الاصطناعي في عام 2026؟ مقارنة الأسعار الكاملة"
-  },
-  {
-   "id": "yt-Bf2pAcn394M",
-   "cat": "long",
-   "src": "YouTube",
-   "ts": "2026-12-09T15:30:31Z",
-   "t": "Wild AI Breakthroughs That Flew Under The Radar",
-   "s": "These are some of the coolest AI tools, experiments, and futuristic tech advancements that you probably haven't seen yet! In this episode, I'm diving…",
-   "tags": [
-    "Matt Wolfe"
-   ],
-   "url": "https://www.youtube.com/watch?v=Bf2pAcn394M",
-   "ta": "اختراقات الذكاء الاصطناعي البرية التي طارت تحت الرادار",
-   "sa": "هذه بعض من أروع أدوات الذكاء الاصطناعي والتجارب والتطورات التقنية المستقبلية التي ربما لم ترها بعد! في هذه الحلقة أغوص…"
-  },
-  {
-   "id": "gn-istoppedhittingclaudecodeslimitsonceopusstoppedwritingmycode",
-   "cat": "agents",
-   "src": "XDA",
-   "ts": "2026-12-09T15:30:22Z",
-   "t": "I stopped hitting Claude Code's limits once Opus stopped writing my code",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQkExeG0zMmxPdnZTTDJjWnAyRW4zcXBsMXp1WENzQVd6RWlpd0ZEUnJaLUR2Tm0yYmJGbTdMNTJsSC1VMHYzdDEySFFFTEI2Ykg4VlkzUXRYZXJKZHNqVzRWSGt5RFFMWFhzbzJLeWw1UWdfamowWFlaQURIdEJZbnZrZ1hubDlYa19xQW9iUnE3b2J6UnJaSTdwbkF3VXhYNFNrQVFWS1FxNFZYbFRtXzdNcHlxMDZuQVRCR0w3cw?oc=5",
-   "ta": "لقد توقفت عن تجاوز حدود كلود كود بمجرد توقف Opus عن كتابة الكود الخاص بي"
-  },
-  {
-   "id": "gn-runningasandboxedcodingagentapracticalguide",
-   "cat": "agents",
-   "src": "KDnuggets",
-   "ts": "2026-12-09T15:16:15Z",
-   "t": "Running a Sandboxed Coding Agent: A Practical Guide",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTndROXdncXFMRndLMnJieDc2cHNCNEtoWkNfUi0wRUd1TEMwOWRQY0ozYXJiTVE1Rl9UVmJvNmZkVjdfblhPUkt4X2xPYTFRbUNOREtudEl1STVRUWZVdHJkYTg5VmVrSWdmR3FRWk9pN0N0NlhjNjJuMThkeURJZEJB?oc=5",
-   "ta": "تشغيل وكيل ترميز Sandboxed: دليل عملي"
-  },
-  {
-   "id": "hn-50823603",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-09T15:16:07Z",
-   "t": "Microfilm has a 500-year lifespan: Why Kodak is reviving analog archival storage",
-   "s": "22 نقطة، 0 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.redsharknews.com/kodak-microfilm-return-2027-genus",
-   "url2": "https://news.ycombinator.com/item?id=50823603",
-   "ta": "يبلغ عمر الميكروفيلم 500 عام: لماذا تقوم كوداك بإحياء تخزين الأرشيف التناظري"
-  },
-  {
-   "id": "hn-50823536",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-09T15:11:41Z",
-   "t": "Fighting bit rot: Kodak brings back microfilm for 500-year data preservation",
-   "s": "21 نقطة، 3 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.dpreview.com/news/kodak-is-bringing-back-microfilm-pitching-it-as-a-hedge-against-cyberattacks/",
-   "url2": "https://news.ycombinator.com/item?id=50823536",
-   "ta": "مكافحة تعفن البتات: تعيد شركة Kodak إنتاج الميكروفيلم للحفاظ على البيانات لمدة 500 عام"
-  },
-  {
-   "id": "gn-chaosacquiresfinchtoexpandintoaidrivenarchitecturaldesign",
-   "cat": "arch",
-   "src": "AEC Magazine",
-   "ts": "2026-12-09T15:08:20Z",
-   "t": "Chaos acquires Finch to expand into AI-driven architectural design",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc2N3dXZqRkE0MkplVmJicVMzNFF3RlFQQkJxdTJNc1pITXh4YW14elBCMjJGU3JJVTNnZml0c2VuTGlqQlVfbXZqdnRPa0NnTVlXREZaLUgtTHJOb2oxLXFKRW1SS1ZSdW9KRzlPT0RfZ1F3NWtkMlFvb0x1VzA5bF9WRDlwVHRraTNXcmRfQnFUU2w0?oc=5",
-   "h": "شركة Chaos تستحوذ على Finch",
-   "x": "خطوة كبرى نحو دمج أدوات الـ AI في التصميم المعماري وتخطيط المباني.",
-   "tg": [
-    "Chaos",
-    "Finch",
-    "AI Design"
-   ],
-   "tp": "arch",
-   "ta": "تستحوذ Chaos على Finch للتوسع في التصميم المعماري القائم على الذكاء الاصطناعي"
-  },
-  {
-   "id": "yt-noJLG3ovEzQ",
-   "cat": "co",
-   "src": "YouTube",
-   "ts": "2026-12-09T15:08:01Z",
-   "t": "Now Live: AssemblyAI-TTS-1.1",
-   "s": "It gives your voice agent a richer, more natural voice, and it now speaks 25 languages ▬▬▬▬▬▬▬▬▬▬▬▬ CONNECT ▬▬▬▬▬▬▬▬▬▬▬▬ 🖥️ Website: https://www.asse…",
-   "tags": [
-    "AssemblyAI"
-   ],
-   "url": "https://www.youtube.com/watch?v=noJLG3ovEzQ",
-   "h": "صوت طبيعي أكثر للـ Voice Agents من AssemblyAI",
-   "x": "أداة جديدة تمنح الـ voice agent صوتًا غنيًا وطبيعيًا يدعم 25 لغة.",
-   "tg": [
-    "AI",
-    "Agents"
-   ],
-   "tp": "agents",
-   "ta": "الآن مباشر: AssemblyAI-TTS-1.1",
-   "sa": "إنه يمنح الوكيل الصوتي الخاص بك صوتًا أكثر ثراءً وطبيعيًا، وهو الآن يتحدث 25 لغة 👉 आफ़ऱ थप हेर्नुहोस्"
-  },
-  {
-   "id": "rss-cadchaosacquiresfinchtoexpandintoaidrivenarchitecturaldesign",
-   "cat": "arch",
-   "src": "AEC Magazine",
-   "ts": "2026-12-09T15:04:13Z",
-   "t": "Chaos acquires Finch to expand into AI-driven architectural design",
-   "s": "Chaos plans to integrate generative building design into Enscape in 2027 The post Chaos acquires Finch to expand into AI-driven architectural design appeared f…",
-   "tags": [
-    "AEC"
-   ],
-   "url": "https://aecmag.com/cad/chaos-acquires-finch-to-expand-into-ai-driven-architectural-design/",
-   "h": "شركة Chaos تستحوذ على Finch للتصميم المعماري بالذكاء الاصطناعي",
-   "x": "دمج التصميم التوليدي في Enscape بحلول 2027 لتعزيز قدرات الـ BIM والتصميم.",
-   "tg": [
-    "BIM",
-    "AI"
-   ],
-   "tp": "arch",
-   "ta": "تستحوذ Chaos على Finch للتوسع في التصميم المعماري القائم على الذكاء الاصطناعي",
-   "sa": "تخطط Chaos لدمج تصميم المباني التوليدي في Enscape في عام 2027. بعد استحواذ Chaos على Finch للتوسع في التصميم المعماري الذي يعتمد على الذكاء الاصطناعي، ظهر..."
-  },
-  {
-   "id": "gn-netskopeannouncesskylightagentactioncontrolforendpointtocont",
-   "cat": "agents",
-   "src": "AiThority",
-   "ts": "2026-12-09T14:45:58Z",
-   "t": "Netskope Announces Skylight Agent Action Control for Endpoint to Control AI Agents Running Locally on Devices",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZU1FaWR5M1VmUllGUHpFR0thVUpuTy11OTFmQUE5ZTNtcDVYNG1vU3o3NGFHc1RYMVV0NW82MjZFVG1iQ2J3a21jcGxtRjdEb3dTMHlvNWZjZXBuZjhQdV8zZ2J5NFVia2QzTGs0d09wNVRCUzBHYm9MOGt0dV9ndDBybEo1MlAtb1pKREQzSlFxZVhLdHBsLTZJVWwyQmt3MHpZb0ZHbWlBemxmMkJFdmI0Mktlb01IYmdOb2EyN1JZMWxyalJvanVCaTdFMEJ0TkhHYWFXY2FzTWhZZGpEQmNBVQ?oc=5",
-   "ta": "تعلن Netskope عن التحكم في إجراءات وكيل Skylight لنقطة النهاية للتحكم في وكلاء الذكاء الاصطناعي الذين يعملون محليًا على الأجهزة"
-  },
-  {
-   "id": "hn-50823019",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-09T14:30:26Z",
-   "t": "Show HN: The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers",
-   "s": "17 نقطة، 20 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://thestickerkitchen.com",
-   "url2": "https://news.ycombinator.com/item?id=50823019",
-   "ta": "Show HN: The Sticky Kitchen – حوّل صورة واحدة إلى ملصقات فينيل ممتعة ومادية"
-  },
-  {
-   "id": "hn-50822944",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-09T14:23:33Z",
-   "t": "Why are we taking AI executives seriously?",
-   "s": "679 نقطة، 639 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://news.ycombinator.com/item?id=50822944",
-   "url2": "",
-   "ta": "لماذا نأخذ المسؤولين التنفيذيين في مجال الذكاء الاصطناعي على محمل الجد؟"
-  },
-  {
-   "id": "gn-queraintroducesppvmforbuildingdigitaltwinsofquantumprocessor",
-   "cat": "arch",
-   "src": "HPCwire",
-   "ts": "2026-12-09T14:12:57Z",
-   "t": "QuEra Introduces PPVM for Building Digital Twins of Quantum Processors",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWnFwOGd0VXBDLXhadV9tMGI1cklfZlJrVmNFQXV5U254WEpZYW5GS0dLS1hCMU1mcEM2c2Q5VW4tWlB6TFNCVUFzeTQxeGkwd0VvX3M2SlNKLXU4S1pQd0xuTWZILVBFTmNVNkp2aVl0Yk5qX195VXlCbVBROEk0bHZyNWlXT1hsTXRCTFdCd2xSN3VaVWJmQTZCWDFPMExQMVFIYmR0N1NndThW?oc=5",
-   "ta": "تقدم QuEra PPVM لبناء توائم رقمية للمعالجات الكمومية"
-  },
-  {
-   "id": "gn-constructionsaisurgemasksacriticallastmiledatagap",
-   "cat": "arch",
-   "src": "The Futurum Group",
-   "ts": "2026-12-09T14:12:50Z",
-   "t": "Construction’s AI Surge Masks a Critical Last-Mile Data Gap",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS09vNHBJdHluOE1MRDhVUUVxNGdVT2xjLTB1RHYxa2V0ampjUnNINnF3S2lYQ2djNm1vU1RoYllfR0xuVmVuR2FKQzhoS3FXZzBGN1pKb1FtNUMwMTdQU252QjdvbUdERnVSX0EzQ3N1UFZheDVkQUVPZHBVM1RkbWdLeDYzWFl1ZXBWMTlBM1YwbHYyWlhsZQ?oc=5",
-   "ta": "طفرة الذكاء الاصطناعي في قطاع البناء تخفي فجوة حرجة في بيانات الميل الأخير"
-  },
-  {
-   "id": "gn-servicenowreleasesopensourcecraftsharingprotocolforaiagents",
-   "cat": "agents",
-   "src": "Crypto Briefing",
-   "ts": "2026-12-09T14:06:02Z",
-   "t": "ServiceNow releases open-source Craft Sharing Protocol for AI agents",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LcnN3SlhFbzJWUVlGMG96Y20zakhtZ1Y5Zkl1M19JMnN4SGNKWjFTaTNVdzlSNzllRlYxdURHMWhyTHAtbjhTWG1qajhDZjlnNnZUUWxRRHRJV2ZoZTJHLUZVUUN2d2FLVEJJNVZTUFp0TUpBS05obDA0eFpVZw?oc=5",
-   "ta": "تطلق ServiceNow بروتوكول مشاركة الحرف مفتوح المصدر لعملاء الذكاء الاصطناعي"
-  },
-  {
-   "id": "hn-50822726",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-09T14:05:34Z",
-   "t": "Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL",
-   "s": "15 نقطة، 1 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://github.com/yourappspace/yourappspace-mcp",
-   "url2": "https://news.ycombinator.com/item?id=50822726",
-   "h": "إطلاق Entity MCP للـ AI Agents بـ UI و Schema",
-   "x": "بديل للـ raw SQL يتيح للـ AI agents التعامل مع البيانات بأمان وسهولة.",
-   "tg": [
-    "MCP",
-    "Agents"
-   ],
-   "tp": "mcp",
-   "ta": "إظهار HN: Entity MCP لوكلاء الذكاء الاصطناعي - المخطط وواجهة المستخدم وRLS/FLS، وليس SQL الأولي"
-  },
-  {
-   "id": "gn-metareleasesmuseember11withimprovedcodingandagentperformance",
-   "cat": "agents",
-   "src": "Online Tech Tips",
-   "ts": "2026-12-09T13:55:06Z",
-   "t": "Meta releases Muse Ember 1.1 with improved coding and agent performance",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSlhkZ0hReVB4TVFQeTB2TWdVQ0psYUpyOHpVaTRQTHBvaGxlajdNUHFkRnRwVmd1OUdQdXFlQndxcmZSWFd4aDZRemxoVG9acnJMbS1iN0FrOXpKXzRrSFRqSzR0bTk1Y1BoeTU0SjI0d242eXNYWFd6bGlWY3Z4X3BfOG8?oc=5",
-   "ta": "تقوم Meta بإصدار Muse Ember 1.1 مع تحسين الترميز وأداء الوكيل"
-  },
-  {
-   "id": "hn-50822260",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-09T13:21:22Z",
-   "t": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
-   "s": "15 نقطة، 4 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://commonplace-technologies.github.io/kernel/testbed/",
-   "url2": "https://news.ycombinator.com/item?id=50822260",
-   "ta": "Show HN: نواة نمذجة للهندسة المعمارية تعتمد على الأسطح الورقية، تم تصميمها منفردة"
-  },
-  {
-   "id": "hn-50822139",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-09T13:08:53Z",
-   "t": "Looks Like the Intelligence Explosion Will Happen in 2027 After All",
-   "s": "54 نقطة، 50 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
-   "url2": "https://news.ycombinator.com/item?id=50822139",
-   "ta": "يبدو أن الانفجار الاستخباراتي سيحدث في عام 2027 بعد كل شيء"
-  },
-  {
-   "id": "gn-runalocalllmaiprojectswithraspberrypi",
-   "cat": "agents",
-   "src": "Raspberry Pi",
-   "ts": "2026-12-09T12:48:57Z",
-   "t": "Run a local LLM – AI Projects with Raspberry Pi",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMUJMelN0M0Jsd0lhMGtNOWpxMXZnOF9WZExPZG1YZEhuUDZCOHNpUEFrVEtjbVhfeDRXV2FNXzZTS0tuc1lPeHNSenJkeFZqVjloMGxZRFJsNDdSYXRkOXFSYkkzTHY0WUJwNXhDVG1DRUhzVFpQV3p0bkZnOGRrYXgxdHlFZw?oc=5",
-   "ta": "قم بتشغيل LLM محلي - مشاريع الذكاء الاصطناعي مع Raspberry Pi"
-  },
-  {
-   "id": "gn-attackersturnopencodeaiagentintodatathiefinclickfixcampaign",
-   "cat": "agents",
-   "src": "CSO Online",
-   "ts": "2026-12-09T12:35:13Z",
-   "t": "Attackers turn OpenCode AI agent into data thief in ClickFix campaign",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObjJ6T2dWd25fZjFfNmZVQVY3VjNDb2U5V1RoX21hV29BWGtzbnY4Z2Z6WG1McDhpRDE0TnNDbHJ4aTRpbFhZNFFzVm4wc1RxUWJ0Vm5CRDlQbzVsYWdDX3VBelN2azhLWEZtRDl3ekVyNG5xbW0zU0hvX05ZQnZidEhSWWtDb3Q4d0xGWnhWLTdqZ2VwRlBTTDlXN29fVVkyUGQ0NGxZd3llQlZPb2Y1UHphU1BNaDA?oc=5",
-   "h": "استغلال OpenCode AI Agent في سرقة البيانات",
-   "x": "هجمات سيبرانية تحول الـ AI agent إلى أداة لسرقة البيانات عبر حملات خبيثة.",
-   "tg": [
-    "Security",
-    "Agents"
-   ],
-   "tp": "agents",
-   "ta": "يقوم المهاجمون بتحويل وكيل OpenCode AI إلى لص بيانات في حملة ClickFix"
   }
  ]
 }
