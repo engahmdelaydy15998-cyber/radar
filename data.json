@@ -1,7 +1,103 @@
 {
- "updated": "2026-12-17T00:01:20Z",
+ "updated": "2026-12-17T05:46:37Z",
  "demo": false,
  "items": [
+  {
+   "id": "yt-UOM938uBhm0",
+   "cat": "co",
+   "src": "YouTube",
+   "ts": "2026-12-17T04:55:00Z",
+   "t": "How MIXI uses Codex to test games and help employees build software",
+   "s": "MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software. See how a business team member wit…",
+   "tags": [
+    "OpenAI"
+   ],
+   "url": "https://www.youtube.com/watch?v=UOM938uBhm0",
+   "ta": "كيف تستخدم MIXI Codex لاختبار الألعاب ومساعدة الموظفين على بناء البرامج",
+   "sa": "تستخدم MIXI Codex لتشغيل ألعاب الهاتف المحمول مثل Monster Strike ومساعدة الموظفين في جميع أنحاء الشركة على بناء البرامج. شاهد كيف يتقن أحد أعضاء فريق العمل..."
+  },
+  {
+   "id": "hn-50930891",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-17T04:53:37Z",
+   "t": "Trump vetoes Epstein Transparency Act II minutes before it became law",
+   "s": "14 نقطة، 1 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.13newsnow.com/article/news/nation-world/new-epstein-files-bill/507-15ec8444-e188-474c-9d1c-a89f5ff6bd18",
+   "url2": "https://news.ycombinator.com/item?id=50930891",
+   "ta": "يستخدم ترامب حق النقض ضد قانون إبستين للشفافية الثاني قبل دقائق من تحوله إلى قانون"
+  },
+  {
+   "id": "gn-googlesnewtestforaiagentsdonttaketheirwordforit",
+   "cat": "agents",
+   "src": "Help Net Security",
+   "ts": "2026-12-17T04:40:24Z",
+   "t": "Google’s new test for AI agents: Don’t take their word for it",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tOGlFY2FmU3ZGeC1YbjlwOWRZOWs1YWhmUmJhNG5TMWF1eXgtTmFtMnBFcDZXWUI5MUMxV2diRWlQTFZVYXRFRnFMQUlacmNDWEFTTlh4bXYxODNGbkFDVk1Jbm84ZHM0MThRbWZGNGFPbm5WNXc?oc=5",
+   "ta": "اختبار Google الجديد لعملاء الذكاء الاصطناعي: لا تأخذ كلامهم على محمل الجد"
+  },
+  {
+   "id": "hn-50929977",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-17T02:59:38Z",
+   "t": "Safe AI bill would make frontier open weight models infeasible [pdf]",
+   "s": "24 نقطة، 12 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "url2": "https://news.ycombinator.com/item?id=50929977",
+   "ta": "مشروع قانون الذكاء الاصطناعي الآمن سيجعل نماذج الوزن المفتوح الحدودية غير ممكنة [pdf]"
+  },
+  {
+   "id": "af-httpssimonwillisonnet2026Dec16datasetteenrichments",
+   "cat": "agents",
+   "src": "Simon Willison",
+   "ts": "2026-12-16T23:54:15Z",
+   "t": "Datasette Enrichments (Datasette Advent Day 16)",
+   "s": "",
+   "tags": [
+    "مدونة"
+   ],
+   "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+   "ta": "إثراء مجموعة البيانات (يوم ظهور مجموعة البيانات 16)"
+  },
+  {
+   "id": "hn-50928004",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-16T23:47:06Z",
+   "t": "Canada's Bill C-22 has received royal assent",
+   "s": "50 نقطة، 1 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+   "url2": "https://news.ycombinator.com/item?id=50928004",
+   "ta": "حصل مشروع القانون الكندي C-22 على الموافقة الملكية"
+  },
+  {
+   "id": "hn-50927980",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-16T23:44:46Z",
+   "t": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+   "s": "948 نقطة، 384 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://news.ycombinator.com/item?id=50927980",
+   "url2": "",
+   "ta": "أخبر HN: لقد أقرت كندا للتو مشروع قانون C-22 الذي يدمر الخصوصية، والشركات تغادر"
+  },
   {
    "id": "yt-7XmtxeF4mck",
    "cat": "reels",
@@ -120,6 +216,20 @@
    "sa": "لقد طلبت من OpenAI Skydive أن يلعب لعبة شطرنج مدتها دقيقة واحدة لمعرفة مدى السرعة التي يمكن أن يتفاعل بها مع كل حركة. هل يمكنك اكتشاف الخطأ الفادح قبل أن أفعل؟ #شورتات #Op…"
   },
   {
+   "id": "hn-50925475",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-16T20:19:19Z",
+   "t": "Evaluating AI agents on open-ended computer architecture design",
+   "s": "17 نقطة، 1 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://arxiv.org/abs/2612.21142",
+   "url2": "https://news.ycombinator.com/item?id=50925475",
+   "ta": "تقييم وكلاء الذكاء الاصطناعي على تصميم هندسة الكمبيوتر المفتوحة"
+  },
+  {
    "id": "hn-50925298",
    "cat": "code",
    "src": "Hacker News",
@@ -174,6 +284,19 @@
    "url": "https://www.youtube.com/watch?v=LMPo_oh-T1U",
    "ta": "لقد غيّر ChatGPT طريقة استخدامي للكمبيوتر",
    "sa": "القفز بالمظلات في الواقع فجرني بعيدًا. انضم إلى رسالتي الإخبارية المجانية: https://futuretools.io/ اكتشف المزيد: 🛠️ اكتشف أدوات وأخبار الذكاء الاصطناعي: https://futuretools.io/ 📰…"
+  },
+  {
+   "id": "gn-announcingcelskillsempoweringaiagentstoauthortestdebugandopt",
+   "cat": "agents",
+   "src": "Google Open Source Blog",
+   "ts": "2026-12-16T19:30:46Z",
+   "t": "Announcing CEL Skills: Empowering AI agents to author, test, debug, and optimize CEL expressions",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYTFBUjI4SUZEVXJ0dzJsd0E5R1NNOVBUVTF0SDdnWXJLR3R0bnhRZFhOcjJUUkVoVGRNNEFZSnp4czNNUHN3Zkt4ZW1JT1RtNUJyY3JlWFoySnhjU2gyR0ZZWENqRGpvNHpDalUyZXFmOU93RVF2cmd6MGM5dGtwTHN3ckNSWDBaTHlUcEI1Q1EyRmdZS2t0OE5kYUQ4MUd5Z3pHYmxRekJKSUg0Rm9qRi1RZmNQSEhfUjQ3UEh0bHJnNzBJZ2djRXhwS0hxaXhOMTlfVEt3?oc=5",
+   "ta": "الإعلان عن مهارات CEL: تمكين وكلاء الذكاء الاصطناعي من تأليف تعبيرات CEL واختبارها وتصحيح أخطائها وتحسينها"
   },
   {
    "id": "hn-50924467",
@@ -2723,6 +2846,19 @@
    "ta": "إظهار HN: Pomar – لغة برمجة نظام صغيرة وسريعة التجميع"
   },
   {
+   "id": "gn-grokbuildvsclaudecode8vs20entryplans2026",
+   "cat": "agents",
+   "src": "shattered.io",
+   "ts": "2026-12-14T15:00:23Z",
+   "t": "Grok Build vs Claude Code: $8 vs $20 Entry Plans [2026]",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1WXZCOEFPbWJld2JvclBQTjF3OGxkcC1qa002RklSUUF1WVc4ei1vSlI3S2swSVBYZXdhUGd1T2pUVmlHbWdNRW8wbFNIbGlDdXkyYzhuUUJaT0hI?oc=5",
+   "ta": "Grok Build مقابل Claude Code: خطط الدخول بقيمة 8 دولارات مقابل 20 دولارًا [2026]"
+  },
+  {
    "id": "hn-50890747",
    "cat": "arch",
    "src": "Hacker News",
@@ -3404,7 +3540,8 @@
     "AI",
     "Ethics"
    ],
-   "tp": "news"
+   "tp": "news",
+   "ta": "ممرضات كايزر يستعدن للإضراب بسبب الذكاء الاصطناعي"
   },
   {
    "id": "af-httpssimonwillisonnet2026Dec13astraisabeast",
@@ -3423,7 +3560,8 @@
     "AI",
     "3D Modeling"
    ],
-   "tp": "agents"
+   "tp": "agents",
+   "ta": "يعد GPT-6.3 Astra وحشًا في إنشاء الفيديو والنمذجة ثلاثية الأبعاد"
   },
   {
    "id": "hn-50881386",
@@ -3443,7 +3581,8 @@
     "Design",
     "UX"
    ],
-   "tp": "news"
+   "tp": "news",
+   "ta": "جينيسيس تطلق سيارة فاخرة بدون شاشات"
   },
   {
    "id": "gn-chaosbuysfinchentersaecagenticaidesigntoolmarket",
@@ -3676,7 +3815,8 @@
     "Future",
     "Tech"
    ],
-   "tp": "news"
+   "tp": "news",
+   "ta": "اسأل HN: ما هي توقعاتك لعام 2027؟"
   },
   {
    "id": "gh-1495281931",
@@ -3696,7 +3836,8 @@
     "AI",
     "Coding"
    ],
-   "tp": "agents"
+   "tp": "agents",
+   "ta": "zk19177/cursor-ai-windows: محرر أكواد Cursor AI لنظام التشغيل Windows x64. ترميز الوكيل أولاً، سياق قاعدة التعليمات البرمجية، والتحريرات المضمنة..."
   },
   {
    "id": "gn-cursoralternatives5picks0to200aftergrokbuild",
@@ -3876,7 +4017,8 @@
    "tags": [
     "Agents"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByOUJxLWZlbVhmRFd1UFdQTU56SG9PNDFyejRTMTcyZDRCNjNzR0dGYnNOamZBSTMxR2M4M1JEekdSVjVyd2xKYmIzZjZpdWVQMWUwWlhJSGxob3JNemI3ckVBcEZ3U0U?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByOUJxLWZlbVhmRFd1UFdQTU56SG9PNDFyejRTMTcyZDRCNjNzR0dGYnNOamZBSTMxR2M4M1JEekdSVjVyd2xKYmIzZjZpdWVQMWUwWlhJSGxob3JNemI3ckVBcEZ3U0U?oc=5",
+   "ta": "ظهور GPT-6.3 Astra لأول مرة: سعر 8 دولارًا أمريكيًا/40 دولارًا أمريكيًا، وكيفية تجربته [2026]"
   },
   {
    "id": "gn-claudeusagelimitssessionweeklyandmessagecaps",
@@ -3888,7 +4030,8 @@
    "tags": [
     "Agents"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuRU1sWDNJbzV5dlhaUGZDRXRzUzN1eFRhVmpORFJ5TlVMREpENHRXNFVBSGpPMTJGRk9famxhWmxLd1dIS3ZncTJ2b1BoWlQ3U1E?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuRU1sWDNJbzV5dlhaUGZDRXRzUzN1eFRhVmpORFJ5TlVMREpENHRXNFVBSGpPMTJGRk9famxhWmxLd1dIS3ZncTJ2b1BoWlQ3U1E?oc=5",
+   "ta": "حدود استخدام Claude: الحد الأقصى للجلسة والأسبوعية والرسائل"
   },
   {
    "id": "gn-claudepricing2026plansapicostsclaudecodebedrock",
@@ -3900,7 +4043,8 @@
    "tags": [
     "Agents"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DbDN4X0xqeWxDUUZFU1k2cW1NcnhMZUUyaUNzR3VMYlV3Um1Pb2hLb2xMT0NTRE9kTk1YdDIwbnZ4SHZrZnBrcnBOSQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DbDN4X0xqeWxDUUZFU1k2cW1NcnhMZUUyaUNzR3VMYlV3Um1Pb2hLb2xMT0NTRE9kTk1YdDIwbnZ4SHZrZnBrcnBOSQ?oc=5",
+   "ta": "تسعير كلود 2026: الخطط، تكاليف واجهة برمجة التطبيقات، كود كلود، الأساس"
   },
   {
    "id": "gh-1494771949",
@@ -3912,7 +4056,8 @@
    "tags": [
     "جديد كلياً"
    ],
-   "url": "https://github.com/off-grid-ai/qwen4-phone"
+   "url": "https://github.com/off-grid-ai/qwen4-phone",
+   "ta": "off-grid-ai/qwen4-phone: حوّل هاتف Android القديم الموجود في الدرج الخاص بك إلى الذكاء الاصطناعي الخاص بك. مجموعة وكيل الترميز الخاص بك..."
   },
   {
    "id": "yt-iNTfcbblf2Y",
@@ -3981,7 +4126,8 @@
    "tags": [
     "Agents"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa3dHdllwYVNQTVVxUVlzLThOd2JESW5NNWJwTzhKaUhsMUZZM05oYUx1eHNINXR1alQtclBjQzNyeHlJYzlpa3JYRW91YU1rZlM0ekVpT2syTEljVkdTTGZKQm1sNTVfWE93ZUo4RkhVa2IzYXVmZjFKSVBOM1RvQndXVzZwQzVPa3c?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa3dHdllwYVNQTVVxUVlzLThOd2JESW5NNWJwTzhKaUhsMUZZM05oYUx1eHNINXR1alQtclBjQzNyeHlJYzlpa3JYRW91YU1rZlM0ekVpT2syTEljVkdTTGZKQm1sNTVfWE93ZUo4RkhVa2IzYXVmZjFKSVBOM1RvQndXVzZwQzVPa3c?oc=5",
+   "ta": "تسعير ChatGPT مقابل Claude: 500 دولار أمريكي للمحترفين مقابل 4 دولارات أمريكية/20 دولارًا أمريكيًا لواجهة برمجة التطبيقات [2026]"
   },
   {
    "id": "gn-anthropicexplainsclaudecodesqualitydrop3hit2026",
@@ -3993,7 +4139,8 @@
    "tags": [
     "Agents"
    ],
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FbFRybmtOZm9paW1XaEJ5Q1lpZ1gxMExWUDF2Q2N2X0FEakZKUkdBWXVBcjF1bWFfVnlzNnY2WFd1akVZa3VNZmJ2T0REV0UwUlpXdUhjdGlWYlF1M25iMmpvLWNQVUNLeC1feWJDNjI2Y3BfNGRoc1VFVQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FbFRybmtOZm9paW1XaEJ5Q1lpZ1gxMExWUDF2Q2N2X0FEakZKUkdBWXVBcjF1bWFfVnlzNnY2WFd1akVZa3VNZmJ2T0REV0UwUlpXdUhjdGlWYlF1M25iMmpvLWNQVUNLeC1feWJDNjI2Y3BfNGRoc1VFVQ?oc=5",
+   "ta": "الأنثروبيك تشرح انخفاض جودة كلود كود: 3% ضرب [2026]"
   },
   {
    "id": "hn-50872798",
@@ -4589,7 +4736,8 @@
    "tags": [
     "Agents"
    ],
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT0hRS0dZUFNxbzNseDJaS2hqdkNaeFd3TV8wUXp1SDF5YUt5QlBCVUx3dTNqOF9EU0t6dXBMSTJVMjAzcmc5Y2Z5dXN1WXp1M3F2cjQ3bHc4Uks2V252T0lUemRmTnJlMm9PdENRREpIc29XNXNmYWJIMHMyUTh2dUhKaFhlY2ZDdGxOWEpXNA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT0hRS0dZUFNxbzNseDJaS2hqdkNaeFd3TV8wUXp1SDF5YUt5QlBCVUx3dTNqOF9EU0t6dXBMSTJVMjAzcmc5Y2Z5dXN1WXp1M3F2cjQ3bHc4Uks2V252T0lUemRmTnJlMm9PdENRREpIc29XNXNmYWJIMHMyUTh2dUhKaFhlY2ZDdGxOWEpXNA?oc=5",
+   "ta": "ChatGPT Plus Vs Pro: ما الذي تحصل عليه مع خطط الاشتراك باهظة الثمن هذه؟"
   },
   {
    "id": "yt-c0Q4TW7bVcY",
@@ -4679,7 +4827,8 @@
    "tags": [
     "Agents"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rWFFmeW5aZ3drSDhVdHM5YkZIRkVTZmo3ZWZBS0tackhuWFMzeEN4MG4tMnhGa1B0eFJpNHhxN1BOS3Zhczhj?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rWFFmeW5aZ3drSDhVdHM5YkZIRkVTZmo3ZWZBS0tackhuWFMzeEN4MG4tMnhGa1B0eFJpNHhxN1BOS3Zhczhj?oc=5",
+   "ta": "تسعير GLM لعام 2026: أسعار API وخطة ترميز بقيمة 18 دولارًا ونماذج مجانية"
   },
   {
    "id": "gn-deepseekvschatgpt2026comparisonverdict",
@@ -4691,7 +4840,8 @@
    "tags": [
     "Agents"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUzlHdWMwbUUxMlJGU2NwWTd2eHEzdkJsM1ZHdjVhNnJCX053UUE2cFd4azJjUkFZZERLR1NrZW5OLTZRTFZnZWFLS1UzVHF4VHc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUzlHdWMwbUUxMlJGU2NwWTd2eHEzdkJsM1ZHdjVhNnJCX053UUE2cFd4azJjUkFZZERLR1NrZW5OLTZRTFZnZWFLS1UzVHF4VHc?oc=5",
+   "ta": "DeepSeek vs ChatGPT: مقارنة وحكم 2026"
   },
   {
    "id": "gn-claudecodeeffortlevelswhattheydowhichtouse",
@@ -4703,7 +4853,8 @@
    "tags": [
     "Agents"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LQVJQNkxDc0xObFpNZG5SajlvbTBDRkwxdEtpTUpOT0F6WVZpTTJBX01ZdU0wbFR1R25RaXdEMng3Vmt6c0xOQVZiWXdoSmdRYlBNZW5sMk5KQQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LQVJQNkxDc0xObFpNZG5SajlvbTBDRkwxdEtpTUpOT0F6WVZpTTJBX01ZdU0wbFR1R25RaXdEMng3Vmt6c0xOQVZiWXdoSmdRYlBNZW5sMk5KQQ?oc=5",
+   "ta": "مستويات جهد كلود كود: ماذا يفعلون، وما الذي يجب استخدامه"
   },
   {
    "id": "gn-howmuchdoesaicostin2026thecompletepricingcomparison",
@@ -4715,7 +4866,8 @@
    "tags": [
     "Agents"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OMVVYdjlTQWNCRFM0elFCdWNIOU5pTm5KQUNOWGc4RjlqbUlHU2J3NjhiQk96UTNZYTJWSVFYUEU4bDhNU1ZRSnc0VnlTQjVQVXVKdA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OMVVYdjlTQWNCRFM0elFCdWNIOU5pTm5KQUNOWGc4RjlqbUlHU2J3NjhiQk96UTNZYTJWSVFYUEU4bDhNU1ZRSnc0VnlTQjVQVXVKdA?oc=5",
+   "ta": "ما هي تكلفة الذكاء الاصطناعي في عام 2026؟ مقارنة الأسعار الكاملة"
   },
   {
    "id": "gn-claudecodepricing2026planscostsfreetierguide",
@@ -4727,7 +4879,8 @@
    "tags": [
     "Agents"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WR0owTHpSUVJuU2dpS3JZUzZuTm5UTG9LZWxERU5lV3ZOVVNIdncxU29LZ2VvTGJtd3p6aUZWbDNRbGpFNjkxVHJ5c0gxd3FZZmc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WR0owTHpSUVJuU2dpS3JZUzZuTm5UTG9LZWxERU5lV3ZOVVNIdncxU29LZ2VvTGJtd3p6aUZWbDNRbGpFNjkxVHJ5c0gxd3FZZmc?oc=5",
+   "ta": "تسعير كود كلود 2026: الخطط والتكاليف ودليل المستوى المجاني"
   },
   {
    "id": "gn-kimipricing2026plansapicostsfreetier",
@@ -4739,7 +4892,8 @@
    "tags": [
     "Agents"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ZUWVuVmFDM3VaOVdtNFItYkczaVZST2ZiOXYySzBWQVhCaWlGa2pidzVreUdEbGxYeVF2MERuZkdWcV85Qk4tbA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ZUWVuVmFDM3VaOVdtNFItYkczaVZST2ZiOXYySzBWQVhCaWlGa2pidzVreUdEbGxYeVF2MERuZkdWcV85Qk4tbA?oc=5",
+   "ta": "تسعير Kimi 2026: الخطط وتكاليف واجهة برمجة التطبيقات والطبقة المجانية"
   },
   {
    "id": "gn-claudesonnet55pricebenchmarksandwhogetsit",
@@ -4751,7 +4905,8 @@
    "tags": [
     "Agents"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ldU84YncyWEp0dDVCRmR3Z0JkNnE1MFJmZEtNZ29GYWVMOVZSdmN6Q1hmZFhzQU41bE1UckxaV1I2VG9WVlFpWDBXQTdnaDg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ldU84YncyWEp0dDVCRmR3Z0JkNnE1MFJmZEtNZ29GYWVMOVZSdmN6Q1hmZFhzQU41bE1UckxaV1I2VG9WVlFpWDBXQTdnaDg?oc=5",
+   "ta": "كلود سونيت 5.5: السعر والمعايير ومن يحصل عليه"
   },
   {
    "id": "hn-50863489",
@@ -4788,6 +4943,19 @@
    "ta": "ما هو الكود المفتوح؟ شرح وكيل ترميز الذكاء الاصطناعي المجاني والمفتوح المصدر"
   },
   {
+   "id": "gn-opencodegovsclinepassvskilopass10to199",
+   "cat": "agents",
+   "src": "shattered.io",
+   "ts": "2026-12-12T06:07:02Z",
+   "t": "OpenCode Go vs ClinePass vs Kilo Pass: $10 to $199",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ3c2cUk5dE9TVmJpc1NsUnFQWEVxYUNuNHhWeXhiMlB0NUZjXzRfTmwzLUNUQmM0ZVR3bk1uMTA3WjNoQm5BXzV3Qzd6WGdTQmp6YWF2SkdnaXZVZUptN1ZyZjlIa2xZamhuMFhneVNTNFhmX1ZNTVlUNkpnaWNUMU5pbjJFT2VMSFlZ?oc=5",
+   "ta": "OpenCode Go وClinePass وKilo Pass: من 10 دولارات إلى 199 دولارًا"
+  },
+  {
    "id": "hn-50862852",
    "cat": "arch",
    "src": "Hacker News",
@@ -4800,192 +4968,6 @@
    "url": "https://eprint.iacr.org/2026/3187",
    "url2": "https://news.ycombinator.com/item?id=50862852",
    "ta": "خوارزمية زمنية أسية لللوغاريتم المنفصل للمنحنى الإهليلجي"
-  },
-  {
-   "id": "gn-cursorvsclaudecode8vs20entryplans2026",
-   "cat": "agents",
-   "src": "shattered.io",
-   "ts": "2026-12-12T03:55:22Z",
-   "t": "Cursor vs Claude Code: $8 vs $20 Entry Plans [2026]",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1WXZCOEFPbWJld2JvclBQTjF3OGxkcC1qa002RklSUUF1WVc4ei1vSlI3S2swSVBYZXdhUGd1T2pUVmlHbWdNRW8wbFNIbGlDdXkyYzhuUUJaT0hI?oc=5"
-  },
-  {
-   "id": "gh-1493468849",
-   "cat": "agents",
-   "src": "GitHub",
-   "ts": "2026-12-12T03:51:51Z",
-   "t": "hejingzhouai/geminidock: GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Cl…",
-   "s": "549 نجمة، لغة Python",
-   "tags": [
-    "جديد كلياً"
-   ],
-   "url": "https://github.com/hejingzhouai/geminidock",
-   "ta": "hejingzhouai/geminidock: GeminiDock: تحويل Gemini.app الأصلي لنظام التشغيل MacOS (وضع المهمة) إلى خلفية نقية ووكيل فرعي لواجهة سطر الأوامر (CLI) المنبثقة الصفرية وMCP لـ Antigravity / Codex / Cl...",
-   "h": "ربط Gemini كـ MCP agent",
-   "x": "أداة Python لتحويل Gemini لنظام MCP خفي يعمل في الخلفية بدون نوافذ.",
-   "tg": [
-    "MCP",
-    "Python",
-    "AI"
-   ],
-   "tp": "mcp"
-  },
-  {
-   "id": "gh-1493461274",
-   "cat": "agents",
-   "src": "GitHub",
-   "ts": "2026-12-12T03:41:07Z",
-   "t": "Joker-x-dev/DeftHand: An all-purpose phone agent: describe what you want and it operates your phone, or automat…",
-   "s": "89 نجمة، لغة Kotlin",
-   "tags": [
-    "جديد كلياً"
-   ],
-   "url": "https://github.com/Joker-x-dev/DeftHand"
-  },
-  {
-   "id": "hn-50862399",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-12T03:38:42Z",
-   "t": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-   "s": "20 نقطة، 3 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://rdui.app",
-   "url2": "https://news.ycombinator.com/item?id=50862399",
-   "ta": "إظهار HN: RDUI – وضع الحماية لانتشار التفاعل (WebGPU)",
-   "h": "تجارب Reaction Diffusion بالـ WebGPU",
-   "x": "أداة تفاعلية لرؤية تفاعلات الأشكال هندسياً باستخدام متصفحك وكارت الشاشة.",
-   "tg": [
-    "WebGPU",
-    "Sandbox",
-    "Design"
-   ],
-   "tp": "oss"
-  },
-  {
-   "id": "yt--HajZWdnZ-s",
-   "cat": "reels",
-   "src": "YouTube",
-   "ts": "2026-12-12T02:06:52Z",
-   "t": "This is blowing my mind (GPT-6.3 Astra)",
-   "s": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://future…",
-   "tags": [
-    "Matt Wolfe"
-   ],
-   "url": "https://www.youtube.com/shorts/-HajZWdnZ-s",
-   "ta": "هذا يذهلني (GPT-6.3 Astra)",
-   "sa": "مشاركة آخر الأخبار والتطورات في مجال الذكاء الاصطناعي اكتشف المزيد: 🛠️ اكتشف أدوات وأخبار الذكاء الاصطناعي: https://futuretools.io/ 📰 النشرة الإخبارية الأسبوعية: https://future…"
-  },
-  {
-   "id": "hn-50861843",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-12T02:04:11Z",
-   "t": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
-   "s": "24 نقطة، 3 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://blue-continuum.com/the-invention-of-immortality",
-   "url2": "https://news.ycombinator.com/item?id=50861843",
-   "ta": "توقعت رواية ريموند روسيل الصادرة عام 1914 عصر القيامة الرقمية"
-  },
-  {
-   "id": "gn-llmvsslm5xcheapertokensandwhensmallwins",
-   "cat": "agents",
-   "src": "shattered.io",
-   "ts": "2026-12-12T01:40:46Z",
-   "t": "LLM vs SLM: 5x Cheaper Tokens and When Small Wins",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTXcwbUVSOG9mM2NFSnQyMzVJc3ByREFZbzRvclBBbTJvczdzaE9yMWtzZlM4NjFUbXBYQ3lSRzdNMzJVSHEwSDRyaWdlQ2pkZ1JlelUyZy1WV1JzT0ZmdXV1aFNBSm9zT2VKUVZGN0d1QmNyNkpJOTIxdlFHLUxYd1M5ZGU1bWFPWGw4cnRfNi0?oc=5",
-   "ta": "LLM مقابل SLM: 5x رموز أرخص وعندما يفوز الصغيرة",
-   "h": "مقارنة LLM و SLM وتوفير التكاليف",
-   "x": "استخدام النماذج الصغيرة SLM يوفر 5 أضعاف التكلفة في مهام الأسمدة البرمجية.",
-   "tg": [
-    "LLM",
-    "SLM",
-    "AI"
-   ],
-   "tp": "news"
-  },
-  {
-   "id": "hn-50861666",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-12T01:34:36Z",
-   "t": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-   "s": "86 نقطة، 29 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://eraofai.org/",
-   "url2": "https://news.ycombinator.com/item?id=50861666",
-   "ta": "عرض HN: عصر الذكاء الاصطناعي: جدول زمني مفتوح للذكاء الاصطناعي منذ عام 1700"
-  },
-  {
-   "id": "hn-50861594",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-12T01:22:24Z",
-   "t": "Biology · Left to Solve",
-   "s": "31 نقطة، 15 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://lefttosolve.com/biology",
-   "url2": "https://news.ycombinator.com/item?id=50861594",
-   "ta": "علم الأحياء · اليسار للحل"
-  },
-  {
-   "id": "af-ttpssimonwillisonnet2026Dec11addinggraphqlsupporttodatasette",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-12-11T23:52:35Z",
-   "t": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-   "ta": "إضافة دعم GraphQL إلى Datasette وتجميع الاستعلامات باستخدام Datasette Agent (يوم Advent 11)",
-   "h": "دعم GraphQL في Datasette الـ Agent",
-   "x": "فهم كيفية دمج GraphQL وتجميع الـ Queries باستخدام Datasette Agent في مشاريعك الذكية.",
-   "tg": [
-    "GraphQL",
-    "Datasette",
-    "Agents"
-   ],
-   "tp": "agents"
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Dec11gpt63astra",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-12-11T22:30:41Z",
-   "t": "GPT-6.3 Astra",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-   "ta": "جي بي تي-6.3 أسترا",
-   "h": "إطلاق نموذج GPT-6.3 Astra الجديد",
-   "x": "تعرف على قدرات نموذج GPT-6.3 Astra المطور وكيف يغير قواعد اللعبة في الـ AI.",
-   "tg": [
-    "OpenAI",
-    "GPT-6.3",
-    "Astra"
-   ],
-   "tp": "agents"
   }
  ]
 }
