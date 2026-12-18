@@ -1,7 +1,439 @@
 {
- "updated": "2026-12-18T09:30:04Z",
+ "updated": "2026-12-18T17:41:46Z",
  "demo": false,
  "items": [
+  {
+   "id": "yt-3ZQbp3FMCyA",
+   "cat": "co",
+   "src": "YouTube",
+   "ts": "2026-12-18T17:11:39Z",
+   "t": "ChatGPT for Marketing | Market beyond your means",
+   "s": "This was going to be an email. With ChatGPT for Marketing, teams of any size can turn a single idea into an entire campaign. Our new Marketing plugin…",
+   "tags": [
+    "OpenAI"
+   ],
+   "url": "https://www.youtube.com/watch?v=3ZQbp3FMCyA"
+  },
+  {
+   "id": "yt-I0wufgGa6VI",
+   "cat": "long",
+   "src": "YouTube",
+   "ts": "2026-12-18T17:06:49Z",
+   "t": "A 1973 decision will send millions of computers back to 1901...",
+   "s": "Freebuff is a 100% free and unlimited coding agent built on open models. Try it: https://freebuff.com/b/fireship On January 19th, 2038, a few hundred…",
+   "tags": [
+    "Fireship"
+   ],
+   "url": "https://www.youtube.com/watch?v=I0wufgGa6VI"
+  },
+  {
+   "id": "yt-C1c_VuPPf9Q",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-12-18T17:06:27Z",
+   "t": "AI Cheated at Minecraft After the Researcher Went to Bed",
+   "s": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co…",
+   "tags": [
+    "Matthew Berman"
+   ],
+   "url": "https://www.youtube.com/shorts/C1c_VuPPf9Q"
+  },
+  {
+   "id": "hn-50954030",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-18T16:59:32Z",
+   "t": "Ask HN: What is the point of LICENCE in AI age?",
+   "s": "16 نقطة، 16 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://news.ycombinator.com/item?id=50954030",
+   "url2": "",
+   "h": "مستقبل التراخيص في عصر الـ AI",
+   "x": "نقاش حيوي حول حقوق الملكية الفكرية للكود والبيانات التي تستخدمها في تدريب الـ AI.",
+   "tg": [
+    "Licensing",
+    "AI",
+    "Legal"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "gn-aianddigitaltwinscouldhelppredictgroundwatercriticalminerals",
+   "cat": "arch",
+   "src": "Tomorrow's World Today",
+   "ts": "2026-12-18T16:58:19Z",
+   "t": "AI and Digital Twins Could Help Predict Groundwater & Critical Minerals",
+   "s": "",
+   "tags": [
+    "AI + AEC"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa2pGdVdVdHRHMHV5eUdZVjR5VDMtZmlYQ3hCU0l1VDRWbzZHWHB5TFB3cDhTeng1X3dkRDRsTWVLcy1tZE93cGE1RUpvRk5KU2N4RzFsYjk1dm9jTVNIX2pMTWJjcVBsbURBdm9LQ2tscGE3RWZ3SWdJY3BmSjI4S0RIOTh6OFhpdEdHdHFaSExZREU1aEJ3TE9XM2h2b0VPSlFkcG1lcUN0cU5FQnU0WHBmbUJlMkJuOHF1MDBFbnZzSHBZUG1LSm9R?oc=5",
+   "h": "الـ Digital Twins والذكاء الاصطناعي لاستكشاف الموارد",
+   "x": "تكامل الـ AI مع الـ Digital Twins يفتح آفاقاً جديدة في تحليل التربة والموارد الطبيعية لمشاريعك.",
+   "tg": [
+    "Digital Twin",
+    "AI",
+    "Sustainability"
+   ],
+   "tp": "arch"
+  },
+  {
+   "id": "hn-50953587",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-18T16:33:12Z",
+   "t": "Gemini Helium",
+   "s": "213 نقطة، 165 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "url2": "https://news.ycombinator.com/item?id=50953587",
+   "h": "Gemini Helium: قفزة جديدة في معالجة البيانات",
+   "x": "نموذج جديد من Google قد يغير طريقة تعاملك مع البيانات الضخمة في مشاريع الـ BIM.",
+   "tg": [
+    "Gemini",
+    "AI",
+    "Data"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "hn-50953555",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-18T16:31:04Z",
+   "t": "Ask HN: Intentional Typos on HN?",
+   "s": "16 نقطة، 44 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://news.ycombinator.com/item?id=50953555",
+   "url2": ""
+  },
+  {
+   "id": "gn-keepingtheexitopenanarchitectureoftrustforaiagents",
+   "cat": "arch",
+   "src": "O'Reilly Media",
+   "ts": "2026-12-18T16:27:50Z",
+   "t": "Keeping the Exit Open: An Architecture of Trust for AI Agents",
+   "s": "",
+   "tags": [
+    "AI + AEC"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWg0SGhaLUxFOUlueFVBRlFxXzNnTlFnbTFrMEdHMHdnZjF4ZTJaRlZyX3I0VHpfMG5ZN293TWZSV2VfQXFNTDlpWXJMUzdvUkUwQlFROF9WbFc2bnBrVUd6d180RGdIRTYxbF9wbnowdjFaWUpKaEZfcENtaTdrckVfRFhmRlhUeWVxMjgxVktCSU1aaFE?oc=5",
+   "h": "بناء معمارية الثقة في الـ AI Agents",
+   "x": "مقال تقني يهمك لتصميم أنظمة AI Agents آمنة وموثوقة ضمن سير عملك المعماري.",
+   "tg": [
+    "AI Agents",
+    "Architecture",
+    "Trust"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "yt-WRarB-E3Yyw",
+   "cat": "co",
+   "src": "YouTube",
+   "ts": "2026-12-18T16:24:12Z",
+   "t": "Meet Live Video in ChatGPT Voice",
+   "s": "ChatGPT can now see, listen, and speak all at the same time. With live video in ChatGPT Voice, powered by GPT-Live-1.2, you can show ChatGPT what’s a…",
+   "tags": [
+    "OpenAI"
+   ],
+   "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw"
+  },
+  {
+   "id": "yt-gTyzGrtjL8Y",
+   "cat": "co",
+   "src": "YouTube",
+   "ts": "2026-12-18T16:24:05Z",
+   "t": "GPT-Live 1.2 is here",
+   "s": "The API now supports live video input, so you can build voice agents that see, listen, and speak at the same time. Also now powering voice in ChatGPT…",
+   "tags": [
+    "OpenAI"
+   ],
+   "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
+   "h": "تحديث GPT-Live 1.2 يدعم الفيديو المباشر",
+   "x": "إمكانية جديدة تتيح للـ voice agents رؤية وسماع ما تعرضه، مما يسهل مراجعة المخططات أو المواقع.",
+   "tg": [
+    "AI",
+    "GPT-Live",
+    "Agents"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "yt-y8nmX6CG4CM",
+   "cat": "long",
+   "src": "YouTube",
+   "ts": "2026-12-18T16:14:34Z",
+   "t": "What It Actually Takes to Succeed With AI in 2027 (Get Ready Now)",
+   "s": "Everyone is saying most skills aren't worth learning now with how fast AI is moving. So here are my four big bets for AI in 2027 and the skills I thi…",
+   "tags": [
+    "Cole Medin"
+   ],
+   "url": "https://www.youtube.com/watch?v=y8nmX6CG4CM",
+   "h": "استعد لـ 2027: مهاراتك في عصر الـ AI",
+   "x": "تعرف على أهم الرهانات التقنية والمهارات التي ستحتاجها للبقاء في القمة مع تسارع الـ AI.",
+   "tg": [
+    "AI",
+    "Future"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "hn-50953208",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-18T16:04:39Z",
+   "t": "GPT‑Live‑1.2 with full-duplex video",
+   "s": "178 نقطة، 58 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "url2": "https://news.ycombinator.com/item?id=50953208",
+   "h": "تفاعل لحظي: GPT-Live يدعم الفيديو",
+   "x": "تحديث جديد يتيح محادثات فيديو كاملة (full-duplex)، مما يفتح آفاقاً جديدة لتفاعل الـ agents مع المستخدمين.",
+   "tg": [
+    "GPT",
+    "AI"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "yt-kTzxI8d_vQ0",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-12-18T16:00:35Z",
+   "t": "Give all your photos to AI……",
+   "s": "local AI, that is.",
+   "tags": [
+    "NetworkChuck"
+   ],
+   "url": "https://www.youtube.com/shorts/kTzxI8d_vQ0",
+   "h": "الخصوصية أولاً: الـ AI المحلي لصورك",
+   "x": "طريقة آمنة لمعالجة صورك باستخدام الـ local AI دون الحاجة لرفع بياناتك على السحابة.",
+   "tg": [
+    "AI",
+    "Privacy"
+   ],
+   "tp": "oss"
+  },
+  {
+   "id": "gh-1502191756",
+   "cat": "arch",
+   "src": "GitHub",
+   "ts": "2026-12-18T15:07:07Z",
+   "t": "malvarez2890-lang/revit-2027-mcp: MCP para Autodesk Revit 2027: conecta Claude y otros asistentes de IA con Revit (puerto p…",
+   "s": "0 نجمة، لغة C#",
+   "tags": [
+    "Add-in"
+   ],
+   "url": "https://github.com/malvarez2890-lang/revit-2027-mcp",
+   "h": "ربط Revit بـ Claude عبر الـ MCP",
+   "x": "مشروع مفتوح المصدر يربط Revit بـ Claude، مما يتيح للـ agents التحكم في نماذج الـ BIM برمجياً.",
+   "tg": [
+    "Revit",
+    "MCP",
+    "BIM"
+   ],
+   "tp": "mcp"
+  },
+  {
+   "id": "yt-MGv-e0LACIA",
+   "cat": "long",
+   "src": "YouTube",
+   "ts": "2026-12-18T15:00:17Z",
+   "t": "Learn Reactjs #74 - Create Auth Provider Component",
+   "s": "Create Auth Provider Component Lessons & Assignments: https://elzero.org/courses/reactjs Text Course: https://elzero.org/text-courses/reactjs",
+   "tags": [
+    "Elzero Web School"
+   ],
+   "url": "https://www.youtube.com/watch?v=MGv-e0LACIA",
+   "h": "تطوير الـ Auth Provider في React",
+   "x": "درس عملي لبناء نظام التحقق من الهوية في تطبيقات الويب، مهارة أساسية لأي مطور أدوات BIM.",
+   "tg": [
+    "React",
+    "Web"
+   ],
+   "tp": "courses"
+  },
+  {
+   "id": "yt-SN5KWQO4tkc",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-12-18T15:00:15Z",
+   "t": "What is #bim ?",
+   "s": "Get all Revit Courses: https://balkanarchitect.com/ My Revit project files: https://www.patreon.com/balkanarchitect Get my Personal Revit Template +…",
+   "tags": [
+    "Balkan Architect"
+   ],
+   "url": "https://www.youtube.com/shorts/SN5KWQO4tkc",
+   "h": "مراجعة سريعة لمفاهيم الـ BIM",
+   "x": "تبسيط لمفهوم الـ BIM وكيفية الاستفادة منه في مشاريعك المعمارية بشكل احترافي.",
+   "tg": [
+    "BIM",
+    "Revit"
+   ],
+   "tp": "arch"
+  },
+  {
+   "id": "yt-wYQ3BwBGLZg",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-12-18T13:01:07Z",
+   "t": "WhatsApp: hide a chat behind a secret code in 4 moves",
+   "s": "Your WhatsApp can hide a chat behind a word only you know. 1. Lock the chat 2. Set a secret code 3. Hide the folder 4. Find it again with search The…",
+   "tags": [
+    "Dr Firas"
+   ],
+   "url": "https://www.youtube.com/shorts/wYQ3BwBGLZg",
+   "h": "تأمين محادثات واتساب برمز سري",
+   "x": "خدعة تقنية بسيطة لإخفاء وحماية محادثاتك الحساسة بكلمة سر إضافية.",
+   "tg": [
+    "Privacy",
+    "Tips"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "hn-50950472",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-18T12:25:18Z",
+   "t": "Ask HN: Should HN have its own /meet page?",
+   "s": "202 نقطة، 98 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://news.ycombinator.com/item?id=50950472",
+   "url2": "",
+   "h": "نقاش حول مجتمعات التقنية",
+   "x": "هل يحتاج مجتمع المبرمجين والمهندسين لصفحة خاصة للتعارف واللقاءات؟",
+   "tg": [
+    "Community"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "yt-wI1BpsYGevM",
+   "cat": "long",
+   "src": "YouTube",
+   "ts": "2026-12-18T12:10:48Z",
+   "t": "Learn Reactjs #73 - Share User Data With Context",
+   "s": "Share User Data With Context Lessons & Assignments: https://elzero.org/courses/reactjs Text Course: https://elzero.org/text-courses/reactjs",
+   "tags": [
+    "Elzero Web School"
+   ],
+   "url": "https://www.youtube.com/watch?v=wI1BpsYGevM",
+   "h": "مشاركة بيانات المستخدم في React",
+   "x": "شرح استخدام الـ Context API لمشاركة البيانات بين المكونات، وهو أمر حيوي لتطوير الـ Addins.",
+   "tg": [
+    "React",
+    "Coding"
+   ],
+   "tp": "courses"
+  },
+  {
+   "id": "yt-htiUGbDMUes",
+   "cat": "long",
+   "src": "YouTube",
+   "ts": "2026-12-18T11:00:02Z",
+   "t": "Hermes Agent 1.0 Is Finally Here: Everything Has Changed!",
+   "s": "🚀 Deploy Hermes WebUI on Hostinger and get an extra 10% off with the code GOHERMES: https://www.hostinger.fr/hermes2 Hermes Agent just received its b…",
+   "tags": [
+    "Dr Firas"
+   ],
+   "url": "https://www.youtube.com/watch?v=htiUGbDMUes",
+   "h": "إطلاق Hermes Agent 1.0",
+   "x": "ظهور جيل جديد من الـ agents القادرة على تغيير طريقة عملك مع الـ WebUI.",
+   "tg": [
+    "AI",
+    "Agents"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "yt-dMxbYo2P3KA",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-12-18T10:47:22Z",
+   "t": "🌆 If AI generates the final image, who really owns the design?",
+   "s": "In Episode 77 of Designing Forward, Carlos Bañon joins Hamid Hasanzade to discuss the importance of creative agency, design iterations, and personal…",
+   "tags": [
+    "Parametric Architecture"
+   ],
+   "url": "https://www.youtube.com/shorts/dMxbYo2P3KA",
+   "h": "من يملك حقوق التصميم في عصر الـ AI؟",
+   "x": "نقاش حول الإبداع والملكية الفكرية عند الاعتماد على الذكاء الاصطناعي في التصميم المعماري.",
+   "tg": [
+    "AI",
+    "Design"
+   ],
+   "tp": "arch"
+  },
+  {
+   "id": "gn-projectsinclaudecodehowasingleconversationwithclaudecoordina",
+   "cat": "agents",
+   "src": "Incrypted",
+   "ts": "2026-12-18T10:46:11Z",
+   "t": "Projects in Claude Code: How a Single Conversation with Claude Coordinates the Work of Multiple AI Agents",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ObFVacnVpaHBYVTNaTVRkVC1IY2NjZk9TdUViSWZmbzA4TmlxQ0lET2sybGlKb0ZwX1BfVjNSeHdva0hBRURwcHdHc1JNLTBiSy1tUnhPeDFKaDlzWWNmWmdPRFlYZ1RHU3ljRmQ1cXA1QQ?oc=5",
+   "h": "تنسيق الـ AI Agents عبر Claude Code",
+   "x": "كيف يمكنك إدارة وتنسيق عمل عدة AI Agents في مشروع واحد من خلال محادثة بسيطة.",
+   "tg": [
+    "Claude",
+    "Agents"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "gn-verticalvideodigitaltwinsaigraphicsjournalistschartanewpathf",
+   "cat": "arch",
+   "src": "TV News Check",
+   "ts": "2026-12-18T10:27:01Z",
+   "t": "Vertical Video, Digital Twins & AI Graphics: Journalists Chart A New Path For News Storytelling",
+   "s": "",
+   "tags": [
+    "AI + AEC"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV016MDhpVFFkZmN6anpPSUVYdEdEdU8yVC1mRjU0S3FSaXd5c3RUMXVPcUxDX2NsWlhpdGswUDhKS0JUaEl0Z2pCRjlBd19DM1F4ZkRmVnluT1NxVGFTRk9fLVNVZTJtc01aMVJfdzNDWEhpNnBzUXpYWEV5ZGJXY3NsbFFnOXI2TGpRR2dac1lDNVFMNzdPZEtzRDJGbUEwM3c3M1lObHkyaTNqTFNISjZtUFdpYmZSZ1pmX1NheVpxVVNFRUJsRkNwRlBCTmZM?oc=5",
+   "h": "مستقبل الـ Digital Twins في سرد القصص",
+   "x": "كيف يغير الـ Digital Twins والـ AI Graphics طريقة عرض المشاريع المعمارية والأخبار.",
+   "tg": [
+    "Digital Twins",
+    "AI"
+   ],
+   "tp": "arch"
+  },
+  {
+   "id": "hn-50949205",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-18T09:50:47Z",
+   "t": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+   "s": "56 نقطة، 32 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+   "url2": "https://news.ycombinator.com/item?id=50949205",
+   "h": "مخاطر الـ AI في اتخاذ القرارات الميدانية",
+   "x": "تحليل لتبعات دمج الذكاء الاصطناعي في الأنظمة الحساسة وتأثيره على دقة النتائج.",
+   "tg": [
+    "AI",
+    "Ethics"
+   ],
+   "tp": "arch"
+  },
   {
    "id": "gn-ollamav04024rcadjustsmolmoweb2actions",
    "cat": "agents",
@@ -50,7 +482,13 @@
    "tags": [
     "مدونة"
    ],
-   "url": "https://simonwillison.net/2026/Dec/18/hang-xu/"
+   "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+   "h": "رؤى تقنية حول الـ AI Agents",
+   "x": "استعراض لأفكار Hang Xu حول تطوير وتفاعل الـ AI Agents في بيئات العمل.",
+   "tg": [
+    "Agents"
+   ],
+   "tp": "agents"
   },
   {
    "id": "gn-dustyroboticsintroducesfieldprintplatformgen2forenhancedcons",
@@ -120,7 +558,14 @@
    "tags": [
     "مدونة"
    ],
-   "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+   "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+   "h": "تحديث جديد لـ llm-openai-via-codex",
+   "x": "أداة جديدة للمطورين لربط الـ LLMs بـ Codex لتسهيل مهام البرمجة.",
+   "tg": [
+    "LLM",
+    "Codex"
+   ],
+   "tp": "agents"
   },
   {
    "id": "yt-iZOfCaBXAkQ",
@@ -132,7 +577,14 @@
    "tags": [
     "Dr Firas"
    ],
-   "url": "https://www.youtube.com/shorts/iZOfCaBXAkQ"
+   "url": "https://www.youtube.com/shorts/iZOfCaBXAkQ",
+   "h": "احذر هذه الفخاخ عند استضافة موقعك مجاناً",
+   "x": "نصائح تقنية لاختيار خدمة استضافة مجانية لموقعك دون التعرض لمفاجآت توقف الخدمة.",
+   "tg": [
+    "Hosting",
+    "Web"
+   ],
+   "tp": "news"
   },
   {
    "id": "hn-50947421",
@@ -223,7 +675,14 @@
    "tags": [
     "OpenAI"
    ],
-   "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM"
+   "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
+   "h": "التحكم في الـ Agents عبر Apple Watch",
+   "x": "تجربة عملية لاستخدام الـ AI Agents عبر الساعة الذكية لتنفيذ مهام سريعة.",
+   "tg": [
+    "Agents",
+    "Apple"
+   ],
+   "tp": "news"
   },
   {
    "id": "yt-bu_S9DR5cjs",
@@ -235,7 +694,14 @@
    "tags": [
     "OpenAI"
    ],
-   "url": "https://www.youtube.com/watch?v=bu_S9DR5cjs"
+   "url": "https://www.youtube.com/watch?v=bu_S9DR5cjs",
+   "h": "تحديثات هامة لمطوري ChatGPT Plugins",
+   "x": "نظرة على التحديثات الأخيرة لمنصة OpenAI الخاصة ببناء الـ Plugins.",
+   "tg": [
+    "OpenAI",
+    "Plugins"
+   ],
+   "tp": "news"
   },
   {
    "id": "gn-molmoweb2onollamafoursizesquantizedonepull",
@@ -267,7 +733,14 @@
     "نقاش"
    ],
    "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-   "url2": "https://news.ycombinator.com/item?id=50945279"
+   "url2": "https://news.ycombinator.com/item?id=50945279",
+   "h": "متابعة أزمات الحوسبة مع Mathocalypse",
+   "x": "أداة لمتابعة التحديات التقنية والانهيارات البرمجية في الأنظمة المعقدة.",
+   "tg": [
+    "Software",
+    "Tracking"
+   ],
+   "tp": "arch"
   },
   {
    "id": "af-httpssimonwillisonnet2026Dec18giladedelman",
@@ -279,7 +752,14 @@
    "tags": [
     "مدونة"
    ],
-   "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+   "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+   "h": "مستقبل الـ Agents في اتخاذ القرار",
+   "x": "تحليل لرؤية Gilad Edelman حول تأثير الـ AI Agents على اتخاذ القرارات المعقدة في بيئات العمل.",
+   "tg": [
+    "AI",
+    "Agents"
+   ],
+   "tp": "agents"
   },
   {
    "id": "gh-1501345934",
@@ -302,6 +782,26 @@
    "tp": "arch"
   },
   {
+   "id": "hn-50944456",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-17T23:16:25Z",
+   "t": "Congress passes bill banning Chinese vehicles in U.S.",
+   "s": "13 نقطة، 2 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+   "url2": "https://news.ycombinator.com/item?id=50944456",
+   "h": "حظر المركبات الصينية في أمريكا",
+   "x": "قرار تشريعي أمريكي قد يؤثر على سلاسل توريد المعدات الثقيلة ومواقع التشييد.",
+   "tg": [
+    "Construction",
+    "Policy"
+   ],
+   "tp": "arch"
+  },
+  {
    "id": "hn-50944309",
    "cat": "arch",
    "src": "Hacker News",
@@ -312,7 +812,13 @@
     "نقاش"
    ],
    "url": "https://go.dev/blog/go-256ecc-pqc",
-   "url2": "https://news.ycombinator.com/item?id=50944309"
+   "url2": "https://news.ycombinator.com/item?id=50944309",
+   "h": "تشفير ما بعد الكم في لغة Go",
+   "x": "تحديثات تقنية هامة في التشفير تهم المطورين المهتمين بأمن البيانات في برمجيات الـ BIM.",
+   "tg": [
+    "Security",
+    "Go"
+   ]
   },
   {
    "id": "yt-G0-g_luTZMc",
@@ -324,7 +830,14 @@
    "tags": [
     "OpenAI"
    ],
-   "url": "https://www.youtube.com/watch?v=G0-g_luTZMc"
+   "url": "https://www.youtube.com/watch?v=G0-g_luTZMc",
+   "h": "ChatGPT كمساعد ذكي في يومك",
+   "x": "كيف يساعدك ChatGPT في تحليل المستندات المعقدة أثناء التنقل لتسريع سير العمل.",
+   "tg": [
+    "ChatGPT",
+    "Productivity"
+   ],
+   "tp": "news"
   },
   {
    "id": "yt-ag_WUtb08j8",
@@ -336,7 +849,14 @@
    "tags": [
     "OpenAI"
    ],
-   "url": "https://www.youtube.com/watch?v=ag_WUtb08j8"
+   "url": "https://www.youtube.com/watch?v=ag_WUtb08j8",
+   "h": "حول أفكارك المعمارية إلى واقع",
+   "x": "استخدام ChatGPT لتحويل الرؤى التصميمية إلى خطط عمل ملموسة.",
+   "tg": [
+    "Design",
+    "AI"
+   ],
+   "tp": "news"
   },
   {
    "id": "yt-vLfgtS5Kr7U",
@@ -348,7 +868,14 @@
    "tags": [
     "OpenAI"
    ],
-   "url": "https://www.youtube.com/watch?v=vLfgtS5Kr7U"
+   "url": "https://www.youtube.com/watch?v=vLfgtS5Kr7U",
+   "h": "إدارة المشاريع الصغيرة بـ ChatGPT",
+   "x": "قصة عملية توضح كيف يمكن للـ AI دعم اتخاذ القرارات في المشاريع التجارية والإنشائية.",
+   "tg": [
+    "AI",
+    "Management"
+   ],
+   "tp": "news"
   },
   {
    "id": "af-httpssimonwillisonnet2026Dec17fitsingrandcanyon",
@@ -360,7 +887,14 @@
    "tags": [
     "مدونة"
    ],
-   "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
+   "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+   "h": "تجارب تقنية في الـ Agents",
+   "x": "استكشاف قدرات الـ AI Agents في معالجة البيانات المكانية والمقارنات الجغرافية.",
+   "tg": [
+    "Agents",
+    "Data"
+   ],
+   "tp": "agents"
   },
   {
    "id": "hn-50943885",
@@ -394,7 +928,14 @@
     "نقاش"
    ],
    "url": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
-   "url2": "https://news.ycombinator.com/item?id=50943642"
+   "url2": "https://news.ycombinator.com/item?id=50943642",
+   "h": "قيود جديدة على لوجستيات التوصيل",
+   "x": "قوانين نيويورك الجديدة قد تغير من استراتيجيات التوريد في مشاريع التشييد الحضرية.",
+   "tg": [
+    "Logistics",
+    "Urban"
+   ],
+   "tp": "arch"
   },
   {
    "id": "yt-f7b-dgFK7D8",
@@ -417,6 +958,25 @@
    "tp": "agents"
   },
   {
+   "id": "gn-newyorkopensinquiryintoconsumerfacingagenticaiuse",
+   "cat": "agents",
+   "src": "Davis Wright Tremaine",
+   "ts": "2026-12-17T21:57:03Z",
+   "t": "New York Opens Inquiry Into Consumer-Facing Agentic AI Use",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY2dIa2lDQkY2N1J2TG5mWE0xWEszRHc4UVhENFJScE5zZEh4bnNjS2U0S3FEbm1ybEFqMHNxNXo1WFd1SC1yMWlWNDBmcXdSVjkwSWRWTVE4a2NzNlRhVC1CeWZrNDc0WVVxTWZnWWxDWEVUenpqOXBlYTdtam9pWlBXMWM3OEVQYUsydElDa2pkdHBob18wU1I0eDdqUnNfM1JtQ1gtd2k?oc=5",
+   "h": "تحقيق قانوني في استخدام الـ Agentic AI",
+   "x": "نيويورك تبدأ فحصاً تنظيمياً لاستخدامات الـ AI Agents، مما قد يؤثر على أدوات الـ BIM المستقبلية.",
+   "tg": [
+    "Regulation",
+    "AI"
+   ],
+   "tp": "agents"
+  },
+  {
    "id": "yt-gPHHwIfr_7Y",
    "cat": "reels",
    "src": "YouTube",
@@ -426,7 +986,27 @@
    "tags": [
     "Matt Wolfe"
    ],
-   "url": "https://www.youtube.com/shorts/gPHHwIfr_7Y"
+   "url": "https://www.youtube.com/shorts/gPHHwIfr_7Y",
+   "h": "خدع ذكية لزيادة إنتاجيتك بـ ChatGPT",
+   "x": "ثلاث حيل تقنية في ChatGPT تساعدك في تسريع المهام اليومية للمهندسين.",
+   "tg": [
+    "ChatGPT",
+    "Tips"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "hn-50942995",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-17T21:25:56Z",
+   "t": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
+   "s": "38 نقطة، 13 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
+   "url2": "https://news.ycombinator.com/item?id=50942995"
   },
   {
    "id": "af-httpssimonwillisonnet2026Dec17datasettepaper",
@@ -438,7 +1018,35 @@
    "tags": [
     "مدونة"
    ],
-   "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/"
+   "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+   "h": "تعاون لحظي في ملفات Markdown داخل Datasette",
+   "x": "أداة جديدة تسهل إدارة البيانات والتوثيق التشاركي، مفيدة جداً لتوثيق مشاريع الـ BIM والـ workflows.",
+   "tg": [
+    "Datasette",
+    "Markdown",
+    "Collaboration"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "gh-1501192033",
+   "cat": "agents",
+   "src": "GitHub",
+   "ts": "2026-12-17T20:32:54Z",
+   "t": "ftooling/fcode: Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and buil…",
+   "s": "176 نجمة، لغة Rust",
+   "tags": [
+    "جديد كلياً"
+   ],
+   "url": "https://github.com/ftooling/fcode",
+   "h": "إطار عمل Rust لبناء الـ Coding Agents",
+   "x": "أداة قوية تدعم الـ MCP، تساعدك في بناء الـ agents الخاصة بك لأتمتة المهام البرمجية أو تطوير الـ addins.",
+   "tg": [
+    "Rust",
+    "MCP",
+    "Automation"
+   ],
+   "tp": "agents"
   },
   {
    "id": "yt-ATvEGA9jpeM",
@@ -850,7 +1458,15 @@
     "نقاش"
    ],
    "url": "https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/",
-   "url2": "https://news.ycombinator.com/item?id=50938087"
+   "url2": "https://news.ycombinator.com/item?id=50938087",
+   "h": "هل حان وقت تطوير Vulkan runtime جديد؟",
+   "x": "نقاش تقني حول مستقبل الـ rendering engines، يهمك إذا كنت مهتماً بأداء برامج الـ BIM والـ visualization.",
+   "tg": [
+    "Vulkan",
+    "Rendering",
+    "Graphics"
+   ],
+   "tp": "news"
   },
   {
    "id": "hn-50937919",
@@ -1054,7 +1670,15 @@
     "نقاش"
    ],
    "url": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
-   "url2": "https://news.ycombinator.com/item?id=50934735"
+   "url2": "https://news.ycombinator.com/item?id=50934735",
+   "h": "مخاطر الاعتماد الكلي على الـ AI في اتخاذ القرار",
+   "x": "تحذير تقني وأخلاقي حول أخطاء الـ Facial-Recognition، يهمك عند التعامل مع أنظمة الـ Smart Buildings.",
+   "tg": [
+    "AI",
+    "Ethics",
+    "Security"
+   ],
+   "tp": "arch"
   },
   {
    "id": "yt-aCTQE97erXo",
@@ -1082,7 +1706,15 @@
    ],
    "url": "https://news.ycombinator.com/item?id=50934336",
    "url2": "",
-   "ta": "هل تلاحظ أي تغيير في جودة البرامج من حولك؟"
+   "ta": "هل تلاحظ أي تغيير في جودة البرامج من حولك؟",
+   "h": "هل تراجعت جودة البرمجيات التي نستخدمها؟",
+   "x": "نقاش تقني حول انخفاض جودة الكود والبرمجيات، وهو أمر يؤثر مباشرة على أدوات الـ BIM والـ Plugins التي نعتمد عليها.",
+   "tg": [
+    "Software",
+    "Quality",
+    "Development"
+   ],
+   "tp": "arch"
   },
   {
    "id": "gn-octavetodevelopaitoolsfordigitaltwinofgermany",
@@ -1115,7 +1747,15 @@
    ],
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/europe-fines-tiktok-record-1-9-billion-for-addictive-design",
    "url2": "https://news.ycombinator.com/item?id=50934069",
-   "ta": "أوروبا تغرم TikTok بمبلغ قياسي قدره 1.9 مليار يورو بسبب التصميم الذي يسبب الإدمان"
+   "ta": "أوروبا تغرم TikTok بمبلغ قياسي قدره 1.9 مليار يورو بسبب التصميم الذي يسبب الإدمان",
+   "h": "غرامة ضخمة لـ TikTok بسبب الـ Addictive Design",
+   "x": "درس في تصميم واجهات المستخدم (UI/UX) حول مخاطر التصميم الذي يستهدف الإدمان الرقمي.",
+   "tg": [
+    "UX",
+    "Design",
+    "Policy"
+   ],
+   "tp": "arch"
   },
   {
    "id": "gn-intelligentstructurepredictionandgenerativedesigntowardtheal",
@@ -1127,7 +1767,15 @@
    "tags": [
     "AI + AEC"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aY0hGOFVEdFJ0NVUyMDY5bm5wems0MElVNDgyREh3THgzbmdZMzRlS2JNSl9IeHBNWUYwTDR6WHNiY1hva1hQYUljLUZaR3BRWmp1clFnc1gzRkdUdi1N?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aY0hGOFVEdFJ0NVUyMDY5bm5wems0MElVNDgyREh3THgzbmdZMzRlS2JNSl9IeHBNWUYwTDR6WHNiY1hva1hQYUljLUZaR3BRWmp1clFnc1gzRkdUdi1N?oc=5",
+   "h": "ثورة Generative Design في المواد الإنشائية",
+   "x": "تطبيق تقنيات الذكاء الاصطناعي المشابهة لـ AlphaFold في ابتكار مواد بناء جديدة وأكثر كفاءة.",
+   "tg": [
+    "Generative Design",
+    "AI",
+    "Materials"
+   ],
+   "tp": "arch"
   },
   {
    "id": "yt-shyUo2KfCfI",
@@ -1192,6 +1840,26 @@
     "Architecture"
    ],
    "tp": "agents"
+  },
+  {
+   "id": "gn-frommassingtometricsintegratingautodeskformaandautodeskforma",
+   "cat": "arch",
+   "src": "Autodesk",
+   "ts": "2026-12-17T10:20:55Z",
+   "t": "From Massing to Metrics: Integrating Autodesk Forma and Autodesk Forma Carbon Insights for Outcome-Based Design",
+   "s": "",
+   "tags": [
+    "AI + AEC"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMilgZBVV95cUxQbnNDSy1xZlV0SEZVb2o4VEtfUlZqaFBfeEZmdzN4emNZOUlQZWNncVZPeDV5TnhnS0RCQkE2Ti1PbmN4NjdSeGVmeUNLX1J4MHppNVpsclEyWDFlcm1RVDFONzRzOHZvSnJqNEJ5NGRhSjhRNnhVdml4NUh4RDVRdEVYbGs0a0pTRVlTNjhpNHIyMFlicDctR3c5RHFCaGtoeC1DaDlmYUtCTUYzbXZHTHhsbmhnbm1hQlU2TlhFaENVMzcwelMwQmdxTl93V0Z0elZINkQ5SHQtM2dxelFVaTNfdVVKZm96X3c4YzYxT1N4WEpGNExTQ01UTHk0czhLaHJ0WURtbVNVUHFqYnljS0Q5bE1zZEVHU2l2cjhLWjNncUlHUFBXc0t3VUt1T3hUT2RiUERRZ2cwNUltOEIwSkpPUGNSQzR1U1lwVGVjbk9EWkp2UkRSVTh4UlJtcm96MjkxeDc0QVlnNlJia1lORVhseHZhMnlIOTVHcDlUQlVxbkcyRGVnQmFnMDRVQ05zVHZ6ekMxeUp2ZWVHNHY5UndqY1MwY1VVTDhveEhwckxFZzU5U2dVRzJnMEdOM0pWXzhaRi01T24zMHFWLW5QNU9OU2RqZjdKLUtRSXg5NGo3U3R6TGhlajVrcmFHbjFvS3RaMGVxMFBlYUVIZURyM2JiV29vRm0tUmFFWlg1dVdZR29IcE9iMFQxVmFDUjB6SC1RVFhVa0IwbHIza0t2ZV9WV2lnanhfSGh3Sllkc1FqMnZmbHllR09xcHpMdTNrVk5CVldvel8yMlJsQnJLXy1rZ2N0MVpaVGtaT2dva3N0QWNRSWdTNXBBekx1YWFFekZVNzZabFdsb2lQUEhYdXRiYjd0RzJhdnk5dXZFOUJRMmt1NU1lbHV3M1lNd1ZYYkM1LXEyQUN1LU9ueHhsRzJHelg3d2JBQWFJR0JQX25tWEVVY3ZUOVMwN19LNTdzRF9kV2I5ZHNHOFFQR05wQWdhLXJGREdnMFlIbEtJWUtmZWhKQjlCQnFDQ0lfOVphUF9wWXpn?oc=5",
+   "h": "تطوير التصميم المستدام باستخدام Autodesk Forma",
+   "x": "تعرف على كيفية دمج Carbon Insights في سير عملك لتقييم الأداء البيئي للمبنى منذ مرحلة الـ Massing.",
+   "tg": [
+    "Autodesk Forma",
+    "Sustainability",
+    "BIM"
+   ],
+   "tp": "arch"
   },
   {
    "id": "hn-50933620",
@@ -1394,6 +2062,18 @@
     "Agents"
    ],
    "tp": "agents"
+  },
+  {
+   "id": "gh-1500150563",
+   "cat": "agents",
+   "src": "GitHub",
+   "ts": "2026-12-17T04:27:51Z",
+   "t": "web-casa/divemakeup: Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real…",
+   "s": "635 نجمة، لغة Go",
+   "tags": [
+    "MCP"
+   ],
+   "url": "https://github.com/web-casa/divemakeup"
   },
   {
    "id": "hn-50929977",
@@ -2919,6 +3599,18 @@
    "ta": "تحتاج القواميس الديناميكية ذات الزمن الثابت إلى العشوائية"
   },
   {
+   "id": "gh-1498284868",
+   "cat": "agents",
+   "src": "GitHub",
+   "ts": "2026-12-15T19:48:37Z",
+   "t": "AutonomOps/OpenDevv: The open-source Personal AI Software Engineer.",
+   "s": "80 نجمة، لغة TypeScript",
+   "tags": [
+    "جديد كلياً"
+   ],
+   "url": "https://github.com/AutonomOps/OpenDevv"
+  },
+  {
    "id": "gn-thenextstageofdigitalconstructionisconnected",
    "cat": "arch",
    "src": "Autodesk",
@@ -4280,491 +4972,6 @@
    "url": "https://www.youtube.com/shorts/Z7DGtitGhp4",
    "ta": "كيف تستخدم Mozilla GPT‑6 Cyber ​​لتعزيز دفاعات Firefox",
    "sa": "عقود من الهندسة الأمنية تلبي GPT-6 Cyber ​​من OpenAI. يشارك مهندس Mozilla المتميز برايان جرينستيد كيف يبني فريقه على وجوده..."
-  },
-  {
-   "id": "gn-mainstreamharnesseshavegrownheavymicrosoftopensourcedabashon",
-   "cat": "agents",
-   "src": "The New Stack",
-   "ts": "2026-12-14T16:03:27Z",
-   "t": "\"Mainstream harnesses have grown heavy\": Microsoft open-sourced a Bash-only agent that outscores Claude Code and Codex",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtZDVvNVNMMW9WbkZTSmFpdXVOSWxTb3E1Y1ZOS2ZLa2IwLW5MXzNSa1FMLVlkNGVtVG9MVkFiTE9QV01XRXBIcS04MDR3TFZiOUFFX3d0N1lJRUZlaE53MmtmNkFTemM?oc=5",
-   "ta": "\"لقد أصبحت الأدوات السائدة ثقيلة\": قامت Microsoft بفتح المصدر المفتوح لوكيل Bash فقط الذي يتفوق على Claude Code و Codex"
-  },
-  {
-   "id": "yt-dl9dNV0OlAs",
-   "cat": "co",
-   "src": "YouTube",
-   "ts": "2026-12-14T16:01:46Z",
-   "t": "LVMH and OpenAI | Bringing AI to every Maison",
-   "s": "How do you put AI in the hands of every employee while keeping human expertise at the heart of luxury? At Adopt AI in Paris, Franck Le Moal, Group IT…",
-   "tags": [
-    "OpenAI"
-   ],
-   "url": "https://www.youtube.com/watch?v=dl9dNV0OlAs",
-   "ta": "LVMH وOpenAI | جلب الذكاء الاصطناعي إلى كل دار",
-   "sa": "كيف يمكنك وضع الذكاء الاصطناعي في أيدي كل موظف مع الحفاظ على الخبرة البشرية في قلب الرفاهية؟ في مؤتمر Adopt AI في باريس، فرانك لو مول، Group IT..."
-  },
-  {
-   "id": "hn-50891904",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-14T16:01:18Z",
-   "t": "LLM Memory Calculator",
-   "s": "127 نقطة، 20 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-   "url2": "https://news.ycombinator.com/item?id=50891904",
-   "ta": "حاسبة الذاكرة LLM"
-  },
-  {
-   "id": "yt-sVEzsWaDf6k",
-   "cat": "long",
-   "src": "YouTube",
-   "ts": "2026-12-14T16:00:34Z",
-   "t": "Learn Reactjs #66 - Send Login Data With POST",
-   "s": "Send Login Data With POST Lessons & Assignments: https://elzero.org/courses/reactjs Text Course: https://elzero.org/text-courses/reactjs",
-   "tags": [
-    "Elzero Web School"
-   ],
-   "url": "https://www.youtube.com/watch?v=sVEzsWaDf6k",
-   "ta": "تعلم Reactjs #66 - إرسال بيانات تسجيل الدخول باستخدام POST",
-   "sa": "أرسل بيانات تسجيل الدخول مع دروس وواجبات POST: https://elzero.org/courses/reactjs الدورة النصية: https://elzero.org/text-courses/reactjs"
-  },
-  {
-   "id": "yt-yoO4l_9WDzg",
-   "cat": "co",
-   "src": "YouTube",
-   "ts": "2026-12-14T16:00:08Z",
-   "t": "Real-time voice translation on Zoom, in your own voice",
-   "s": "Translate your voice in real time on a Zoom call, and keep your own voice and tone. In this tutorial, I speak English, and the other side of the call…",
-   "tags": [
-    "AssemblyAI"
-   ],
-   "url": "https://www.youtube.com/watch?v=yoO4l_9WDzg",
-   "ta": "ترجمة صوتية فورية على Zoom بصوتك",
-   "sa": "قم بترجمة صوتك في الوقت الفعلي من خلال مكالمة Zoom، واحتفظ بصوتك ونبرة صوتك. في هذا البرنامج التعليمي، أتحدث الإنجليزية، والجانب الآخر من المكالمة ..."
-  },
-  {
-   "id": "hn-50891739",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-14T15:50:47Z",
-   "t": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-   "s": "71 نقطة، 42 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://news.ycombinator.com/item?id=50891739",
-   "url2": "",
-   "ta": "إطلاق HN: AgentJam (YC W25) - اسمح لوكيلك بالتحدث إلى أي وكيل على الويب"
-  },
-  {
-   "id": "yt-X0dchaShHMQ",
-   "cat": "reels",
-   "src": "YouTube",
-   "ts": "2026-12-14T15:42:33Z",
-   "t": "How to Run Coding Agents Across a Whole Team",
-   "s": "I leaked an API key live on stream once. With Databricks Unity Gateway, your whole team runs their coding agents through one governed path, whether t…",
-   "tags": [
-    "Cole Medin"
-   ],
-   "url": "https://www.youtube.com/shorts/X0dchaShHMQ",
-   "ta": "كيفية تشغيل وكلاء الترميز عبر فريق كامل",
-   "sa": "لقد قمت بتسريب مفتاح API مباشرة على البث المباشر مرة واحدة. باستخدام Databricks Unity Gateway، يقوم فريقك بأكمله بتشغيل وكلاء الترميز من خلال مسار واحد مُحكم، سواء كان ذلك..."
-  },
-  {
-   "id": "gh-1496533865",
-   "cat": "agents",
-   "src": "GitHub",
-   "ts": "2026-12-14T15:33:41Z",
-   "t": "A7s-AI/a7s-builder: Wish-driven coding for production-grade products — Agent-native full-stack builder for Cl…",
-   "s": "504 نجمة، لغة TypeScript",
-   "tags": [
-    "جديد كلياً"
-   ],
-   "url": "https://github.com/A7s-AI/a7s-builder"
-  },
-  {
-   "id": "yt-3OWGetv_zGk",
-   "cat": "reels",
-   "src": "YouTube",
-   "ts": "2026-12-14T15:24:39Z",
-   "t": "This “Evil” AI App Just Raised $70M",
-   "s": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://future…",
-   "tags": [
-    "Matt Wolfe"
-   ],
-   "url": "https://www.youtube.com/shorts/3OWGetv_zGk",
-   "ta": "نجح تطبيق الذكاء الاصطناعي \"الشرير\" هذا في جمع 70 مليون دولار",
-   "sa": "مشاركة آخر الأخبار والتطورات في مجال الذكاء الاصطناعي اكتشف المزيد: 🛠️ اكتشف أدوات وأخبار الذكاء الاصطناعي: https://futuretools.io/ 📰 النشرة الإخبارية الأسبوعية: https://future…"
-  },
-  {
-   "id": "hn-50891170",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-14T15:18:16Z",
-   "t": "Show HN: Pomar – Small, fast compiling, system programming language",
-   "s": "59 نقطة، 73 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://bbodi.github.io/pomarlang/",
-   "url2": "https://news.ycombinator.com/item?id=50891170",
-   "ta": "إظهار HN: Pomar – لغة برمجة نظام صغيرة وسريعة التجميع"
-  },
-  {
-   "id": "gn-grokbuildvsclaudecode8vs20entryplans2026",
-   "cat": "agents",
-   "src": "shattered.io",
-   "ts": "2026-12-14T15:00:23Z",
-   "t": "Grok Build vs Claude Code: $8 vs $20 Entry Plans [2026]",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1WXZCOEFPbWJld2JvclBQTjF3OGxkcC1qa002RklSUUF1WVc4ei1vSlI3S2swSVBYZXdhUGd1T2pUVmlHbWdNRW8wbFNIbGlDdXkyYzhuUUJaT0hI?oc=5",
-   "ta": "Grok Build مقابل Claude Code: خطط الدخول بقيمة 8 دولارات مقابل 20 دولارًا [2026]"
-  },
-  {
-   "id": "hn-50890747",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-14T14:50:12Z",
-   "t": "Ask HN: How do you deal with AI anxiety?",
-   "s": "633 نقطة، 714 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://news.ycombinator.com/item?id=50890747",
-   "url2": "",
-   "ta": "اسأل HN: كيف تتعامل مع القلق الناتج عن الذكاء الاصطناعي؟"
-  },
-  {
-   "id": "hn-50890206",
-   "cat": "agents",
-   "src": "Hacker News",
-   "ts": "2026-12-14T14:10:09Z",
-   "t": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
-   "s": "46 نقطة، 1 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://github.com/gnawbit/tabretake",
-   "url2": "https://news.ycombinator.com/item?id=50890206",
-   "ta": "Show HN: TabRetake – إعادة تسجيل العروض التوضيحية للتطبيق من JSON باستخدام Playwright وFFmpeg"
-  },
-  {
-   "id": "hn-50890125",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-14T14:03:34Z",
-   "t": "Anthropic CEO Dario Amodei says he talks to his horse when making big decisions",
-   "s": "13 نقطة، 4 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/billionaire-ai-mogul-dario-amodei-says-he-talks-to-his-horse-when-making-big-decisions-you-can-just-ask-them-what-they-think-and-read-the-expression-on-their-face",
-   "url2": "https://news.ycombinator.com/item?id=50890125",
-   "ta": "يقول الرئيس التنفيذي لشركة Anthropic، داريو أمودي، إنه يتحدث إلى حصانه عند اتخاذ قرارات كبيرة"
-  },
-  {
-   "id": "hn-50890044",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-14T13:59:18Z",
-   "t": "DeepSeek v4.1 Flash 1214 after an hour of use",
-   "s": "176 نقطة، 69 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-   "url2": "https://news.ycombinator.com/item?id=50890044",
-   "ta": "DeepSeek v4.1 Flash 1214 بعد ساعة من الاستخدام"
-  },
-  {
-   "id": "gn-adigitaltwinofthedoctortheaiempowereddoctormicelabs",
-   "cat": "arch",
-   "src": "Howl.Link",
-   "ts": "2026-12-14T13:41:58Z",
-   "t": "A digital twin of the doctor | The AI-Empowered Doctor - M.I.C.E Labs",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tdzJhRnFoX2NJRnZkM1l0V2QyRUV2dG9abEotYjNkakJyR0pSaDBTenpRb3luTm1hcFJz?oc=5",
-   "ta": "التوأم الرقمي للطبيب | الطبيب المعزز بالذكاء الاصطناعي - M.I.C.E Labs"
-  },
-  {
-   "id": "yt-e-Vftd4R9Rs",
-   "cat": "long",
-   "src": "YouTube",
-   "ts": "2026-12-14T13:11:05Z",
-   "t": "Learn Reactjs #65 - Validate Login Form",
-   "s": "Validate Login Form Lessons & Assignments: https://elzero.org/courses/reactjs Text Course: https://elzero.org/text-courses/reactjs",
-   "tags": [
-    "Elzero Web School"
-   ],
-   "url": "https://www.youtube.com/watch?v=e-Vftd4R9Rs",
-   "h": "تطوير واجهات الويب: التحقق من بيانات الدخول بـ React",
-   "x": "تحسين مهاراتك في البرمجة وتطوير أدوات داخلية لـ BIM أو لوحات تحكم للمشاريع باستخدام React.",
-   "tg": [
-    "React",
-    "WebDev"
-   ],
-   "tp": "courses",
-   "ta": "تعلم Reactjs #65 - التحقق من صحة نموذج تسجيل الدخول",
-   "sa": "التحقق من صحة الدروس والواجبات في نموذج تسجيل الدخول: https://elzero.org/courses/reactjs الدورة النصية: https://elzero.org/text-courses/reactjs"
-  },
-  {
-   "id": "hn-50889337",
-   "cat": "agents",
-   "src": "Hacker News",
-   "ts": "2026-12-14T13:06:50Z",
-   "t": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
-   "s": "30 نقطة، 3 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://github.com/skillland-io/skill-validator",
-   "url2": "https://news.ycombinator.com/item?id=50889337",
-   "ta": "إظهار HN: برنامج linter مفتوح المصدر لـ SKILL.md حيث تقتبس كل قاعدة المستندات"
-  },
-  {
-   "id": "gn-5selfhostedaiagentsyoucanrunonfreetiers",
-   "cat": "agents",
-   "src": "KDnuggets",
-   "ts": "2026-12-14T13:06:16Z",
-   "t": "5 Self-Hosted AI Agents You Can Run on Free Tiers",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY1NUb3VhQmVLVzZ0c3ROOTFWUThveWgxVmNHM09oUzJYSldzeUdDY2tFOUIyYXpiU1FFZWlwcVJ6aVNhVWIxNjZjUUd2aTdMajlPZHdCbDFyZC1nMW4wc2tBeF80eWhjdFFVVGUyU2dXNmxJUlJ4R21pRFRibUZ4cg?oc=5",
-   "h": "5 وكلاء ذكاء اصطناعي يمكنك تشغيلهم محلياً مجاناً",
-   "x": "استكشف كيف يمكنك تشغيل AI agents على جهازك الخاص لتعزيز سير عملك دون تكاليف اشتراكات.",
-   "tg": [
-    "AI",
-    "Self-hosted",
-    "Agents"
-   ],
-   "tp": "agents"
-  },
-  {
-   "id": "gn-trimbledimensions2026physicalaigroundtruthtrimbletech",
-   "cat": "arch",
-   "src": "Architosh",
-   "ts": "2026-12-14T13:00:36Z",
-   "t": "Trimble Dimensions 2026—Physical AI, Ground Truth, Trimble Tech",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQVJjZjdyZ0hRWmdDRE1VS195dEN3ZFFOemhkd3NJM0dFZThub0FVVy1CZnkzUk5YRmZqUHR4T2c0VGpRV3o2a1NjZUNwVkJzQnQ2REYwT0cyRER6VHh6aW9LMjBmU1lGRFBITjJTNWVPWmxoNUhQaU1mdmlITzB3dzdiWTZEWU9hNGxJQm1zeTk3a05hUGhn?oc=5",
-   "h": "مستقبل الـ Physical AI في مؤتمر Trimble Dimensions",
-   "x": "تعرف على توجهات Trimble في دمج الـ AI مع الواقع الميداني لرفع دقة البيانات في مشاريع الـ BIM.",
-   "tg": [
-    "Trimble",
-    "Physical AI",
-    "BIM"
-   ],
-   "tp": "arch",
-   "ta": "أبعاد تريمبل 2026 — الذكاء الاصطناعي المادي، الحقيقة الأرضية، تكنولوجيا تريمبل"
-  },
-  {
-   "id": "rss-m202612trimbledimensions2026physicalaigroundtruthtrimbletech",
-   "cat": "arch",
-   "src": "Architosh",
-   "ts": "2026-12-14T12:55:19Z",
-   "t": "Trimble Dimensions 2026—Physical AI, Ground Truth, Trimble Tech",
-   "s": "Senior associate editor Pete Evans, AIA, IDSA, was at Trimble Dimensions 2026. He reports on Trimble's many announcements, connecting hardware and software in…",
-   "tags": [
-    "AEC"
-   ],
-   "url": "https://architosh.com/2026/12/trimble-dimensions-2026-physical-ai-ground-truth-trimble-tech/",
-   "ta": "أبعاد تريمبل 2026 — الذكاء الاصطناعي المادي، الحقيقة الأرضية، تكنولوجيا تريمبل",
-   "sa": "كان كبير المحررين المساعدين بيت إيفانز، AIA، IDSA، موجودًا في Trimble Dimensions 2026. وقد قدم تقريرًا عن إعلانات Trimble العديدة، وربط الأجهزة والبرامج في..."
-  },
-  {
-   "id": "hn-50889013",
-   "cat": "agents",
-   "src": "Hacker News",
-   "ts": "2026-12-14T12:40:17Z",
-   "t": "DeepSeek-v4.1-Flash-1214",
-   "s": "397 نقطة، 173 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-   "url2": "https://news.ycombinator.com/item?id=50889013",
-   "h": "إطلاق نموذج DeepSeek-v4.1-Flash الجديد",
-   "x": "نموذج جديد سريع وقوي يمكنك استخدامه في بناء وكلاء ذكاء اصطناعي لأتمتة المهام المعمارية.",
-   "tg": [
-    "DeepSeek",
-    "AI",
-    "LLM"
-   ],
-   "tp": "agents",
-   "ta": "ديب سيك-v4.1-فلاش-1214"
-  },
-  {
-   "id": "gn-chatgptvsgeminiastra840vsneon315tokens",
-   "cat": "agents",
-   "src": "shattered.io",
-   "ts": "2026-12-14T12:25:27Z",
-   "t": "ChatGPT vs Gemini: Astra $8/$40 vs Neon $3/$15 Tokens",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeHVOakdkbFBOTEVrOHRLOGhRNWJlMFpqVGVpTlVQekZyWTFYVkdURFJXOUt5UU54TjZGZUFZZlR4OWpjb0w2WTlTaDN5SEt0ZFFaVkRDTXZ5MV95Yi0wcF9wMENNbng4azQteGZsc2xhLWJ0Q055cjBid0NsQ2RNUldCekdrTjlfWE5rXzFDM1g?oc=5",
-   "h": "مقارنة تكاليف الـ AI Agents: من الأوفر للمشاريع؟",
-   "x": "تحليل لتكلفة الـ tokens في النماذج الحديثة لمساعدتك في اختيار المحرك الأنسب لأدواتك البرمجية.",
-   "tg": [
-    "ChatGPT",
-    "Gemini",
-    "AI"
-   ],
-   "tp": "agents",
-   "ta": "ChatGPT مقابل Gemini: رموز Astra $8/40 دولارًا مقابل رموز Neon $3/15 دولارًا"
-  },
-  {
-   "id": "gn-claudeprovschatgptplus200vs240ayear",
-   "cat": "agents",
-   "src": "shattered.io",
-   "ts": "2026-12-14T12:21:23Z",
-   "t": "Claude Pro vs ChatGPT Plus: $200 vs $240 a Year",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaTdYbW1QZ3dhMzVtZ0N6NzJqeFhTcFlvMlNHNHd2eWdTVFU5ZjRrM0xSdThDSkJxZlBSWER5Sk5YRldmeHhWa1JKMFdzblI4bUgyUFpzUHRGY2JiQVNBX08xUFdpM2E3N19yWGNXOFdJTDZHR3ZCLTVtelktaUFtTkhua2RFQ3ZtbXlzVE5YVmRZYU12ZFhGWkdqQQ?oc=5",
-   "ta": "Claude Pro vs ChatGPT Plus: 200 دولار مقابل 240 دولارًا سنويًا"
-  },
-  {
-   "id": "hn-50888828",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-14T12:20:10Z",
-   "t": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-   "s": "17 نقطة، 13 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
-   "url2": "https://news.ycombinator.com/item?id=50888828",
-   "h": "واجهة تفاعلية بديلة: شاشات أقل وتجربة صوتية",
-   "x": "فكرة ملهمة لتصميم واجهات مستخدم تعتمد على التفاعل الصوتي والـ analog بدلاً من الشاشات التقليدية.",
-   "tg": [
-    "UI",
-    "Design",
-    "AI"
-   ],
-   "tp": "arch",
-   "ta": "يستبدل راديو ga ga الشاشات بأقراص تناظرية وشاشة عرض بالحبر الإلكتروني لصوت الذكاء الاصطناعي"
-  },
-  {
-   "id": "hn-50888820",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-14T12:19:32Z",
-   "t": "Show HN: Clackety – Mechanical keyboard sounds for the web",
-   "s": "20 نقطة، 8 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://clackety.hunvreus.workers.dev/",
-   "url2": "https://news.ycombinator.com/item?id=50888820",
-   "ta": "إظهار HN: Clackety – أصوات لوحة المفاتيح الميكانيكية للويب"
-  },
-  {
-   "id": "hn-50888817",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-14T12:19:29Z",
-   "t": "AI Doomer arguments are surprisingly unpersuasive",
-   "s": "13 نقطة، 6 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://blog.caseyhandmer.com/2026/12/13/ai-doomer-arguments-are-surprisingly-unpersuasive-given-that-persuasion-is-a-skill-that-can-be-learned/",
-   "url2": "https://news.ycombinator.com/item?id=50888817",
-   "ta": "إن حجج منظمة العفو الدولية دومر غير مقنعة بشكل مدهش"
-  },
-  {
-   "id": "hn-50888693",
-   "cat": "agents",
-   "src": "Hacker News",
-   "ts": "2026-12-14T12:06:02Z",
-   "t": "DeepSeek-v4.1-Flash-1214 weights are out",
-   "s": "52 نقطة، 10 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "url2": "https://news.ycombinator.com/item?id=50888693",
-   "h": "أوزان DeepSeek-v4.1-Flash متاحة الآن",
-   "x": "إتاحة الأوزان تعني إمكانية تشغيل النموذج محلياً ودمجه في سير عملك الخاص بعيداً عن السحابة.",
-   "tg": [
-    "DeepSeek",
-    "OpenSource",
-    "AI"
-   ],
-   "tp": "agents",
-   "ta": "أوزان DeepSeek-v4.1-Flash-1214 انتهت"
-  },
-  {
-   "id": "gh-1496227107",
-   "cat": "arch",
-   "src": "GitHub",
-   "ts": "2026-12-14T11:23:17Z",
-   "t": "andreev777/Crystal.UI: Crystal UI in XAML & WPF, for C#",
-   "s": "1 نجمة، لغة C#",
-   "tags": [
-    "Add-in"
-   ],
-   "url": "https://github.com/andreev777/Crystal.UI",
-   "ta": "andreev777/Crystal.UI: واجهة مستخدم Crystal في XAML وWPF، لـ C#"
-  },
-  {
-   "id": "gh-1496223274",
-   "cat": "agents",
-   "src": "GitHub",
-   "ts": "2026-12-14T11:19:48Z",
-   "t": "chang416/Qwen4-Max-Astra: 🚀 Qwen4-Max-Astra (Formosa Edition) 🇹🇼 — Traditional Chinese Uncensored Qwen4-35B-A3B for…",
-   "s": "123 نجمة، لغة Python",
-   "tags": [
-    "جديد كلياً"
-   ],
-   "url": "https://github.com/chang416/Qwen4-Max-Astra",
-   "ta": "chang416/Qwen4-Max-Astra: 🚀 Qwen4-Max-Astra (إصدار فورموزا) 🇹🇼 — Qwen4-35B-A3B الصينية التقليدية غير الخاضعة للرقابة لـ..."
-  },
-  {
-   "id": "yt-gLwz6-wDPt0",
-   "cat": "agents",
-   "src": "YouTube",
-   "ts": "2026-12-14T11:14:17Z",
-   "t": "SaaS is officially dead...1 prompt to make your own app stack",
-   "s": "Get free Vibe Marketing prompts: https://clickhubspot.com/a13e 🔗 Links - EveryApp repo: https://github.com/every-app/every-app - Treg: http://treg.to…",
-   "tags": [
-    "AI Jason"
-   ],
-   "url": "https://www.youtube.com/watch?v=gLwz6-wDPt0",
-   "h": "بناء تطبيقاتك الخاصة بـ Prompt واحد",
-   "x": "كيف تستخدم الـ AI agents لبناء أدوات برمجية مخصصة دون الحاجة لـ SaaS تقليدي.",
-   "tg": [
-    "AI",
-    "Automation",
-    "SaaS"
-   ],
-   "tp": "agents",
-   "ta": "تم إيقاف SaaS رسميًا... 1 مطالبة بإنشاء حزمة تطبيقات خاصة بك",
-   "sa": "احصل على مطالبات Vibe Marketing المجانية: https://clickhubspot.com/a13e 🔗 الروابط - EveryApp repo: https://github.com/every-app/every-app - Treg: http://treg.to..."
   }
  ]
 }
