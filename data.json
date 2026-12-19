@@ -1,7 +1,176 @@
 {
- "updated": "2026-12-19T16:59:33Z",
+ "updated": "2026-12-19T21:13:51Z",
  "demo": false,
  "items": [
+  {
+   "id": "yt-tHN9PTdXl9Y",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-12-19T20:45:26Z",
+   "t": "OpenAI Is SO Back",
+   "s": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co…",
+   "tags": [
+    "Matthew Berman"
+   ],
+   "url": "https://www.youtube.com/shorts/tHN9PTdXl9Y",
+   "ta": "لقد عاد OpenAI مرة أخرى",
+   "sa": "انضم إلى رسالتي الإخبارية للحصول على تحديثات منتظمة للذكاء الاصطناعي 👇🏼 https://forwardfuture.com روابطي 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co..."
+  },
+  {
+   "id": "hn-50968901",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-19T19:18:21Z",
+   "t": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+   "s": "147 نقطة، 23 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://news.ycombinator.com/item?id=50968901",
+   "url2": "",
+   "ta": "أخبر HN: LinkedIn يلجأ إلى الاحتيال لبيع قسط"
+  },
+  {
+   "id": "yt-cBwQhhIUJV8",
+   "cat": "long",
+   "src": "YouTube",
+   "ts": "2026-12-19T19:00:38Z",
+   "t": "Learn Reactjs #78 - Redirect To Profile After Login",
+   "s": "Redirect To Profile After Login Lessons & Assignments: https://elzero.org/courses/reactjs Text Course: https://elzero.org/text-courses/reactjs",
+   "tags": [
+    "Elzero Web School"
+   ],
+   "url": "https://www.youtube.com/watch?v=cBwQhhIUJV8",
+   "ta": "تعلم Reactjs #78 - إعادة التوجيه إلى الملف الشخصي بعد تسجيل الدخول",
+   "sa": "إعادة التوجيه إلى الملف الشخصي بعد تسجيل الدخول الدروس والواجبات: https://elzero.org/courses/reactjs الدورة النصية: https://elzero.org/text-courses/reactjs"
+  },
+  {
+   "id": "hn-50968602",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-19T18:51:14Z",
+   "t": "It's Time to Declaude",
+   "s": "145 نقطة، 4 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://twitter.com/ylecun/status/2134295429923676256",
+   "url2": "https://news.ycombinator.com/item?id=50968602",
+   "ta": "حان وقت الإلغاء"
+  },
+  {
+   "id": "hn-50968353",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-19T18:29:30Z",
+   "t": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+   "s": "561 نقطة، 213 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "url2": "",
+   "ta": "أخبر HN: يرفض Opus 5.5 العمل على أي كود \"مجاور للبيولوجيا\"."
+  },
+  {
+   "id": "yt-QCx9QmMSpAM",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-12-19T18:02:02Z",
+   "t": "After your AI cert, show 4 proofs: the portfolio recruiters actually look at",
+   "s": "Your AI certification is a promise. A recruiter wants proof. The stopwatch, the GitHub repo, the online page, the demo: all 4 proofs and their prompt…",
+   "tags": [
+    "Dr Firas"
+   ],
+   "url": "https://www.youtube.com/shorts/QCx9QmMSpAM",
+   "ta": "بعد الحصول على شهادة الذكاء الاصطناعي، اعرض 4 أدلة: ينظر إليها القائمون على التوظيف فعليًا",
+   "sa": "إن شهادة الذكاء الاصطناعي الخاصة بك هي وعد. المجند يريد دليلا. ساعة الإيقاف، ومستودع GitHub، والصفحة الإلكترونية، والعرض التوضيحي: جميع البراهين الأربعة وموجهاتها..."
+  },
+  {
+   "id": "hn-50967977",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-19T17:58:06Z",
+   "t": "Brilliant computer chip Diné weaving",
+   "s": "89 نقطة، 12 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+   "url2": "https://news.ycombinator.com/item?id=50967977",
+   "ta": "رقاقة الكمبيوتر الرائعة Diné النسيج"
+  },
+  {
+   "id": "gh-1503535719",
+   "cat": "arch",
+   "src": "GitHub",
+   "ts": "2026-12-19T17:50:21Z",
+   "t": "taqialdean/WireSensei: Intelligent wire search for Grasshopper. Discover compatible components, automate connect…",
+   "s": "1 نجمة، لغة C#",
+   "tags": [
+    "Add-in"
+   ],
+   "url": "https://github.com/taqialdean/WireSensei",
+   "ta": "taqialdean/WireSensei: البحث الذكي عن الأسلاك لـ Grasshopper. اكتشف المكونات المتوافقة، وقم بالاتصال التلقائي...",
+   "h": "WireSensei: بحث ذكي لـ Grasshopper",
+   "x": "أداة ذكية بـ C# لاكتشاف وتوصيل الـ components في Grasshopper تلقائياً لتسهيل الـ parametric design.",
+   "tg": [
+    "Grasshopper",
+    "C#",
+    "BIM"
+   ],
+   "tp": "addins"
+  },
+  {
+   "id": "yt-rULRmRt6UT0",
+   "cat": "co",
+   "src": "YouTube",
+   "ts": "2026-12-19T17:04:35Z",
+   "t": "GPT-6.3 Astra for Developers",
+   "s": "Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API. See…",
+   "tags": [
+    "OpenAI"
+   ],
+   "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+   "ta": "GPT-6.3 أسترا للمطورين",
+   "sa": "يرشدك Romain Huet، رئيس تجربة المطورين في OpenAI، إلى الجديد في GPT-6.3 Astra وكيفية استخدامه في Codex وOpenAI API. يرى…"
+  },
+  {
+   "id": "hn-50967147",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-19T16:58:16Z",
+   "t": "Google releases an open-source tool that reduces coding agent token usage",
+   "s": "81 نقطة، 22 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "url2": "https://news.ycombinator.com/item?id=50967147",
+   "ta": "تطلق Google أداة مفتوحة المصدر تقلل من استخدام الرمز المميز لوكيل الترميز",
+   "h": "أداة مفتوحة المصدر لتقليل توكنز الـ Coding Agents",
+   "x": "جوجل تطلق أداة توفر في استهلاك الـ tokens للـ coding agents وتخفض تكلفة التشغيل.",
+   "tg": [
+    "AI",
+    "OSS",
+    "Agents"
+   ],
+   "tp": "oss"
+  },
+  {
+   "id": "hn-50966598",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-19T16:14:51Z",
+   "t": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "s": "1328 نقطة، 357 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://github.com/the-shop/mitnc",
+   "url2": "https://news.ycombinator.com/item?id=50966598",
+   "ta": "معهد ماساتشوستس للتكنولوجيا + ترخيص بدون بند (MITNC-1.0)"
+  },
   {
    "id": "yt-nLyo5XNKdxw",
    "cat": "long",
@@ -49,6 +218,20 @@
     "BIM"
    ],
    "tp": "arch"
+  },
+  {
+   "id": "hn-50965543",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-19T14:54:11Z",
+   "t": "Inkscape 1.5 with many improvements needs testers",
+   "s": "15 نقطة، 0 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://inkscape.org/news/2026/12/02/calling-for-testers-for-inkscape-15alpha/",
+   "url2": "https://news.ycombinator.com/item?id=50965543",
+   "ta": "إن Inkscape 1.5 مع العديد من التحسينات يحتاج إلى مختبرين"
   },
   {
    "id": "yt-KwEM5EmsmTo",
@@ -317,7 +500,15 @@
    ],
    "url": "https://opendingo.com/research/2026-11-popular-websites",
    "url2": "https://news.ycombinator.com/item?id=50961743",
-   "ta": "لم يتوقف \"رفض الكل\" عن التتبع على مواقع الويب الشهيرة التي نجحت فيها النقرة"
+   "ta": "لم يتوقف \"رفض الكل\" عن التتبع على مواقع الويب الشهيرة التي نجحت فيها النقرة",
+   "h": "زر رفض الكوكيز لا يمنع التتبع",
+   "x": "تتحايل بعض المواقع الشهيرة على خيار رفض التتبع حتى بعد نجاح الضغطة.",
+   "tg": [
+    "Privacy",
+    "Code",
+    "Web"
+   ],
+   "tp": "news"
   },
   {
    "id": "hn-50961284",
@@ -1560,7 +1751,15 @@
    ],
    "url": "https://wisetom.com/practice/",
    "url2": "https://news.ycombinator.com/item?id=50948957",
-   "ta": "عرض HN: WiseTom، وهو مدرس شخصي يساعدك على تعلم وتذكر أي شيء"
+   "ta": "عرض HN: WiseTom، وهو مدرس شخصي يساعدك على تعلم وتذكر أي شيء",
+   "h": "تطبيق WiseTom للتعلم الذكي",
+   "x": "أداة شخصية جديدة تساعدك على التعلم الفعّال وتثبيت المعلومات بذكاء.",
+   "tg": [
+    "AI",
+    "Education",
+    "Agent"
+   ],
+   "tp": "agents"
   },
   {
    "id": "gn-ollamav04024rcadjustsmolmoweb2actions",
@@ -3355,14 +3554,7 @@
     "AI + AEC"
    ],
    "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQWEpnazQzRXo0Sk5CUzB4MXZxNFo2SThMUlhQSEU3djZSOGdCdWtmWTktQmQ5bnp6NDZwTGpTMF94anZqX3AtcmxZSW8yZmZWaU51dk4tT0NacVlTcGwxS1ZTNEV2QzZ6NFRoVHhHdnJwMjZFaFZCSUZ1eW5IUVlQVEZNdERNcXRNZGwzOWhvc1o2Q3BsQmdCZjQ2eFJZckJaV1RNMms0WU53ZVZRUnNWZUVEamI3ZUh3bGxxMEFla29YRmN3TlAyejhWNjBzWWptOHgzUGJsM1Vlam9GczJieEUwbi1ISkR5WFFlb2lCdVA0eUJWQnlBNWhhNDNTRnJmalhCWk5Tb1djMHpZZGw3eHpLMk1yMnJkaXRaNi05TW51Z0ZfREV5LWhIckFiRGRaZVcwcE9MZldZSFZnaUhJc0RwNVFuRzhlemxYSG50MA?oc=5",
-   "ta": "التحول إلى بناء الجيل التالي: من العمليات المتصلة إلى اتخاذ القرارات التنبؤية",
-   "h": "مستقبل الـ Construction نحو التنبؤ والـ Predictive Decisions",
-   "x": "كيف تتحول صناعة المقاولات من العمليات المتصلة إلى اتخاذ قرارات تنبؤية ذكية.",
-   "tg": [
-    "BIM",
-    "Construction"
-   ],
-   "tp": "arch"
+   "ta": "التحول إلى بناء الجيل التالي: من العمليات المتصلة إلى اتخاذ القرارات التنبؤية"
   },
   {
    "id": "hn-50932152",
@@ -5650,169 +5842,6 @@
    "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
    "url2": "https://news.ycombinator.com/item?id=50905922",
    "ta": "المتصفح في واجهة برمجة تطبيقات الوكيل"
-  },
-  {
-   "id": "hn-50905886",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-15T15:10:39Z",
-   "t": "Show HN: Dedalus Machines – Putting the E back in EC2",
-   "s": "113 نقطة، 54 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://news.ycombinator.com/item?id=50905886",
-   "url2": "",
-   "ta": "عرض HN: آلات Dedalus - إعادة E إلى EC2"
-  },
-  {
-   "id": "yt-fOe-GPm-r9U",
-   "cat": "arch",
-   "src": "YouTube",
-   "ts": "2026-12-15T15:00:15Z",
-   "t": "Is this the Best Revit Clone?",
-   "s": "Get all Revit Courses: https://balkanarchitect.com?utm_source=youtube&utm_medium=67YT26 My Revit project files: https://www.patreon.com/balkanarchite…",
-   "tags": [
-    "Balkan Architect"
-   ],
-   "url": "https://www.youtube.com/watch?v=fOe-GPm-r9U",
-   "ta": "هل هذا هو أفضل استنساخ ريفيت؟",
-   "sa": "احصل على جميع دورات Revit: https://balkanarchitect.com?utm_source=youtube&utm_medium=67YT26 ملفات مشروع Revit الخاصة بي: https://www.patreon.com/balkanarchite…"
-  },
-  {
-   "id": "yt-hPB0bepJ-pg",
-   "cat": "reels",
-   "src": "YouTube",
-   "ts": "2026-12-15T14:59:33Z",
-   "t": "How much would my daily token usage cost in cloud APIs vs running it locally? #ASUS #ProArtP16",
-   "s": "Running my local agent crew on the ASUS ProArt P16, powered by NVIDIA RTX Spark. 176 GitHub issues in a day: about $6.60 through a cloud API vs about…",
-   "tags": [
-    "Cole Medin"
-   ],
-   "url": "https://www.youtube.com/shorts/hPB0bepJ-pg",
-   "ta": "ما هي تكلفة استخدام الرمز المميز اليومي في واجهات برمجة التطبيقات السحابية مقابل تشغيله محليًا؟ #ASUS #ProArtP16",
-   "sa": "تشغيل طاقم الوكيل المحلي الخاص بي على ASUS ProArt P16، المدعوم بـ NVIDIA RTX Spark. 176 إصدارًا لـ GitHub في يوم واحد: حوالي 6.60 دولارًا أمريكيًا من خلال واجهة برمجة التطبيقات السحابية مقابل حوالي..."
-  },
-  {
-   "id": "hn-50905666",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-15T14:53:47Z",
-   "t": "Go Contributions in the LLM Era",
-   "s": "381 نقطة، 133 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://go.dev/blog/llm-era",
-   "url2": "https://news.ycombinator.com/item?id=50905666",
-   "ta": "اذهب إلى المساهمات في عصر LLM"
-  },
-  {
-   "id": "yt-osd86sSZ93c",
-   "cat": "arch",
-   "src": "YouTube",
-   "ts": "2026-12-15T14:00:17Z",
-   "t": "#80 – AI Plot Twist: The Future of Architecture with Arturo Tedeschi",
-   "s": "Is artificial intelligence changing how we understand originality and creativity? Should architects still learn Grasshopper in the age of AI? What ha…",
-   "tags": [
-    "Parametric Architecture"
-   ],
-   "url": "https://www.youtube.com/watch?v=osd86sSZ93c",
-   "ta": "#80 - تطور مؤامرة الذكاء الاصطناعي: مستقبل الهندسة المعمارية مع أرتورو تيديشي",
-   "sa": "هل يغير الذكاء الاصطناعي كيفية فهمنا للأصالة والإبداع؟ هل يجب على المهندسين المعماريين أن يتعلموا الجندب في عصر الذكاء الاصطناعي؟ ماذا ها…"
-  },
-  {
-   "id": "gn-playlistautodeskuniversity",
-   "cat": "arch",
-   "src": "Autodesk",
-   "ts": "2026-12-15T13:39:09Z",
-   "t": "Playlist | Autodesk University",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMilAVBVV95cUxORDJGVXZDMExPemduWnQtYlFMckExZjNPenBBUnAwNU44XzhtWW05ZXg2S0JDakNZTDdJZzlULXZYbmJ5UHpOS1JPMFYwSHpGbHNaQkExRDZEVHlvc2lPcjJjd3JTX2VMTlp6em54eC1iaWd2TXFYS19QWnp2RXBqUXFyMnAxcnVRbHJQX3JYVjlmd3RiUjhhZ3R3bGh1ZUJZLWZrdnF3LW8wdHlKWnFNWkZ4MElOcnJCZURMQloxa1kySGM5cmdDcmJUd2xZQTMxRlZ1RjQ3LTZPbUpTNUE0OFFTR2VUcDBLYUVIeWgtam5CRkR0NUVrN0JGR2RzUEdjVF9DUHlOWXBKRU9weHROMENvQmJXeDlLNU9rUHJRM2lTQ3QwZ2hvblBPVkQ4Rl82WlhwMUluc1pXMGNraTc4TkRZYzZEcEVpbFZFTHhrWGEyRzRBc0p6Zkt3UktSakF4Z1JPZ0ZMUklHWklnYkpsYVdBcEF3Z3JzS2ZVVHZXa0piSGVKSkwxRE81TWZrUldReFIxa0dQc0RzaGRkcC1CREQwMy1WRS15UExWWk01cXRKU3o0aUMtaGJ2MTB3NUM3eFp6Y2FXdmplMGY1R01FVUxIT2ozaE83M0hySGcyVEpTRHhxZlJ4dnVvZWFfeHFXazBNZGI1WFFWM0pUMV9ZTDBBNjd3Q19OZ3pZd3F5V3FaVV9XdVF1ckg2NjlENHptcGNnc2xER2FmMllzLWhETHkxTE5CWDM1QmFrb1Nlc2xPOUxWSU9QLTM4YWFYdjdvTjctbmpTcXVPVDJKMWhaTVNSbFpZeDE5RWFXTjZ4WkJuRy1aMDVldnZ3VkdIamdubnR6M1l5YTRaMWJzS1JMdkhwUnk?oc=5",
-   "ta": "قائمة التشغيل | جامعة أوتوديسك"
-  },
-  {
-   "id": "gn-aicodingagentskeephammeringliveapislocalstackhasalocalfix",
-   "cat": "agents",
-   "src": "The New Stack",
-   "ts": "2026-12-15T13:34:47Z",
-   "t": "AI coding agents keep hammering live APIs; LocalStack has a local fix",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iYTlRYkVyTTIxOFF0M3JwWDNjckFTcjF5cWtneTNhUzA0ZEdEUkU4ak5nSURRd183ZHFEdDZzT0NvM1l5a3pwb0lWNDNfbENneUJuNHRid25oUXF0OWNCVGtHMWJubUFJLXcxa2R3?oc=5",
-   "ta": "يستمر وكلاء تشفير الذكاء الاصطناعي في تطوير واجهات برمجة التطبيقات المباشرة؛ لدى LocalStack إصلاح محلي"
-  },
-  {
-   "id": "gn-aresneoaipoweredautomateddrawingsatscaleforrevit",
-   "cat": "arch",
-   "src": "Architosh",
-   "ts": "2026-12-15T12:54:37Z",
-   "t": "ARES Neo — AI-powered Automated Drawings at Scale for Revit",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzYxZWhLRzdjcWZyVEdNNmpjc3lMbl95bm1xOVpyQmNkTFdXNk1qX3ptUjhQanlsUmEyTFVRdFg0SHkwMWlPSHNPNlBLem1SSm1ibFJROVJNQ3lMQW5DWUhUQk52ZkJxVk5Jc3kwSXc2UlVJMTlmMUpnaW8tQ1hRX2Y1VExORzZudTNRLWtzUmxIUQ?oc=5",
-   "ta": "ARES Neo — رسومات آلية مدعومة بالذكاء الاصطناعي على نطاق واسع لبرنامج Revit"
-  },
-  {
-   "id": "yt-OvlxQGTuwow",
-   "cat": "long",
-   "src": "YouTube",
-   "ts": "2026-12-15T12:39:27Z",
-   "t": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
-   "s": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers GPT 6.3 Astra System Card: https://deploymentsafety.openai.com/gp…",
-   "tags": [
-    "Two Minute Papers"
-   ],
-   "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
-   "ta": "أصبح التحكم في GPT 6.3 Astra من OpenAI أكثر صعوبة",
-   "sa": "❤️ تحقق من Lambda هنا وقم بالتسجيل في GPU Cloud الخاصة بهم: https://lambda.com/papers بطاقة نظام GPT 6.3 Astra: https://deploymentsafety.openai.com/gp..."
-  },
-  {
-   "id": "gn-deepseekv41flash1214dayonesubscriptionrollout",
-   "cat": "agents",
-   "src": "OrcaRouter",
-   "ts": "2026-12-15T12:32:57Z",
-   "t": "DeepSeek V4.1 Flash 1214: Day-One Subscription Rollout",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xUk5UWjFpZF9YSVBmaDdYR2hkUVRZM1pmY3BaZWtNYnRBSWJEX2Rwa1lJb096aV91cllXWXYzN3QyZzhmME9ISmItZkNxUm52czVNdEVPbzhjYjhWT3o5dkwtMy1zUm9UOXFRMXFtRk1pRlRIYXZEaWtlNWtxYUk?oc=5",
-   "ta": "DeepSeek V4.1 Flash 1214: طرح الاشتراك في اليوم الأول"
-  },
-  {
-   "id": "yt--LI-gh0D6vI",
-   "cat": "reels",
-   "src": "YouTube",
-   "ts": "2026-12-15T12:00:11Z",
-   "t": "ChatGPT Can Now Control Your Mac by Voice",
-   "s": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co…",
-   "tags": [
-    "Matthew Berman"
-   ],
-   "url": "https://www.youtube.com/shorts/-LI-gh0D6vI",
-   "ta": "يمكن لـ ChatGPT الآن التحكم في جهاز Mac الخاص بك عن طريق الصوت",
-   "sa": "انضم إلى رسالتي الإخبارية للحصول على تحديثات منتظمة للذكاء الاصطناعي 👇🏼 https://forwardfuture.com روابطي 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co..."
-  },
-  {
-   "id": "gn-aiandroboticsingenerativedesign",
-   "cat": "arch",
-   "src": "Parametric Architecture",
-   "ts": "2026-12-15T12:00:00Z",
-   "t": "AI and Robotics in Generative Design",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ISmpIQXNjNlAwYUlFczVwWTgzdmp5czZrMWxfWWQyTFp6S1dDS2JlQ0VrNXRqNlpkVHpZUWVwSHdmQ0YwNFZNQWpJNWxmVTJ1eHJWMUd0b0dNMzZYNVp6MmgtME1POTkwSGx6M29faUJHYUJ1N1ZxS0s4SFc2Zw?oc=5",
-   "ta": "الذكاء الاصطناعي والروبوتات في التصميم التوليدي"
   }
  ]
 }
