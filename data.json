@@ -1,7 +1,69 @@
 {
- "updated": "2026-12-19T21:13:51Z",
+ "updated": "2026-12-19T23:52:08Z",
  "demo": false,
  "items": [
+  {
+   "id": "hn-50971112",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-19T22:47:07Z",
+   "t": "Don't Pay Claude API Rates",
+   "s": "197 نقطة، 73 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "url2": "https://news.ycombinator.com/item?id=50971112",
+   "ta": "لا تدفع أسعار Claude API"
+  },
+  {
+   "id": "af-httpssimonwillisonnet2026Dec19maciejceglowski",
+   "cat": "agents",
+   "src": "Simon Willison",
+   "ts": "2026-12-19T21:53:24Z",
+   "t": "Quoting Maciej Cegłowski",
+   "s": "",
+   "tags": [
+    "مدونة"
+   ],
+   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "ta": "نقلا عن ماسيج سيجلوسكي"
+  },
+  {
+   "id": "gh-1503723922",
+   "cat": "arch",
+   "src": "GitHub",
+   "ts": "2026-12-19T21:44:34Z",
+   "t": "gipro73-web/cad-mcp-open: MCP server and Revit 2027 host in C#/.NET 10 (Apache-2.0, draft)",
+   "s": "0 نجمة، لغة C#",
+   "tags": [
+    "Add-in"
+   ],
+   "url": "https://github.com/gipro73-web/cad-mcp-open",
+   "ta": "gipro73-web/cad-mcp-open: خادم MCP ومضيف Revit 2027 في C#/.NET 10 (Apache-2.0، مسودة)",
+   "h": "سيرفر CAD-MCP لربط Revit وC#",
+   "x": "أداة جديدة ومهمة لمهندسي العمارة لربط النمذجة بـ MCP و.NET 10 لتطوير سير العمل.",
+   "tg": [
+    "Revit",
+    "MCP",
+    "BIM"
+   ],
+   "tp": "mcp"
+  },
+  {
+   "id": "hn-50970379",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-19T21:29:21Z",
+   "t": "Cancel Claude and Keep AI Research Open",
+   "s": "189 نقطة، 43 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://dumpclaude.com/",
+   "url2": "https://news.ycombinator.com/item?id=50970379",
+   "ta": "قم بإلغاء كلود واحتفظ بأبحاث الذكاء الاصطناعي مفتوحة"
+  },
   {
    "id": "yt-tHN9PTdXl9Y",
    "cat": "reels",
@@ -133,7 +195,15 @@
    ],
    "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
    "ta": "GPT-6.3 أسترا للمطورين",
-   "sa": "يرشدك Romain Huet، رئيس تجربة المطورين في OpenAI، إلى الجديد في GPT-6.3 Astra وكيفية استخدامه في Codex وOpenAI API. يرى…"
+   "sa": "يرشدك Romain Huet، رئيس تجربة المطورين في OpenAI، إلى الجديد في GPT-6.3 Astra وكيفية استخدامه في Codex وOpenAI API. يرى…",
+   "h": "تحديثات GPT-6.3 Astra للمطورين",
+   "x": "استكشف مع OpenAI كيفية استغلال الموديل الجديد في تطوير الـ code والـ APIs.",
+   "tg": [
+    "OpenAI",
+    "API",
+    "Developer"
+   ],
+   "tp": "agents"
   },
   {
    "id": "hn-50967147",
@@ -169,7 +239,15 @@
    ],
    "url": "https://github.com/the-shop/mitnc",
    "url2": "https://news.ycombinator.com/item?id=50966598",
-   "ta": "معهد ماساتشوستس للتكنولوجيا + ترخيص بدون بند (MITNC-1.0)"
+   "ta": "معهد ماساتشوستس للتكنولوجيا + ترخيص بدون بند (MITNC-1.0)",
+   "h": "رخصة برمجية جديدة MITNC-1.0",
+   "x": "رخصة جديدة تقيد استخدام الـ code مع نماذج الذكاء الاصطناعي مثل Claude.",
+   "tg": [
+    "License",
+    "OSS",
+    "AI"
+   ],
+   "tp": "oss"
   },
   {
    "id": "yt-nLyo5XNKdxw",
@@ -231,7 +309,15 @@
    ],
    "url": "https://inkscape.org/news/2026/12/02/calling-for-testers-for-inkscape-15alpha/",
    "url2": "https://news.ycombinator.com/item?id=50965543",
-   "ta": "إن Inkscape 1.5 مع العديد من التحسينات يحتاج إلى مختبرين"
+   "ta": "إن Inkscape 1.5 مع العديد من التحسينات يحتاج إلى مختبرين",
+   "h": "إصدار Inkscape 1.5 التجريبي",
+   "x": "تحسينات جديدة في برنامج الرسوم المفضل للمهندسين بحاجة لمختبرين.",
+   "tg": [
+    "Inkscape",
+    "Design",
+    "OpenSource"
+   ],
+   "tp": "oss"
   },
   {
    "id": "yt-KwEM5EmsmTo",
@@ -273,7 +359,15 @@
    ],
    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
    "url2": "https://news.ycombinator.com/item?id=50964854",
-   "ta": "يقول الموظفون السابقون إن OpenAI وAnthropic أعطتا الأولوية للفوز على السلامة"
+   "ta": "يقول الموظفون السابقون إن OpenAI وAnthropic أعطتا الأولوية للفوز على السلامة",
+   "h": "أزمات السلامة في شركات الـ AI",
+   "x": "اتهامات لـ OpenAI وAnthropic بتفضيل السباق والسرعة على معايير الأمان.",
+   "tg": [
+    "OpenAI",
+    "Anthropic",
+    "Safety"
+   ],
+   "tp": "news"
   },
   {
    "id": "yt-LKgp45qV4ek",
@@ -287,7 +381,15 @@
    ],
    "url": "https://www.youtube.com/shorts/LKgp45qV4ek",
    "ta": "الدراسة للحصول على شهادة الذكاء الاصطناعي مع كلود: 4 مطالبات",
-   "sa": "هل تدرس للحصول على شهادة الذكاء الاصطناعي؟ توقف عن إعادة قراءة ملاحظاتك. 4 مطالبات تجعل كلود يختبرك: الخطة، الاختبار، الخطأ، الاختبار التدريبي."
+   "sa": "هل تدرس للحصول على شهادة الذكاء الاصطناعي؟ توقف عن إعادة قراءة ملاحظاتك. 4 مطالبات تجعل كلود يختبرك: الخطة، الاختبار، الخطأ، الاختبار التدريبي.",
+   "h": "المذاكرة لشهادات الـ AI مع Claude",
+   "x": "استخدم 4 prompts لكي يقوم Claude بعمل اختبارات ومحاكاة للامتحانات بدلاً من القراءة.",
+   "tg": [
+    "Claude",
+    "AI",
+    "Study"
+   ],
+   "tp": "courses"
   },
   {
    "id": "hn-50964502",
@@ -387,7 +489,14 @@
    ],
    "url": "https://news.ycombinator.com/item?id=50962809",
    "url2": "",
-   "ta": "قامت Wix برد مبلغ نقل نطاق com الخاص بي، وأغلقت حسابي، وتطالب الآن بالملكية"
+   "ta": "قامت Wix برد مبلغ نقل نطاق com الخاص بي، وأغلقت حسابي، وتطالب الآن بالملكية",
+   "h": "أزمة الحسابات مع Wix والدومينات",
+   "x": "قصة تعسف منصة Wix في قفل حساب ومطالبتها بملكيتها بعد تحويل دومين .com.",
+   "tg": [
+    "Wix",
+    "Security"
+   ],
+   "tp": "news"
   },
   {
    "id": "gn-abudhabideploysaitodetect7keyrisksatconstructionsites",
@@ -422,7 +531,14 @@
    ],
    "url": "https://mlnews.fyi/",
    "url2": "https://news.ycombinator.com/item?id=50962553",
-   "ta": "عرض HN: ML News – Hacker News للمحتوى المتعلق بالتعلم الآلي"
+   "ta": "عرض HN: ML News – Hacker News للمحتوى المتعلق بالتعلم الآلي",
+   "h": "منصة ML News الجديدة لأخبار الذكاء الاصطناعي",
+   "x": "موقع جديد مخصص فقط لعرض ونقاش محتوى الـ Machine Learning على غرار Hacker News.",
+   "tg": [
+    "AI",
+    "MachineLearning"
+   ],
+   "tp": "news"
   },
   {
    "id": "gn-deepseekvsmistralpricecodingandprivacycompared",
@@ -565,7 +681,14 @@
    ],
    "url": "https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html",
    "url2": "https://news.ycombinator.com/item?id=50959496",
-   "ta": "لقد حققت 120 مليون دولار على OnlyFans. ويل أ. تأخذ وظيفتها؟"
+   "ta": "لقد حققت 120 مليون دولار على OnlyFans. ويل أ. تأخذ وظيفتها؟",
+   "h": "هل يأخذ الـ AI مكان صناع المحتوى؟",
+   "x": "نقاش تقني حول تأثير الذكاء الاصطناعي على مستقبل صناع المحتوى ومنصات مثل OnlyFans.",
+   "tg": [
+    "AI",
+    "FutureOfWork"
+   ],
+   "tp": "news"
   },
   {
    "id": "yt-2Lx_Bgd7ILo",
@@ -668,6 +791,27 @@
    "tg": [
     "Self-Hosted",
     "Open Source"
+   ],
+   "tp": "oss"
+  },
+  {
+   "id": "hn-50957838",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-18T21:51:21Z",
+   "t": "Show HN: Assert – A new way to review software",
+   "s": "28 نقطة، 21 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://news.ycombinator.com/item?id=50957838",
+   "url2": "",
+   "ta": "Show HN: Assert – طريقة جديدة لمراجعة البرامج",
+   "h": "مراجعة الكود بطريقة مبتكرة مع Assert",
+   "x": "أداة Assert الجديدة لمراجعة السورس كود وبرمجيات الـ Software بشكل أسرع وأدق.",
+   "tg": [
+    "Code",
+    "Software"
    ],
    "tp": "oss"
   },
@@ -1034,7 +1178,14 @@
    ],
    "url": "https://zencastr.com/blog/paying-podcasters-to-improve-conversational-hindi",
    "url2": "https://news.ycombinator.com/item?id=50955073",
-   "ta": "الدفع لمقدمي البودكاست لتحسين الذكاء الاصطناعي المفتوح للمحادثة الهندية"
+   "ta": "الدفع لمقدمي البودكاست لتحسين الذكاء الاصطناعي المفتوح للمحادثة الهندية",
+   "h": "تحسين نماذج الـ AI للغة الهندية",
+   "x": "تمويل البودكاسترز لتطوير نماذج Open-Weight AI قادرة على محادثات طبيعية باللغة الهندية.",
+   "tg": [
+    "AI",
+    "OpenWeight"
+   ],
+   "tp": "news"
   },
   {
    "id": "hn-50954980",
@@ -1152,7 +1303,14 @@
    ],
    "url": "https://www.youtube.com/watch?v=3ZQbp3FMCyA",
    "ta": "شات جي بي تي للتسويق | السوق بما يتجاوز إمكانياتك",
-   "sa": "كان هذا ليكون البريد الإلكتروني. باستخدام ChatGPT للتسويق، يمكن للفرق من أي حجم تحويل فكرة واحدة إلى حملة كاملة. البرنامج المساعد الجديد للتسويق …"
+   "sa": "كان هذا ليكون البريد الإلكتروني. باستخدام ChatGPT للتسويق، يمكن للفرق من أي حجم تحويل فكرة واحدة إلى حملة كاملة. البرنامج المساعد الجديد للتسويق …",
+   "h": "شات جي بي تي للتسويق الرقمي",
+   "x": "كيف تستخدم ChatGPT والـ Plugins لتحويل فكرة بسيطة لحملة تسويقية متكاملة.",
+   "tg": [
+    "ChatGPT",
+    "Marketing"
+   ],
+   "tp": "news"
   },
   {
    "id": "yt-I0wufgGa6VI",
@@ -1271,7 +1429,14 @@
    ],
    "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
    "url2": "https://news.ycombinator.com/item?id=50953837",
-   "ta": "المؤتمرات الأكاديمية مثقلة. مراجعة النظراء مكسورة"
+   "ta": "المؤتمرات الأكاديمية مثقلة. مراجعة النظراء مكسورة",
+   "h": "أزمة الـ Peer Review الأكاديمي",
+   "x": "المؤتمرات الأكاديمية تعاني من الحمل الزائد وتعطل نظام المراجعة العلمية للأبحاث.",
+   "tg": [
+    "Research",
+    "PeerReview"
+   ],
+   "tp": "news"
   },
   {
    "id": "hn-50953701",
@@ -1285,7 +1450,14 @@
    ],
    "url": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/",
    "url2": "https://news.ycombinator.com/item?id=50953701",
-   "ta": "كلية بومونا، مؤسسة أكاديمية كانت عظيمة في يوم من الأيام، استولى عليها الزومبي"
+   "ta": "كلية بومونا، مؤسسة أكاديمية كانت عظيمة في يوم من الأيام، استولى عليها الزومبي",
+   "h": "انهيار المؤسسات الأكاديمية التقليدية",
+   "x": "نظرة نقدية على التغيرات السلبية التي تمر بها الكليات والمعاهد الأكاديمية الكبرى.",
+   "tg": [
+    "Education",
+    "Culture"
+   ],
+   "tp": "news"
   },
   {
    "id": "hn-50953660",
@@ -1342,7 +1514,14 @@
    ],
    "url": "https://news.ycombinator.com/item?id=50953555",
    "url2": "",
-   "ta": "اسأل HN: الأخطاء المطبعية المتعمدة على HN؟"
+   "ta": "اسأل HN: الأخطاء المطبعية المتعمدة على HN؟",
+   "h": "الأخطاء الإملائية المتعمدة في النقاشات",
+   "x": "لماذا يلجأ بعض المستخدمين لكتابة أخطاء إملائية مقصودة في مجتمع Hacker News؟",
+   "tg": [
+    "Community",
+    "Culture"
+   ],
+   "tp": "news"
   },
   {
    "id": "gn-keepingtheexitopenanarchitectureoftrustforaiagents",
@@ -1594,6 +1773,27 @@
    "tp": "news",
    "ta": "واتساب: إخفاء الدردشة خلف رمز سري في 4 حركات",
    "sa": "يمكن لتطبيق WhatsApp الخاص بك إخفاء الدردشة خلف كلمة لا يعرفها أحد سواك. 1. قفل الدردشة 2. تعيين رمز سري 3. إخفاء المجلد 4. ابحث عنه مرة أخرى من خلال البحث..."
+  },
+  {
+   "id": "hn-50950740",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-18T12:51:37Z",
+   "t": "The Resurrection of StaLIn",
+   "s": "17 نقطة، 7 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt",
+   "url2": "https://news.ycombinator.com/item?id=50950740",
+   "ta": "قيامة ستالين",
+   "h": "مشروع StaLIn البرمجي يعود للحياة",
+   "x": "تحديثات جديدة وإحياء لمشروع برمجي قديم تحمل اسم StaLIn على الساحة التقنية.",
+   "tg": [
+    "OpenSource",
+    "Code"
+   ],
+   "tp": "oss"
   },
   {
    "id": "hn-50950472",
@@ -2067,6 +2267,20 @@
    "tp": "news",
    "ta": "قم بالوصول إلى نقطتك على Apple Watch",
    "sa": "نقطتك الآن على Apple Watch. في طريقه إلى العرض التوضيحي، يطلب رومان هويت من نقطته العثور على رمز الباب في Slack. بحلول الوقت الذي وصل فيه إلى الباب، كان سمك القد ..."
+  },
+  {
+   "id": "hn-50945868",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-18T01:47:45Z",
+   "t": "FLAME: Modified LAME MP3 encoder",
+   "s": "85 نقطة، 26 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://github.com/marcoarment/flame",
+   "url2": "https://news.ycombinator.com/item?id=50945868",
+   "ta": "FLAME: برنامج تشفير LAME MP3 المعدل"
   },
   {
    "id": "yt-bu_S9DR5cjs",
@@ -3554,7 +3768,15 @@
     "AI + AEC"
    ],
    "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQWEpnazQzRXo0Sk5CUzB4MXZxNFo2SThMUlhQSEU3djZSOGdCdWtmWTktQmQ5bnp6NDZwTGpTMF94anZqX3AtcmxZSW8yZmZWaU51dk4tT0NacVlTcGwxS1ZTNEV2QzZ6NFRoVHhHdnJwMjZFaFZCSUZ1eW5IUVlQVEZNdERNcXRNZGwzOWhvc1o2Q3BsQmdCZjQ2eFJZckJaV1RNMms0WU53ZVZRUnNWZUVEamI3ZUh3bGxxMEFla29YRmN3TlAyejhWNjBzWWptOHgzUGJsM1Vlam9GczJieEUwbi1ISkR5WFFlb2lCdVA0eUJWQnlBNWhhNDNTRnJmalhCWk5Tb1djMHpZZGw3eHpLMk1yMnJkaXRaNi05TW51Z0ZfREV5LWhIckFiRGRaZVcwcE9MZldZSFZnaUhJc0RwNVFuRzhlemxYSG50MA?oc=5",
-   "ta": "التحول إلى بناء الجيل التالي: من العمليات المتصلة إلى اتخاذ القرارات التنبؤية"
+   "ta": "التحول إلى بناء الجيل التالي: من العمليات المتصلة إلى اتخاذ القرارات التنبؤية",
+   "h": "مستقبل التشييد: من الـ Connected Processes للـ Predictive Decision Making",
+   "x": "تعرف على كيفية تحول قطاع الـ Construction نحو اتخاذ القرارات التنبؤية بالاعتماد على البيانات.",
+   "tg": [
+    "BIM",
+    "Predictive Analytics",
+    "Construction"
+   ],
+   "tp": "arch"
   },
   {
    "id": "hn-50932152",
@@ -4029,7 +4251,15 @@
    ],
    "url": "https://www.youtube.com/watch?v=gDui2Yjezmo",
    "ta": "أسوأ شهر لجنسن أصبح أسوأ ...",
-   "sa": "تعمل Switch Rooms على وضع Claude Code وCodex وCursor وزملائك في العمل من البشر في قناة Slack أو Teams أو Discord واحدة ذات سياق مشترك. جربه مجانًا: http..."
+   "sa": "تعمل Switch Rooms على وضع Claude Code وCodex وCursor وزملائك في العمل من البشر في قناة Slack أو Teams أو Discord واحدة ذات سياق مشترك. جربه مجانًا: http...",
+   "h": "اجمع فريقك وبوتات الذكاء الاصطناعي في شات واحد",
+   "x": "أداة Switch Rooms تدمج Claude Code وCursor وزملائك في قناة واحدة لسياق مشترك.",
+   "tg": [
+    "AI",
+    "Workflow",
+    "Collaboration"
+   ],
+   "tp": "agents"
   },
   {
    "id": "gn-replaceperseataisubscriptionswitha6997lifetimeplanto1minai",
@@ -4607,7 +4837,15 @@
    ],
    "url": "https://www.archdaily.com/1013430/loma-sagrada-house-salagnac-arquitectos",
    "ta": "لوما ساجرادا هاوس / سالاجناك أركيتيكتوس",
-   "sa": "تحول منزل لوما ساجرادا من أرض دمرتها الماشية إلى مشروع بناء متجدد. أدت هذه المبادرة إلى تحسين الأرض بشكل فريد، على النقيض من ..."
+   "sa": "تحول منزل لوما ساجرادا من أرض دمرتها الماشية إلى مشروع بناء متجدد. أدت هذه المبادرة إلى تحسين الأرض بشكل فريد، على النقيض من ...",
+   "h": "مشروع Loma Sagrada: عمارة تجدد الأرض",
+   "x": "كيف تحولت أرض متضررة من الماشية إلى مشروع عمارة تجديدية يعيد إحياء الطبيعة.",
+   "tg": [
+    "Architecture",
+    "BIM",
+    "Sustainability"
+   ],
+   "tp": "arch"
   },
   {
    "id": "yt-iUk8zzzqHkU",
@@ -4621,7 +4859,15 @@
    ],
    "url": "https://www.youtube.com/shorts/iUk8zzzqHkU",
    "ta": "أنت بحاجة إلى التوقف عن استخدام LLM واحد لجميع برامج ترميز الذكاء الاصطناعي الخاصة بك",
-   "sa": "يجب ألا تستخدم أبدًا نفس النموذج لجميع ترميز الذكاء الاصطناعي الخاص بك بعد الآن. في الاختبار الذي أجريته، تم تخطيط نموذج حدودي كبير ومراجعته بطريقة مفتوحة..."
+   "sa": "يجب ألا تستخدم أبدًا نفس النموذج لجميع ترميز الذكاء الاصطناعي الخاص بك بعد الآن. في الاختبار الذي أجريته، تم تخطيط نموذج حدودي كبير ومراجعته بطريقة مفتوحة...",
+   "h": "لا تستخدم LLM واحد لكل كودك البرمجي",
+   "x": "نوع في استخدام النماذج البرمجية؛ اجعل نموذجاً كبيراً يخطط ويراجع مع نموذج مفتوح المصدر.",
+   "tg": [
+    "Coding",
+    "LLM",
+    "AI"
+   ],
+   "tp": "agents"
   },
   {
    "id": "gh-1499377149",
@@ -4710,7 +4956,15 @@
     "جديد كلياً"
    ],
    "url": "https://github.com/TiElixir/blender-anything",
-   "ta": "TiElixir/blender-anything: قم بتصوير مكان على هاتفك، واسترجعه مرة أخرى في Blender بالحجم الحقيقي. مهارة الوكيل التي تقيس ..."
+   "ta": "TiElixir/blender-anything: قم بتصوير مكان على هاتفك، واسترجعه مرة أخرى في Blender بالحجم الحقيقي. مهارة الوكيل التي تقيس ...",
+   "h": "من موبايلك لـ Blender بالمقاسات الحقيقية",
+   "x": "أداة AI agent لتحويل فيديوهات الموبايل لـ 3D models بمقاساتها داخل Blender.",
+   "tg": [
+    "Blender",
+    "Agents",
+    "3D"
+   ],
+   "tp": "agents"
   },
   {
    "id": "gn-ollamacloudpricingvsvllm20provsyourgpu2026",
@@ -4723,7 +4977,15 @@
     "Agents"
    ],
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbGJYQmJYSENQR0ZnNUN3ZjhTc2RMQ0pBTHB2aFdVS21tcF9jMGxIN1ltN29tM1NmSEFsNWc5Tl9qV29sWGtDS2ZFUkJKUndqVDNKYWl4WE90bnNhYUpVdm5RRTB5MGpVcWRJb3BzZnpvSFlpSmc2aGdheDJnTU9lZm5kY0ZlUQ?oc=5",
-   "ta": "Ollama Cloud Pricing مقابل vLLM: 20 دولارًا أمريكيًا للمحترفين مقابل وحدة معالجة الرسومات الخاصة بك [2026]"
+   "ta": "Ollama Cloud Pricing مقابل vLLM: 20 دولارًا أمريكيًا للمحترفين مقابل وحدة معالجة الرسومات الخاصة بك [2026]",
+   "h": "مقارنة أسعار Ollama Cloud و vLLM",
+   "x": "مقارنة اقتصادية بين تشغيل النماذج على الكلاود بمبلغ 20$ أو كرت الشاشة عندك.",
+   "tg": [
+    "AI",
+    "GPU",
+    "Ollama"
+   ],
+   "tp": "news"
   },
   {
    "id": "yt-VSCq90fHqTw",
@@ -4785,7 +5047,14 @@
     "نقاش"
    ],
    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-   "url2": "https://news.ycombinator.com/item?id=50917761"
+   "url2": "https://news.ycombinator.com/item?id=50917761",
+   "h": "ليه الذكاء الاصطناعي لسه بيصيب في التقارير الطبية؟",
+   "x": "بعد 10 سنين كلام عن استبدال الخبراء، لسه الـ AI بيواجه صعوبة في تقارير الـ CT.",
+   "tg": [
+    "AI",
+    "Healthcare"
+   ],
+   "tp": "news"
   },
   {
    "id": "yt-gDcIGyv1BKI",
@@ -5745,103 +6014,6 @@
    "url": "https://www.youtube.com/watch?v=hN_iyNLQg-o",
    "ta": "تعلم Reactjs #68 - عرض المستخدم الذي قام بتسجيل الدخول",
    "sa": "عرض دروس وواجبات المستخدم الذي قام بتسجيل الدخول: https://elzero.org/courses/reactjs الدورة النصية: https://elzero.org/text-courses/reactjs"
-  },
-  {
-   "id": "gn-itriedollamallamacppandvllmbutlmstudioistheonlyonethatmadelo",
-   "cat": "agents",
-   "src": "How-To Geek",
-   "ts": "2026-12-15T15:31:16Z",
-   "t": "I tried Ollama, llama.cpp, and vLLM, but LM Studio is the only one that made local AI click",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXVGc2NEMy1VUmxZdHB5RGJTSnZ5Y3VqQU5ZaGxnU2xvQndKWFJ1M2lJeFVBN0VBLThnUERQRDJTVlA4SW91dVh4eWlnUzF3VG10OTNhXzlWazBkQ0F4SncyLW1YRUJsUjlnQ2RQc29vcUppLW1ISUptUlBWRHdybDE4T2ljdUFvd0s2N0ZRdUM1TGFBSGJIN1UwQmIzNzhxT0V2c05kMjNNYmlYXzJzcnk2d3c?oc=5",
-   "ta": "لقد قمت بتجربة Ollama وllama.cpp وvLLM، لكن LM Studio هو البرنامج الوحيد الذي جعل الذكاء الاصطناعي المحلي ينقر"
-  },
-  {
-   "id": "hn-50906148",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-15T15:31:05Z",
-   "t": "ZRuby: A Ruby Implementation in Zig",
-   "s": "229 نقطة، 41 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://github.com/tenderlove/zruby",
-   "url2": "https://news.ycombinator.com/item?id=50906148",
-   "ta": "ZRuby: تنفيذ روبي في منعرج"
-  },
-  {
-   "id": "hn-50906074",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-15T15:26:14Z",
-   "t": "Ask HN: How do I stop getting dumber",
-   "s": "595 نقطة، 428 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://news.ycombinator.com/item?id=50906074",
-   "url2": "",
-   "ta": "اسأل HN: كيف أتوقف عن الغباء"
-  },
-  {
-   "id": "hn-50906026",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-15T15:21:50Z",
-   "t": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-   "s": "142 نقطة، 34 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://github.com/cleett/amda",
-   "url2": "https://news.ycombinator.com/item?id=50906026",
-   "ta": "إظهار HN: AMDA – تشغيل ثنائيات CUDA على وحدات معالجة الرسوميات AMD بدون ROCm (10 ميجابايت، Pure Rust)"
-  },
-  {
-   "id": "hn-50906008",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-15T15:20:09Z",
-   "t": "Gadget Review: WiFi Carbon Monoxide Alarm (JKD-625W)",
-   "s": "13 نقطة، 4 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://shkspr.mobi/blog/2026/11/gadget-review-wifi-carbon-monoxide-alarm-jkd-625w/",
-   "url2": "https://news.ycombinator.com/item?id=50906008",
-   "ta": "مراجعة الأداة: إنذار أول أكسيد الكربون WiFi (JKD-625W)"
-  },
-  {
-   "id": "hn-50905945",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-15T15:15:41Z",
-   "t": "Beal's Conjecture has been solved by OpenAI [pdf]",
-   "s": "90 نقطة، 9 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-   "url2": "https://news.ycombinator.com/item?id=50905945",
-   "ta": "تم حل حدسية بيل بواسطة OpenAI [pdf]"
-  },
-  {
-   "id": "hn-50905922",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-15T15:13:59Z",
-   "t": "Browser in the Agent API",
-   "s": "91 نقطة، 57 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-   "url2": "https://news.ycombinator.com/item?id=50905922",
-   "ta": "المتصفح في واجهة برمجة تطبيقات الوكيل"
   }
  ]
 }
