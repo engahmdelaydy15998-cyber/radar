@@ -1,7 +1,122 @@
 {
- "updated": "2026-12-20T17:17:33Z",
+ "updated": "2026-12-20T21:33:06Z",
  "demo": false,
  "items": [
+  {
+   "id": "yt-TBpQFaOZvoA",
+   "cat": "long",
+   "src": "YouTube",
+   "ts": "2026-12-20T20:00:19Z",
+   "t": "Learn Reactjs #80 - Group Protected Routes",
+   "s": "Group Protected Routes Lessons & Assignments: https://elzero.org/courses/reactjs Text Course: https://elzero.org/text-courses/reactjs",
+   "tags": [
+    "Elzero Web School"
+   ],
+   "url": "https://www.youtube.com/watch?v=TBpQFaOZvoA",
+   "ta": "تعلم Reactjs #80 - المسارات المحمية للمجموعة",
+   "sa": "الدروس والواجبات الخاصة بالطرق المحمية للمجموعة: https://elzero.org/courses/reactjs الدورة النصية: https://elzero.org/text-courses/reactjs"
+  },
+  {
+   "id": "gn-bun15shipsaotcompilerclaudecodedrops40memorycpu",
+   "cat": "agents",
+   "src": "AI Weekly",
+   "ts": "2026-12-20T19:58:31Z",
+   "t": "Bun 1.5 ships AOT compiler; Claude Code drops 40% memory, CPU",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlNqN2dad2RDMi1BNGx0N1lTV1poaUZlMVVUTERfeHRmd2lDUW1EeVhQQ3gwOGZaOXNhbWVHT2dYRF9NTkNaLXRjWTZVZXhkZTRRRjB2WlIzcVdaSUZJNnRwcm43THFHUDdpdjVBV2lKOHZYaDNNYjVhdU14UEZpbDJtV1ItcS14ZHVKcA?oc=5",
+   "ta": "مترجم Bun 1.5 AOT للسفن؛ يسقط كلود كود 40٪ من الذاكرة ووحدة المعالجة المركزية",
+   "h": "تحديثات قوية في Bun و Claude Code",
+   "x": "إطلاق AOT compiler في Bun، وتحسين استهلاك الـ memory والـ CPU في Claude Code بنسبة 40%.",
+   "tg": [
+    "Bun",
+    "Claude",
+    "Performance"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "yt-OA4coY6IbQ4",
+   "cat": "co",
+   "src": "YouTube",
+   "ts": "2026-12-20T19:55:19Z",
+   "t": "Introducing Skydive",
+   "s": "Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you’re still talking, and you can change dire…",
+   "tags": [
+    "OpenAI"
+   ],
+   "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
+   "ta": "إدخال القفز بالمظلات",
+   "sa": "يتيح لك Skydive وChatGPT العمل معًا على جهاز الكمبيوتر الخاص بك في الوقت الفعلي. يمكن أن يبدأ ChatGPT بينما لا تزال تتحدث، ويمكنك التغيير جذريًا...",
+   "h": "تفاعل حقيقي مع ChatGPT عبر Skydive",
+   "x": "أداة تفاعلية تخلي ChatGPT يشتغل معاك على جهازك لحظياً وبدون انتظار انتهاء الكلام.",
+   "tg": [
+    "ChatGPT",
+    "Workflow",
+    "AI"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "hn-50979897",
+   "cat": "agents",
+   "src": "Hacker News",
+   "ts": "2026-12-20T18:22:56Z",
+   "t": "3FS: High Performance Distributed Filesystem",
+   "s": "184 نقطة، 41 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://github.com/deepseek-ai/3fs",
+   "url2": "https://news.ycombinator.com/item?id=50979897",
+   "ta": "3FS: نظام الملفات الموزعة عالي الأداء",
+   "h": "نظام تخزين موزع فائق الأداء 3FS",
+   "x": "ملفات موزعة بأداء عالي جداً تفيد في معالجة البيانات الكبيرة لمشاريع الـ BIM الضخمة.",
+   "tg": [
+    "Filesystem",
+    "Performance",
+    "Storage"
+   ],
+   "tp": "oss"
+  },
+  {
+   "id": "yt-ZzeZyNm61mE",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-12-20T18:01:49Z",
+   "t": "Sculta: 3D for your AI agent, no Blender needed",
+   "s": "This 3D engine weighs less than 2 MB, and it's made for your AI agent: Sculta. 4 things to know before you plug it in: what it does, its author's num…",
+   "tags": [
+    "Dr Firas"
+   ],
+   "url": "https://www.youtube.com/shorts/ZzeZyNm61mE",
+   "ta": "Sculta: 3D لوكيل الذكاء الاصطناعي الخاص بك، لا حاجة إلى الخلاط",
+   "sa": "يزن هذا المحرك ثلاثي الأبعاد أقل من 2 ميجابايت، وهو مصمم لوكيل الذكاء الاصطناعي الخاص بك: Sculta. 4 أشياء يجب معرفتها قبل توصيله: وظيفته، رقم مؤلفه...",
+   "h": "توليد 3D للـ AI agent بدون Blender",
+   "x": "أداة Sculta تتيح للـ AI agent إنشاء نماذج 3D خفيفة بوزن أقل من 2 ميجابايت لتسريع الشغل المعماري.",
+   "tg": [
+    "AI",
+    "3D",
+    "Agent"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "yt-qE4ZtmApcmY",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-12-20T17:20:01Z",
+   "t": "NEW #anthropic BAN incoming!",
+   "s": "Another weekend, another Anthropic controversy. 👀 Anthropic is restricting the use of its upcoming Claude Opus model for LLM pretraining research. So…",
+   "tags": [
+    "1littlecoder"
+   ],
+   "url": "https://www.youtube.com/shorts/qE4ZtmApcmY",
+   "ta": "حظر #أنثروبي جديد وارد!",
+   "sa": "عطلة نهاية أسبوع أخرى، وجدل أنثروبي آخر. 👀 تقوم Anthropic بتقييد استخدام نموذج Claude Opus القادم لأبحاث التدريب المسبق على LLM. لذا…"
+  },
   {
    "id": "yt-GKSvSjA-cNQ",
    "cat": "long",
@@ -42,6 +157,20 @@
     "BIM"
    ],
    "tp": "news"
+  },
+  {
+   "id": "hn-50977977",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-20T15:35:01Z",
+   "t": "NY Gov. vetoes balcony solar and surveillance pricing bills",
+   "s": "19 نقطة، 1 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://gothamist.com/news/ny-gov-hochul-vetoes-balcony-solar-and-surveillance-pricing-bills",
+   "url2": "https://news.ycombinator.com/item?id=50977977",
+   "ta": "حكومة نيويورك تستخدم حق النقض ضد فواتير تسعير الطاقة الشمسية والمراقبة"
   },
   {
    "id": "hn-50977830",
@@ -1076,7 +1205,14 @@
     "OpenAI"
    ],
    "url": "https://www.youtube.com/shorts/EwzbLgHGjj8",
-   "ta": "ما الذي ستبنيه داخل ChatGPT في يوم واحد؟"
+   "ta": "ما الذي ستبنيه داخل ChatGPT في يوم واحد؟",
+   "h": "مشاريع مبهرة داخل ChatGPT في يوم واحد",
+   "x": "مطورون يبنون ChatGPT plugins ذكية لحل مشاكل يومية ومعمارية معقدة.",
+   "tg": [
+    "AI",
+    "ChatGPT"
+   ],
+   "tp": "agents"
   },
   {
    "id": "yt-tcn1M5VoFPE",
@@ -1691,7 +1827,14 @@
     "Agents"
    ],
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNak4xakVIanRhNGJ5elplRy1iYmlXdUd4T0JtM2xNMjlvMW92YzhJdzNMWmtDVVFFSXhtVzZPbElwX1RBdl9ZYk41SVZkQVZ2a0VMNVo0VU9DRHZQV0Q2NmJkenctQ0ZtT3htRG5YUTZnaVNvQXNhcnA1NnItWEhfRXFpR1V5X0F5b0tsUzRCaUUtM1MxZkNZX3JkR3AxcERjSm81Zm9nVWVqcDNp?oc=5",
-   "ta": "خفض تكاليف الرمز المميز لعامل ترميز الذكاء الاصطناعي باستخدام الرسوم البيانية البرمجية على Spanner"
+   "ta": "خفض تكاليف الرمز المميز لعامل ترميز الذكاء الاصطناعي باستخدام الرسوم البيانية البرمجية على Spanner",
+   "h": "تقليل تكلفة Tokens الـ AI agents",
+   "x": "استخدام code graphs على Spanner لخفض تكلفة التشغيل لمساعدي الكود الذكي.",
+   "tg": [
+    "AI",
+    "Agents"
+   ],
+   "tp": "agents"
   },
   {
    "id": "af-httpssimonwillisonnet2026Dec18searchopendataportals",
@@ -3538,7 +3681,14 @@
     "جديد كلياً"
    ],
    "url": "https://github.com/ndragun92/gamedev-craft",
-   "ta": "ndragun92/gamedev-craft: مهارات وإرشادات عملية لتطوير الألعاب لوكلاء تشفير الذكاء الاصطناعي. دروس من البناء…"
+   "ta": "ndragun92/gamedev-craft: مهارات وإرشادات عملية لتطوير الألعاب لوكلاء تشفير الذكاء الاصطناعي. دروس من البناء…",
+   "h": "دليل تطوير ألعاب للـ AI coding agents",
+   "x": "دروس عملية وممارسات موجهة لتحسين أداء الـ AI agents في كتابة الكود.",
+   "tg": [
+    "Python",
+    "AI"
+   ],
+   "tp": "oss"
   },
   {
    "id": "gh-1501192033",
@@ -4674,12 +4824,12 @@
    ],
    "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQWEpnazQzRXo0Sk5CUzB4MXZxNFo2SThMUlhQSEU3djZSOGdCdWtmWTktQmQ5bnp6NDZwTGpTMF94anZqX3AtcmxZSW8yZmZWaU51dk4tT0NacVlTcGwxS1ZTNEV2QzZ6NFRoVHhHdnJwMjZFaFZCSUZ1eW5IUVlQVEZNdERNcXRNZGwzOWhvc1o2Q3BsQmdCZjQ2eFJZckJaV1RNMms0WU53ZVZRUnNWZUVEamI3ZUh3bGxxMEFla29YRmN3TlAyejhWNjBzWWptOHgzUGJsM1Vlam9GczJieEUwbi1ISkR5WFFlb2lCdVA0eUJWQnlBNWhhNDNTRnJmalhCWk5Tb1djMHpZZGw3eHpLMk1yMnJkaXRaNi05TW51Z0ZfREV5LWhIckFiRGRaZVcwcE9MZldZSFZnaUhJc0RwNVFuRzhlemxYSG50MA?oc=5",
    "ta": "التحول إلى بناء الجيل التالي: من العمليات المتصلة إلى اتخاذ القرارات التنبؤية",
-   "h": "مستقبل الـ Construction نحو الـ Predictive Decision Making",
-   "x": "كيف تتحول مشاريع الـ BIM والـ Construction من مجرد عمليات مترابطة لاتخاذ قرارات تنبؤية ذكية.",
+   "h": "التحول نحو الـ Predictive Decision Making في الـ Construction",
+   "x": "تعرف على كيفية الانتقال بالـ BIM والعمليات الهندسية نحو اتخاذ القرار التنبؤي المتطور.",
    "tg": [
     "BIM",
     "Construction",
-    "Predictive AI"
+    "Predictive"
    ],
    "tp": "arch"
   },
@@ -4738,6 +4888,27 @@
    ],
    "tp": "agents",
    "ta": "ما هي تكلفة الذكاء الاصطناعي في عام 2026؟ مقارنة الأسعار الكاملة"
+  },
+  {
+   "id": "gn-ollamalistmodelsinventory4apisin10steps75min",
+   "cat": "agents",
+   "src": "shattered.io",
+   "ts": "2026-12-17T05:37:48Z",
+   "t": "Ollama List Models: Inventory 4 APIs in 10 Steps, 75 Min",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb01sQVZQV0UzelFqY3hfYWhiaFVyUGFvWWVqTHh6WGR6UUZnS0hUM2E4OUxwQUI1YnJuczd4Vk1rbXIxZHRtWjQyRXFXU1dQcHlVZkpOUl9GTzFKYjdLQnhvcm0wd0dfUVBOTEZUQm5NYzdvTHFrMFZaQm05NE5zN2NMRjZaSGV5dUpJ?oc=5",
+   "ta": "نماذج قائمة Ollama: جرد 4 واجهات برمجة التطبيقات في 10 خطوات، 75 دقيقة",
+   "h": "جرد نماذج الـ Ollama وربط الـ APIs",
+   "x": "دليلك السريع لبناء وتتبع الـ APIs باستخدام نماذج الذكاء الاصطناعي المحلية خلال دقائق.",
+   "tg": [
+    "Ollama",
+    "APIs",
+    "AI"
+   ],
+   "tp": "agents"
   },
   {
    "id": "yt-UOM938uBhm0",
@@ -5997,7 +6168,15 @@
    ],
    "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
    "ta": "أنشئ مقطعًا صوتيًا وحرر كلمات الأغاني | كيف تفعل مع ليريا 4 (الحلقة 1)",
-   "sa": "تعرف على كيفية إنشاء مقطوعة موسيقية من الصوت، وتحرير كلمات الأغاني، وترجمة الخطوط الصوتية في Lyria 4. في الحلقة 1 من \"How to with Lyria 4\"، التقنيات الإبداعية..."
+   "sa": "تعرف على كيفية إنشاء مقطوعة موسيقية من الصوت، وتحرير كلمات الأغاني، وترجمة الخطوط الصوتية في Lyria 4. في الحلقة 1 من \"How to with Lyria 4\"، التقنيات الإبداعية...",
+   "h": "تعلم هندسة الصوت وتعديل الكلمات مع Lyria 4",
+   "x": "دليلك العملي لإنتاج وتعديل المسارات الصوتية باستخدام الذكاء الاصطناعي.",
+   "tg": [
+    "Lyria",
+    "Audio",
+    "AI"
+   ],
+   "tp": "news"
   },
   {
    "id": "yt-2Rd0bI-JZUw",
@@ -6305,7 +6484,14 @@
    ],
    "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
    "url2": "https://news.ycombinator.com/item?id=50916849",
-   "ta": "يقول التقرير إن كوريا الشمالية كانت وراء 83٪ من سرقة العملات المشفرة العالمية في عام 2026"
+   "ta": "يقول التقرير إن كوريا الشمالية كانت وراء 83٪ من سرقة العملات المشفرة العالمية في عام 2026",
+   "h": "كوريا الشمالية تتصدر سرقة العملات المشفرة",
+   "x": "تقرير أمني يكشف تورط كوريا الشمالية في 83% من سرقات الكريبتو العالمية.",
+   "tg": [
+    "Security",
+    "Crypto"
+   ],
+   "tp": "news"
   },
   {
    "id": "gh-1498974460",
@@ -6340,7 +6526,14 @@
    ],
    "url": "https://television.wiki/",
    "url2": "https://news.ycombinator.com/item?id=50916764",
-   "ta": "Show HN: WikiTV - شاهد أي مقالة في ويكيبيديا كبرنامج تلفزيوني مباشر"
+   "ta": "Show HN: WikiTV - شاهد أي مقالة في ويكيبيديا كبرنامج تلفزيوني مباشر",
+   "h": "حول مقالات ويكيبيديا إلى برنامج تلفزيوني",
+   "x": "أداة جديدة تتيح لك تحويل أي مقال على ويكيبيديا لعرض تلفزيوني مولد بالكامل.",
+   "tg": [
+    "WikiTV",
+    "OpenSource"
+   ],
+   "tp": "oss"
   },
   {
    "id": "gn-threethingsacisoshoulddowhenanaiagentgoeslivein30days",
@@ -6367,151 +6560,13 @@
    ],
    "url": "https://www.youtube.com/watch?v=p_pHo5fP3_0",
    "ta": "Claude Fable 5.5 HUGE LEAK وKimi K3.5 وNew Gemini Incoming وOpenAI's Breakthrough وLyria 4! أخبار الذكاء الاصطناعي",
-   "sa": "قم بإعطاء هدف واحد لفريق كامل من وكلاء الذكاء الاصطناعي وقم فقط بمراجعة طلبات السحب التي يرسلونها مرة أخرى. تجربة مسارات العمل في المصنع: https://factory.com/product/…"
-  },
-  {
-   "id": "hn-50915919",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-16T07:02:26Z",
-   "t": "Tell HN: It's \"IBM's HCP Terraform Breach\", Not \"HashiCorp's\"",
-   "s": "13 نقطة، 1 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://news.ycombinator.com/item?id=50915919",
-   "url2": "",
-   "ta": "أخبر HN: إنه \"اختراق HCP Terraform الخاص بشركة IBM\"، وليس \"HashiCorp\""
-  },
-  {
-   "id": "gn-opencodevsclaudecodewhichtousenowthatyourclaudeplanworksinbo",
-   "cat": "agents",
-   "src": "Fello AI",
-   "ts": "2026-12-16T06:07:35Z",
-   "t": "OpenCode vs Claude Code: Which to Use Now That Your Claude Plan Works in Both",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51ZkpFN3VUZ1BpeUo4WG56S2VSZkZzVWl5cTh0YmU0cVZPQ21MLVB5Nm9zeTBUUTNIb2I1bTlCWWpPX0doNk1SODZ6cFlkS3hjQmFXVEk1NA?oc=5",
-   "ta": "OpenCode مقابل Claude Code: ما الذي يجب استخدامه الآن بعد أن تعمل خطة Claude الخاصة بك في كليهما",
-   "h": "مقارنة OpenCode و Claude Code",
-   "x": "دليل سريع يساعدك تختار الأداة الأنسب لشغل الكود والـ AI Agents عندك.",
+   "sa": "قم بإعطاء هدف واحد لفريق كامل من وكلاء الذكاء الاصطناعي وقم فقط بمراجعة طلبات السحب التي يرسلونها مرة أخرى. تجربة مسارات العمل في المصنع: https://factory.com/product/…",
+   "h": "فريق من الـ AI agents يكتب الكود ويرسل PRs",
+   "x": "تابع كيف تُدير فريقاً من الوكلاء الذكيين لمراجعة ودمج الأكواد آلياً.",
    "tg": [
-    "Claude Code",
-    "OpenCode",
-    "Agents"
-   ],
-   "tp": "agents"
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Dec16datasette",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-12-16T05:30:37Z",
-   "t": "datasette 1.0a49",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Dec/16/datasette/",
-   "ta": "مجموعة البيانات 1.0a49",
-   "h": "إطلاق نسخة Datasette 1.0a49",
-   "x": "تحديث جديد لمختصي تحليل البيانات والتعامل مع قواعد البيانات بمرونة.",
-   "tg": [
-    "Datasette",
-    "Data"
-   ],
-   "tp": "oss"
-  },
-  {
-   "id": "hn-50914988",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-16T04:43:43Z",
-   "t": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-   "s": "106 نقطة، 24 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://sparkyniner.github.io/undertone/",
-   "url2": "https://news.ycombinator.com/item?id=50914988",
-   "ta": "Show HN: Undertone - مراسلة مشفرة دون اتصال بالإنترنت باستخدام صوت شبه فوق صوتي",
-   "h": "Undertone لنقل الرسائل المشفرة بالصوت",
-   "x": "فكرة تقنية مشفرة ومبتكرة للاتصال أوفلاين باستخدام الترددات الصوتية فوق الصوتية.",
-   "tg": [
-    "Encryption",
-    "Audio"
-   ],
-   "tp": "news"
-  },
-  {
-   "id": "hn-50914832",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-16T04:20:38Z",
-   "t": "Ask HN: Is the mood tense?",
-   "s": "93 نقطة، 102 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://news.ycombinator.com/item?id=50914832",
-   "url2": "",
-   "ta": "اسأل HN: هل المزاج متوتر؟"
-  },
-  {
-   "id": "hn-50914594",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-16T03:48:24Z",
-   "t": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-   "s": "15 نقطة، 4 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-   "url2": "https://news.ycombinator.com/item?id=50914594",
-   "ta": "اللوغاريتمات المنفصلة للمنحنى الإهليلجي بالزمن L[1/2]."
-  },
-  {
-   "id": "hn-50914441",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-16T03:26:39Z",
-   "t": "AI attack tools are making margin calls on tech debt",
-   "s": "91 نقطة، 57 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "url2": "https://news.ycombinator.com/item?id=50914441",
-   "ta": "تقوم أدوات هجوم الذكاء الاصطناعي بإجراء مكالمات هامشية على ديون التكنولوجيا",
-   "h": "أدوات الهجوم بالـ AI تكشف الديون التقنية",
-   "x": "ازاي الـ AI بيضغط على الـ Tech Debt وبيجبر الفرق الهندسية على إعادة التنظيم.",
-   "tg": [
-    "Security",
-    "AI"
-   ],
-   "tp": "news"
-  },
-  {
-   "id": "yt-3RYwYFE9U_I",
-   "cat": "reels",
-   "src": "YouTube",
-   "ts": "2026-12-16T03:05:52Z",
-   "t": "How Baku Lets AI Agents Use Blender Without a Screen",
-   "s": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co…",
-   "tags": [
-    "Matthew Berman"
-   ],
-   "url": "https://www.youtube.com/shorts/3RYwYFE9U_I",
-   "ta": "كيف تسمح باكو لعملاء الذكاء الاصطناعي باستخدام الخلاط بدون شاشة",
-   "sa": "انضم إلى رسالتي الإخبارية للحصول على تحديثات منتظمة للذكاء الاصطناعي 👇🏼 https://forwardfuture.com روابطي 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co...",
-   "h": "شغل AI Agents على Blender بدون شاشة",
-   "x": "تعرف إزاي الـ AI agents تقدر تتحكم في Blender وتنفذ مهام هندسية بالخلفية.",
-   "tg": [
-    "Blender",
-    "Agents"
+    "Agents",
+    "Claude",
+    "Workstreams"
    ],
    "tp": "agents"
   }
