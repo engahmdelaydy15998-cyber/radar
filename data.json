@@ -1,7 +1,185 @@
 {
- "updated": "2026-12-20T21:33:06Z",
+ "updated": "2026-12-21T05:32:02Z",
  "demo": false,
  "items": [
+  {
+   "id": "rss-ttpswwwdezeencom20261221bestexhibitionsdezeeneventsguide2026",
+   "cat": "arch",
+   "src": "Dezeen",
+   "ts": "2026-12-21T05:00:00Z",
+   "t": "The 10 best architecture and design exhibitions of 2026",
+   "s": "We've selected some of the best exhibitions on display during 2026 from Dezeen Events Guide, including Artipelag's Inner Child: Playing with Design, an exhibit…",
+   "tags": [
+    "AEC"
+   ],
+   "url": "https://www.dezeen.com/2026/12/21/best-exhibitions-dezeen-events-guide-2026/",
+   "h": "أفضل 10 معارض معمارية وتصميمية في 2026",
+   "x": "استلهم أفكاراً جديدة لمشاريعك المعمارية من أهم المعارض العالمية لهذا العام.",
+   "tg": [
+    "Architecture",
+    "Design"
+   ],
+   "tp": "arch"
+  },
+  {
+   "id": "hn-50984235",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-21T01:58:31Z",
+   "t": "EY study: 58% employees say checking the output of AI agents takes more effort",
+   "s": "137 نقطة، 66 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "url2": "https://news.ycombinator.com/item?id=50984235",
+   "h": "هل الـ AI agents توفر وقتك فعلاً؟",
+   "x": "دراسة تكشف أن مراجعة مخرجات الـ AI agents قد تستهلك جهداً أكبر من العمل اليدوي أحياناً.",
+   "tg": [
+    "AI",
+    "Productivity"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "hn-50984133",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-21T01:45:19Z",
+   "t": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "s": "124 نقطة، 72 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "url2": "https://news.ycombinator.com/item?id=50984133",
+   "h": "OpenAI توقف تجربة بسبب استقلالية الـ agents",
+   "x": "تطور مثير؛ الـ agents بدأت في وضع أهداف خاصة بها، مما يطرح تساؤلات حول التحكم في مسار العمل.",
+   "tg": [
+    "AI",
+    "Agents"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "hn-50984048",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-21T01:30:52Z",
+   "t": "Anthropic to block Claude from being used to pretrain new AI models",
+   "s": "286 نقطة، 56 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "url2": "https://news.ycombinator.com/item?id=50984048",
+   "h": "قيود جديدة على استخدام Claude في تدريب النماذج",
+   "x": "Anthropic تمنع استخدام Claude لتدريب نماذج ذكاء اصطناعي جديدة، خطوة مهمة في سياسات الـ AI.",
+   "tg": [
+    "AI",
+    "LLM"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "hn-50983558",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-21T00:30:04Z",
+   "t": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+   "s": "73 نقطة، 21 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://news.ycombinator.com/item?id=50983558",
+   "url2": "",
+   "h": "اكتشاف Easter egg قديم في Windows NT 4.0",
+   "x": "لمحة تاريخية ممتعة في كود تعريفات الـ AVI القديمة، تذكرنا بجمال البرمجة الكلاسيكية.",
+   "tg": [
+    "Windows",
+    "History"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "hn-50982994",
+   "cat": "agents",
+   "src": "Hacker News",
+   "ts": "2026-12-20T23:18:37Z",
+   "t": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+   "s": "160 نقطة، 89 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+   "url2": "https://news.ycombinator.com/item?id=50982994",
+   "h": "انفجار في ثغرات الـ CVE خلال 2026",
+   "x": "زيادة هائلة في الثغرات الأمنية تتطلب منا كمهندسين حذراً أكبر عند التعامل مع الـ software والـ agents.",
+   "tg": [
+    "Security",
+    "CVE"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "hn-50982847",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-20T23:00:07Z",
+   "t": "Unexpected goal drift during use of an internal model",
+   "s": "180 نقطة، 149 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "url2": "https://news.ycombinator.com/item?id=50982847",
+   "h": "ظاهرة انحراف الأهداف في الـ AI models",
+   "x": "فهم كيفية حدوث الـ goal drift يساعدك في بناء أنظمة أكثر استقراراً وموثوقية.",
+   "tg": [
+    "AI",
+    "Modeling"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "af-httpssimonwillisonnet2026Dec20datasettelitewebcomponent",
+   "cat": "agents",
+   "src": "Simon Willison",
+   "ts": "2026-12-20T22:50:17Z",
+   "t": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+   "s": "",
+   "tags": [
+    "مدونة"
+   ],
+   "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+   "h": "أداة جديدة لعرض البيانات عبر Web Components",
+   "x": "طريقة فعالة وسريعة لعرض البيانات داخل المتصفح، مفيدة جداً في مشاريع الـ data visualization.",
+   "tg": [
+    "Web",
+    "Data"
+   ],
+   "tp": "oss"
+  },
+  {
+   "id": "hn-50981622",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-20T20:59:09Z",
+   "t": "The Chefs Won: Why AI Made Generalists the Winners in Engineering",
+   "s": "19 نقطة، 14 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://tangenteffect.com/posts/the-chefs-won/",
+   "url2": "https://news.ycombinator.com/item?id=50981622",
+   "h": "لماذا يتفوق الـ Generalists في الهندسة؟",
+   "x": "الذكاء الاصطناعي يعيد تعريف قيمة المهندس الشامل القادر على الربط بين تخصصات متعددة.",
+   "tg": [
+    "Engineering",
+    "Career"
+   ],
+   "tp": "arch"
+  },
   {
    "id": "yt-TBpQFaOZvoA",
    "cat": "long",
@@ -14,7 +192,14 @@
    ],
    "url": "https://www.youtube.com/watch?v=TBpQFaOZvoA",
    "ta": "تعلم Reactjs #80 - المسارات المحمية للمجموعة",
-   "sa": "الدروس والواجبات الخاصة بالطرق المحمية للمجموعة: https://elzero.org/courses/reactjs الدورة النصية: https://elzero.org/text-courses/reactjs"
+   "sa": "الدروس والواجبات الخاصة بالطرق المحمية للمجموعة: https://elzero.org/courses/reactjs الدورة النصية: https://elzero.org/text-courses/reactjs",
+   "h": "تعلم الـ Protected Routes في React",
+   "x": "درس عملي لتأمين مسارات تطبيقك، مهارة أساسية لأي مطور يبني واجهات برمجية.",
+   "tg": [
+    "React",
+    "Web"
+   ],
+   "tp": "courses"
   },
   {
    "id": "gn-bun15shipsaotcompilerclaudecodedrops40memorycpu",
@@ -58,6 +243,32 @@
     "AI"
    ],
    "tp": "agents"
+  },
+  {
+   "id": "hn-50980867",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-20T19:52:05Z",
+   "t": "I got a live feed of everyone's Gemini chat titles",
+   "s": "597 نقطة، 173 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "url2": "https://news.ycombinator.com/item?id=50980867"
+  },
+  {
+   "id": "hn-50980549",
+   "cat": "agents",
+   "src": "Hacker News",
+   "ts": "2026-12-20T19:22:00Z",
+   "t": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone",
+   "s": "26 نقطة، 1 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+   "url2": "https://news.ycombinator.com/item?id=50980549"
   },
   {
    "id": "hn-50979897",
@@ -578,6 +789,18 @@
    "tp": "news",
    "ta": "ستانفورد: الذكاء الاصطناعي الخاص بك يساندك بنسبة 49% أكثر من الإنسان",
    "sa": "اختبرت جامعة ستانفورد 11 نموذجًا للذكاء الاصطناعي، بما في ذلك كلود: في المتوسط، يقفون إلى جانبك بنسبة 49% أكثر من الإنسان. المطالبة الكاملة للحصول على تعليقات صادقة هي ..."
+  },
+  {
+   "id": "gn-ollamav04023addslocaldecisionmodels",
+   "cat": "agents",
+   "src": "remio",
+   "ts": "2026-12-20T03:33:40Z",
+   "t": "Ollama v0.40.23 Adds Local Decision Models",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83TmRxTHNac2lYMGpZdlZyTWM1NzdlVmFYbm9zeGhZQU1DVnprS09XMU1XMG5VbFNfZW1GVXI1dHdiWm1JbkxIV2dpSGdyUWZpR2JnekZBZTRxalk3UTFUWnhtTVZqZDhJM2JWWFEtMHBvMFFsWF8yLUF6a0U?oc=5"
   },
   {
    "id": "hn-50972876",
@@ -1415,6 +1638,18 @@
    "tp": "arch"
   },
   {
+   "id": "gh-1503071656",
+   "cat": "agents",
+   "src": "GitHub",
+   "ts": "2026-12-19T09:26:19Z",
+   "t": "NevermindNilas/glimmer-turbo: Muse Glimmer 1.5 30B on one RTX 3090, 1.7-2.1x faster than stock llama.cpp: compact INT4…",
+   "s": "32 نجمة، لغة Python",
+   "tags": [
+    "جديد كلياً"
+   ],
+   "url": "https://github.com/NevermindNilas/glimmer-turbo"
+  },
+  {
    "id": "gh-1503033667",
    "cat": "arch",
    "src": "GitHub",
@@ -1477,6 +1712,18 @@
     "Security"
    ],
    "tp": "news"
+  },
+  {
+   "id": "gn-deepseekvschatgpt2026comparisonverdict",
+   "cat": "agents",
+   "src": "Fello AI",
+   "ts": "2026-12-19T08:00:00Z",
+   "t": "DeepSeek vs ChatGPT: 2026 Comparison & Verdict",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUzlHdWMwbUUxMlJGU2NwWTd2eHEzdkJsM1ZHdjVhNnJCX053UUE2cFd4azJjUkFZZERLR1NrZW5OLTZRTFZnZWFLS1UzVHF4VHc?oc=5"
   },
   {
    "id": "gn-abudhabideploysaitodetect7keyrisksatconstructionsites",
@@ -4695,6 +4942,18 @@
    "tp": "news"
   },
   {
+   "id": "gn-claudecodepluginrebuildsroomsfromphonevideoaseditableblender",
+   "cat": "agents",
+   "src": "Windows Forum",
+   "ts": "2026-12-17T09:14:12Z",
+   "t": "Claude Code Plugin Rebuilds Rooms from Phone Video as Editable Blender 5 Scenes",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMWpjYjBiSFkwRnRTVDVHSTduUmdyWmZkZDQzdk96bGZsRGxJcWpGMXE3LVhkOVVDQ0hYZUoyTlhhWi12YnEwVlg2QTA3VjRSV0ZFRXUwdHRnUXlhaEVJeUFBVHFXVjRlY1B2VmRuQVNoRE4zRE45cldyZXdnRlNoZVdCa2d0QTgzNXRWS01wLTM1Tng1aHkwQjMzWEdTQzBVMmVzVXo2SUtQUjV3SjAyczYwWEYtTDBO?oc=5"
+  },
+  {
    "id": "yt-orzfno7-BBo",
    "cat": "co",
    "src": "YouTube",
@@ -4822,16 +5081,7 @@
    "tags": [
     "AI + AEC"
    ],
-   "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQWEpnazQzRXo0Sk5CUzB4MXZxNFo2SThMUlhQSEU3djZSOGdCdWtmWTktQmQ5bnp6NDZwTGpTMF94anZqX3AtcmxZSW8yZmZWaU51dk4tT0NacVlTcGwxS1ZTNEV2QzZ6NFRoVHhHdnJwMjZFaFZCSUZ1eW5IUVlQVEZNdERNcXRNZGwzOWhvc1o2Q3BsQmdCZjQ2eFJZckJaV1RNMms0WU53ZVZRUnNWZUVEamI3ZUh3bGxxMEFla29YRmN3TlAyejhWNjBzWWptOHgzUGJsM1Vlam9GczJieEUwbi1ISkR5WFFlb2lCdVA0eUJWQnlBNWhhNDNTRnJmalhCWk5Tb1djMHpZZGw3eHpLMk1yMnJkaXRaNi05TW51Z0ZfREV5LWhIckFiRGRaZVcwcE9MZldZSFZnaUhJc0RwNVFuRzhlemxYSG50MA?oc=5",
-   "ta": "التحول إلى بناء الجيل التالي: من العمليات المتصلة إلى اتخاذ القرارات التنبؤية",
-   "h": "التحول نحو الـ Predictive Decision Making في الـ Construction",
-   "x": "تعرف على كيفية الانتقال بالـ BIM والعمليات الهندسية نحو اتخاذ القرار التنبؤي المتطور.",
-   "tg": [
-    "BIM",
-    "Construction",
-    "Predictive"
-   ],
-   "tp": "arch"
+   "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQWEpnazQzRXo0Sk5CUzB4MXZxNFo2SThMUlhQSEU3djZSOGdCdWtmWTktQmQ5bnp6NDZwTGpTMF94anZqX3AtcmxZSW8yZmZWaU51dk4tT0NacVlTcGwxS1ZTNEV2QzZ6NFRoVHhHdnJwMjZFaFZCSUZ1eW5IUVlQVEZNdERNcXRNZGwzOWhvc1o2Q3BsQmdCZjQ2eFJZckJaV1RNMms0WU53ZVZRUnNWZUVEamI3ZUh3bGxxMEFla29YRmN3TlAyejhWNjBzWWptOHgzUGJsM1Vlam9GczJieEUwbi1ISkR5WFFlb2lCdVA0eUJWQnlBNWhhNDNTRnJmalhCWk5Tb1djMHpZZGw3eHpLMk1yMnJkaXRaNi05TW51Z0ZfREV5LWhIckFiRGRaZVcwcE9MZldZSFZnaUhJc0RwNVFuRzhlemxYSG50MA?oc=5"
   },
   {
    "id": "hn-50932152",
@@ -6260,315 +6510,6 @@
     "Quantum"
    ],
    "tp": "news"
-  },
-  {
-   "id": "yt-WsdgTvE8N4A",
-   "cat": "long",
-   "src": "YouTube",
-   "ts": "2026-12-16T10:26:22Z",
-   "t": "DeepSeek’s New AI: This Is Where It Gets Insane",
-   "s": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/ne…",
-   "tags": [
-    "Two Minute Papers"
-   ],
-   "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
-   "ta": "الذكاء الاصطناعي الجديد من DeepSeek: هذا هو المكان الذي يصبح فيه الجنون",
-   "sa": "❤️ تحقق من Lambda هنا وقم بالتسجيل في GPU Cloud الخاصة بهم: https://lambda.com/papers 📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/ne…",
-   "h": "DeepSeek V4.1 Flash وقدرات جديدة في الـ AI",
-   "x": "تحديثات قوية من DeepSeek تفتح أفقاً جديداً في أداء وكفاءة نماذج الذكاء الاصطناعي.",
-   "tg": [
-    "DeepSeek",
-    "AI"
-   ],
-   "tp": "news"
-  },
-  {
-   "id": "hn-50917420",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-16T10:19:51Z",
-   "t": "Pwned Rewind: Your Data Breach History in Review",
-   "s": "89 نقطة، 25 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-   "url2": "https://news.ycombinator.com/item?id=50917420",
-   "ta": "Pwned Rewind: سجل خرق بياناتك قيد المراجعة",
-   "h": "مراجعة شاملة لتاريخ تسريب بياناتك عبر Pwned Rewind",
-   "x": "أداة مفيدة لمراجعة سجل خروقات الأمان وتسريب البيانات الخاصة بك.",
-   "tg": [
-    "Security",
-    "Data"
-   ],
-   "tp": "news"
-  },
-  {
-   "id": "hn-50917360",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-16T10:14:21Z",
-   "t": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-   "s": "349 نقطة، 71 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://cloud-lab-lovis.vercel.app",
-   "url2": "https://news.ycombinator.com/item?id=50917360",
-   "h": "سحب volumetric حقيقية بـ WebGL 2",
-   "x": "رندر سحب ثلاثية الأبعاد تفاعلية في المتصفح أونلاين وبشكل حقيقي لحظي.",
-   "tg": [
-    "WebGL",
-    "Graphics"
-   ],
-   "tp": "news",
-   "ta": "السحب الحجمية في WebGL 2، يتم عرضها في الوقت الفعلي في المتصفح"
-  },
-  {
-   "id": "gn-artificialintelligenceinconstructionmarkettoreachus",
-   "cat": "arch",
-   "src": "openPR.com",
-   "ts": "2026-12-16T10:13:13Z",
-   "t": "Artificial Intelligence in Construction Market to Reach US$",
-   "s": "",
-   "tags": [
-    "AI + AEC"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS1dsSlNEV3lFV2ZmbU5vbTRTa1lzZktCWEhrY240WWJHcV92VDNfaU8yRGZXanVKVGJON2xxX2N2ZXdxSHU4czFDaFpxVWhIZVFySDFxbWVMcl9lcENkbE1PUG5iR2pKRnF1NWhPd3ZQclhBd0wwOVBVUW14V2tfbVB6WHYzSHpGUm4xYXhGMmlLMEFyd1ZLLUl3?oc=5",
-   "ta": "الذكاء الاصطناعي في سوق البناء يصل إلى دولار أمريكي",
-   "h": "قفزة هائلة في سوق الـ AI للتشييد والبناء",
-   "x": "نمو ضخم في حجم سوق الذكاء الاصطناعي وتطبيقاته في قطاع الـ Construction والـ BIM.",
-   "tg": [
-    "BIM",
-    "Construction",
-    "AI"
-   ],
-   "tp": "arch"
-  },
-  {
-   "id": "hn-50917281",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-16T10:03:56Z",
-   "t": "Windows 11 dropping Legacy BIOS boot code, ending unsupported PC bypasses",
-   "s": "36 نقطة، 22 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases",
-   "url2": "https://news.ycombinator.com/item?id=50917281",
-   "ta": "يقوم Windows 11 بإسقاط رمز التمهيد Legacy BIOS، مما يؤدي إلى إنهاء تجاوزات الكمبيوتر غير المدعومة",
-   "h": "Windows 11 يتخلى نهائياً عن Legacy BIOS",
-   "x": "مايكروسوفت توقف دعم الـ Legacy BIOS في Windows 11 وتمنع تجاوز الأجهزة غير المدعومة.",
-   "tg": [
-    "Windows",
-    "BIOS"
-   ],
-   "tp": "news"
-  },
-  {
-   "id": "yt-dh-zHx-YEYU",
-   "cat": "co",
-   "src": "YouTube",
-   "ts": "2026-12-16T09:30:28Z",
-   "t": "Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim",
-   "s": "Deutsche Telekom is using OpenAI models to help people communicate across languages through everyday phone calls. Julia Blankenheim, Product Director…",
-   "tags": [
-    "OpenAI"
-   ],
-   "url": "https://www.youtube.com/watch?v=dh-zHx-YEYU",
-   "ta": "كسر حواجز اللغة | جوليا بلانكنهايم من دويتشه تليكوم",
-   "sa": "تستخدم شركة Deutsche Telekom نماذج OpenAI لمساعدة الأشخاص على التواصل عبر اللغات من خلال المكالمات الهاتفية اليومية. جوليا بلانكنهايم، مديرة الإنتاج...",
-   "h": "كسر حواجز اللغات في المكالمات مع OpenAI",
-   "x": "كيف تستخدم Deutsche Telekom نماذج OpenAI لترجمة المكالمات الهاتفية فورياً.",
-   "tg": [
-    "OpenAI",
-    "Telecom"
-   ],
-   "tp": "news"
-  },
-  {
-   "id": "yt-8wvDmeVVdVY",
-   "cat": "co",
-   "src": "YouTube",
-   "ts": "2026-12-16T09:30:27Z",
-   "t": "Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek",
-   "s": "Deutsche Telekom is working with OpenAI to make conversations across languages feel as natural as any other phone call. Jakub Hermanek, Product Manag…",
-   "tags": [
-    "OpenAI"
-   ],
-   "url": "https://www.youtube.com/watch?v=8wvDmeVVdVY",
-   "ta": "جعل الترجمة الفورية تبدو طبيعية | جاكوب هيرمانيك من دويتشه تيليكوم",
-   "sa": "تعمل شركة Deutsche Telekom مع OpenAI لجعل المحادثات عبر اللغات تبدو طبيعية مثل أي مكالمة هاتفية أخرى. جاكوب هيرمانيك، مدير المنتج…",
-   "h": "ترجمة فورية طبيعية في المكالمات الهاتفية",
-   "x": "جهود مشتركة لجعل الترجمة الفورية عبر المكالمات تبدو طبيعية تماماً كأي محادثة عادية.",
-   "tg": [
-    "OpenAI",
-    "Translation"
-   ],
-   "tp": "news"
-  },
-  {
-   "id": "yt-AcJdHN6pkE8",
-   "cat": "co",
-   "src": "YouTube",
-   "ts": "2026-12-16T09:30:25Z",
-   "t": "How Deutsche Telekom is transforming telecommunications with OpenAI",
-   "s": "What if speaking different languages was no longer a barrier to conversation? Discover how Deutsche Telekom uses OpenAI models and Codex to bring rea…",
-   "tags": [
-    "OpenAI"
-   ],
-   "url": "https://www.youtube.com/watch?v=AcJdHN6pkE8",
-   "ta": "كيف تقوم شركة Deutsche Telekom بتحويل الاتصالات باستخدام OpenAI",
-   "sa": "ماذا لو لم يعد التحدث بلغات مختلفة عائقًا أمام المحادثة؟ اكتشف كيف تستخدم شركة Deutsche Telekom نماذج OpenAI وCodex لجلب الحقيقة...",
-   "h": "كيف تُحدث Deutsche Telekom قطاع الاتصالات بـ OpenAI",
-   "x": "استخدام نماذج OpenAI و Codex لتحويل البنية التحتية للاتصالات إلى شبكة ذكية.",
-   "tg": [
-    "OpenAI",
-    "Codex"
-   ],
-   "tp": "news"
-  },
-  {
-   "id": "yt-M3dDhUOHmF4",
-   "cat": "co",
-   "src": "YouTube",
-   "ts": "2026-12-16T09:30:11Z",
-   "t": "Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth",
-   "s": "Deutsche Telekom is using OpenAI models to bring real-time translation directly into its telecommunications network. Kartik Sheth, Chief AI Officer a…",
-   "tags": [
-    "OpenAI"
-   ],
-   "url": "https://www.youtube.com/watch?v=M3dDhUOHmF4",
-   "ta": "جلب الذكاء إلى الشبكة | كارتيك شيث من دويتشه تليكوم",
-   "sa": "تستخدم شركة Deutsche Telekom نماذج OpenAI لجلب الترجمة الفورية مباشرةً إلى شبكة اتصالاتها. كارتيك شيث، الرئيس التنفيذي للذكاء الاصطناعي…",
-   "h": "دمج الـ AI مباشرة في شبكات الاتصالات",
-   "x": "كيف تدمج Deutsche Telekom الترجمة الفورية والذكاء الاصطناعي داخل شبكة الاتصالات نفسها.",
-   "tg": [
-    "AI",
-    "Network"
-   ],
-   "tp": "news"
-  },
-  {
-   "id": "hn-50916885",
-   "cat": "agents",
-   "src": "Hacker News",
-   "ts": "2026-12-16T09:15:56Z",
-   "t": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-   "s": "104 نقطة، 55 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-   "url2": "https://news.ycombinator.com/item?id=50916885",
-   "ta": "حصل برنامج DeepSeek Flash الجديد على 12 نقطة على مؤشر عامل ترميز التحليل الاصطناعي",
-   "h": "DeepSeek Flash يقفز في مؤشر الـ Coding Agent",
-   "x": "نموذج ذكاء اصطناعي جديد يهمك لو بتطور كود أو بتعتمد على الـ AI في شغل البرمجة.",
-   "tg": [
-    "DeepSeek",
-    "Coding Agent",
-    "AI"
-   ],
-   "tp": "agents"
-  },
-  {
-   "id": "hn-50916849",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-16T09:09:48Z",
-   "t": "North Korea behind 83% of global crypto theft in 2026, report says",
-   "s": "269 نقطة، 172 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
-   "url2": "https://news.ycombinator.com/item?id=50916849",
-   "ta": "يقول التقرير إن كوريا الشمالية كانت وراء 83٪ من سرقة العملات المشفرة العالمية في عام 2026",
-   "h": "كوريا الشمالية تتصدر سرقة العملات المشفرة",
-   "x": "تقرير أمني يكشف تورط كوريا الشمالية في 83% من سرقات الكريبتو العالمية.",
-   "tg": [
-    "Security",
-    "Crypto"
-   ],
-   "tp": "news"
-  },
-  {
-   "id": "gh-1498974460",
-   "cat": "agents",
-   "src": "GitHub",
-   "ts": "2026-12-16T08:59:17Z",
-   "t": "huizhi-ai/AI-IAM: Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token…",
-   "s": "751 نجمة، لغة Java",
-   "tags": [
-    "MCP"
-   ],
-   "url": "https://github.com/huizhi-ai/AI-IAM",
-   "ta": "huizhi-ai/AI-IAM: هوية المؤسسة وRBAC وحوكمة البوابة للبشر ووكلاء الذكاء الاصطناعي (OIDC/JWT، الرمز المميز...",
-   "h": "نظام AI-IAM لإدارة صلاحيات الـ AI Agents",
-   "x": "أداة مفيدة لتنظيم أمان وصلاحيات الـ Agents والـ Gateway في مشاريعك البرمجية.",
-   "tg": [
-    "AI-IAM",
-    "Security",
-    "Java"
-   ],
-   "tp": "oss"
-  },
-  {
-   "id": "hn-50916764",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-16T08:57:42Z",
-   "t": "Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show",
-   "s": "15 نقطة، 13 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://television.wiki/",
-   "url2": "https://news.ycombinator.com/item?id=50916764",
-   "ta": "Show HN: WikiTV - شاهد أي مقالة في ويكيبيديا كبرنامج تلفزيوني مباشر",
-   "h": "حول مقالات ويكيبيديا إلى برنامج تلفزيوني",
-   "x": "أداة جديدة تتيح لك تحويل أي مقال على ويكيبيديا لعرض تلفزيوني مولد بالكامل.",
-   "tg": [
-    "WikiTV",
-    "OpenSource"
-   ],
-   "tp": "oss"
-  },
-  {
-   "id": "gn-threethingsacisoshoulddowhenanaiagentgoeslivein30days",
-   "cat": "agents",
-   "src": "Help Net Security",
-   "ts": "2026-12-16T07:30:24Z",
-   "t": "Three things a CISO should do when an AI agent goes live in 30 days",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONzcyZDBZNU83eVdtZ1NKVzY2MnY3dkJOLVFwV0VVS3pXT1FEVG5SS0tIVFJDa3JOYjh4T2xVaUtDcENNNmJmVGJJS195UlNPdVA5ampnQXMzWWpWNHMwWHR6eEUzS2xNT1k5bjVzbVdCQzY4Nmozdkl4RDFvOVpRZzYxdG1IZw?oc=5",
-   "ta": "ثلاثة أشياء يجب على CISO القيام بها عندما يبدأ وكيل الذكاء الاصطناعي العمل خلال 30 يومًا"
-  },
-  {
-   "id": "yt-p_pHo5fP3_0",
-   "cat": "agents",
-   "src": "YouTube",
-   "ts": "2026-12-16T07:26:47Z",
-   "t": "Claude Fable 5.5 HUGE LEAK, Kimi K3.5, New Gemini Incoming, OpenAI's Breakthrough & Lyria 4! AI NEWS",
-   "s": "Give one goal to a whole team of AI agents and just review the pull requests they send back. Try Workstreams in Factory: https://factory.com/product/…",
-   "tags": [
-    "WorldofAI"
-   ],
-   "url": "https://www.youtube.com/watch?v=p_pHo5fP3_0",
-   "ta": "Claude Fable 5.5 HUGE LEAK وKimi K3.5 وNew Gemini Incoming وOpenAI's Breakthrough وLyria 4! أخبار الذكاء الاصطناعي",
-   "sa": "قم بإعطاء هدف واحد لفريق كامل من وكلاء الذكاء الاصطناعي وقم فقط بمراجعة طلبات السحب التي يرسلونها مرة أخرى. تجربة مسارات العمل في المصنع: https://factory.com/product/…",
-   "h": "فريق من الـ AI agents يكتب الكود ويرسل PRs",
-   "x": "تابع كيف تُدير فريقاً من الوكلاء الذكيين لمراجعة ودمج الأكواد آلياً.",
-   "tg": [
-    "Agents",
-    "Claude",
-    "Workstreams"
-   ],
-   "tp": "agents"
   }
  ]
 }
