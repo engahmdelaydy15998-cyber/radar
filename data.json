@@ -1,7 +1,133 @@
 {
- "updated": "2026-12-26T17:39:19Z",
+ "updated": "2026-12-26T21:46:03Z",
  "demo": false,
  "items": [
+  {
+   "id": "yt-vEPrVAuMlJY",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-12-26T20:04:30Z",
+   "t": "Why a Researcher Called Claude a $200 Paperweight",
+   "s": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co…",
+   "tags": [
+    "Matthew Berman"
+   ],
+   "url": "https://www.youtube.com/shorts/vEPrVAuMlJY",
+   "ta": "لماذا أطلق أحد الباحثين على كلود ثقالة ورق بقيمة 200 دولار؟",
+   "sa": "انضم إلى رسالتي الإخبارية للحصول على تحديثات منتظمة للذكاء الاصطناعي 👇🏼 https://forwardfuture.com روابطي 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co...",
+   "h": "لماذا وصف باحث نموذج Claude بثقل ورقة بـ 200 دولار؟",
+   "x": "فهم التحديات العملية والقيود اللي بتواجه استخدام الذكاء الاصطناعي وClaude في الشغل اليومي.",
+   "tg": [
+    "AI",
+    "Claude"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "hn-51065739",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-26T19:49:28Z",
+   "t": "Why biology won't fall to AI the way math did",
+   "s": "15 نقطة، 33 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+   "url2": "https://news.ycombinator.com/item?id=51065739",
+   "ta": "لماذا لن يقع علم الأحياء في أيدي الذكاء الاصطناعي كما فعلت الرياضيات؟",
+   "h": "ليه البيولوجيا مش هتسقط قدام الـ AI زي الرياضيات؟",
+   "x": "استكشاف حدود الذكاء الاصطناعي في فهم وتعقيد النظم الحيوية مقارنة بالمجالات الرقمية البحتة.",
+   "tg": [
+    "AI",
+    "Biology"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "hn-51065124",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-26T19:01:49Z",
+   "t": "A C++ compiler that is 40 times faster than GCC",
+   "s": "18 نقطة، 7 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/",
+   "url2": "https://news.ycombinator.com/item?id=51065124",
+   "ta": "مترجم C++ أسرع 40 مرة من دول مجلس التعاون الخليجي",
+   "h": "compiler بـ C++ أسرع 40 مرة من GCC",
+   "x": "ثورة في أداء الكود وسرعة بناء وبرمجة المشاريع الهندسية الضخمة.",
+   "tg": [
+    "C++",
+    "Performance"
+   ],
+   "tp": "oss"
+  },
+  {
+   "id": "yt-cFccfGgNpt8",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-12-26T18:36:45Z",
+   "t": "🤖 Is AI creating a new architectural language, or simply reproducing what already exists?",
+   "s": "In this reel from Episode 80 of Designing Forward, Arturo Tedeschi shares his perspective on the role of AI in architecture, arguing that its real po…",
+   "tags": [
+    "Parametric Architecture"
+   ],
+   "url": "https://www.youtube.com/shorts/cFccfGgNpt8",
+   "ta": "🤖 هل يقوم الذكاء الاصطناعي بإنشاء لغة معمارية جديدة، أم أنه ببساطة يعيد إنتاج ما هو موجود بالفعل؟",
+   "sa": "في هذه المقطع من الحلقة 80 من برنامج Designing Forward، يشارك أرتورو تيديشي وجهة نظره حول دور الذكاء الاصطناعي في الهندسة المعمارية، مجادلًا بأن أهميته الحقيقية...",
+   "h": "هل يبتكر الـ AI لغة معمارية جديدة أم يقلد القديم؟",
+   "x": "رؤية تحليلية من Arturo Tedeschi حول دور الـ AI الحقيقي في الـ architecture والتصميم.",
+   "tg": [
+    "AI",
+    "Architecture"
+   ],
+   "tp": "arch"
+  },
+  {
+   "id": "yt-R6UFOJDImTs",
+   "cat": "long",
+   "src": "YouTube",
+   "ts": "2026-12-26T17:55:05Z",
+   "t": "Learn Reactjs #87 - Create UseLocalStorage Hook",
+   "s": "Create UseLocalStorage Hook Lessons & Assignments: https://elzero.org/courses/reactjs Text Course: https://elzero.org/text-courses/reactjs",
+   "tags": [
+    "Elzero Web School"
+   ],
+   "url": "https://www.youtube.com/watch?v=R6UFOJDImTs",
+   "ta": "تعلم Reactjs #87 - إنشاء خطاف UseLocalStorage",
+   "sa": "إنشاء دروس وواجبات UseLocalStorage Hook: https://elzero.org/courses/reactjs الدورة النصية: https://elzero.org/text-courses/reactjs",
+   "h": "درس React.js لإنشاء UseLocalStorage Hook",
+   "x": "تطبيق عملي سريع لتعزيز مهاراتك في الـ coding وتطوير الـ web.",
+   "tg": [
+    "React",
+    "Frontend"
+   ],
+   "tp": "courses"
+  },
+  {
+   "id": "hn-51063915",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-26T17:32:50Z",
+   "t": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+   "s": "65 نقطة، 13 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+   "url2": "https://news.ycombinator.com/item?id=51063915",
+   "ta": "فاز Amazon Ergo على Opus على DeepSWE. في تقييم الترميز الخاص بنا، حصل على المركز 26 من 27",
+   "h": "أداء نماذج الذكاء الاصطناعي في الـ Coding Eval",
+   "x": "تقييم واقعي لقدرات الـ coding agents وأدائها في المهام البرمجية المعقدة.",
+   "tg": [
+    "Coding",
+    "AI Agents"
+   ],
+   "tp": "agents"
+  },
   {
    "id": "hn-51063238",
    "cat": "arch",
@@ -14,7 +140,35 @@
    ],
    "url": "https://news.ycombinator.com/item?id=51063238",
    "url2": "",
-   "ta": "اسأل HN: ما المشكلة في التوقف عن قراءة منشورات التعليمات البرمجية بالكامل؟"
+   "ta": "اسأل HN: ما المشكلة في التوقف عن قراءة منشورات التعليمات البرمجية بالكامل؟",
+   "h": "ليه الناس بطلت تقرأ بوستات الكود؟",
+   "x": "نقاش تقني ممتع عن تغير أسلوب استهلاك المعرفة البرمجية مع دخول الـ AI.",
+   "tg": [
+    "Coding",
+    "Developer"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "hn-51062685",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-26T16:07:58Z",
+   "t": "Ask HN: Is the \"Lean Startup\" Approach Dead in 2026?",
+   "s": "15 نقطة، 10 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://news.ycombinator.com/item?id=51062685",
+   "url2": "",
+   "ta": "اسأل HN: هل انتهى نهج \"الشركات الناشئة الهزيلة\" في عام 2026؟",
+   "h": "هل مات مفهوم Lean Startup في 2026؟",
+   "x": "قراءة في مستقبل إطلاق المشاريع الناشئة وتطوير البرمجيات والـ tech startups.",
+   "tg": [
+    "Startup",
+    "Tech"
+   ],
+   "tp": "news"
   },
   {
    "id": "yt-7bwB0kyoPFU",
@@ -28,7 +182,14 @@
    ],
    "url": "https://www.youtube.com/shorts/7bwB0kyoPFU",
    "ta": "كلود يستطيع أن يقول لا",
-   "sa": "انضم إلى رسالتي الإخبارية للحصول على تحديثات منتظمة للذكاء الاصطناعي 👇🏼 https://forwardfuture.com روابطي 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co..."
+   "sa": "انضم إلى رسالتي الإخبارية للحصول على تحديثات منتظمة للذكاء الاصطناعي 👇🏼 https://forwardfuture.com روابطي 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co...",
+   "h": "نموذج Claude أصبح بإمكانه قول لا",
+   "x": "تعرف على قدرة Claude الجديدة في رفض الطلبات غير المناسبة لتوجيه أفضل للـ agents.",
+   "tg": [
+    "Claude",
+    "AI"
+   ],
+   "tp": "agents"
   },
   {
    "id": "hn-51062162",
@@ -42,7 +203,14 @@
    ],
    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
    "url2": "https://news.ycombinator.com/item?id=51062162",
-   "ta": "باستخدام أوبوس 5.6؟ تحقق من مشاريعك/مهاراتك مع مزود آخر على الفور"
+   "ta": "باستخدام أوبوس 5.6؟ تحقق من مشاريعك/مهاراتك مع مزود آخر على الفور",
+   "h": "تحذير: افحص مشاريعك مع مزود خدمة تاني فوراً",
+   "x": "نصيحة أمنية وتقنية مهمة لمطوري الـ software لحماية مشاريعهم وبياناتهم.",
+   "tg": [
+    "Security",
+    "Projects"
+   ],
+   "tp": "news"
   },
   {
    "id": "yt-AcXME79XiGw",
@@ -57,6 +225,28 @@
    "url": "https://www.youtube.com/watch?v=AcXME79XiGw",
    "ta": "تعلم Reactjs #86 - حفظ تفضيلات فرز الدورات التدريبية",
    "sa": "حفظ الدورات فرز التفضيلات الدروس والواجبات: https://elzero.org/courses/reactjs الدورة النصية: https://elzero.org/text-courses/reactjs"
+  },
+  {
+   "id": "hn-51062079",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-26T15:26:31Z",
+   "t": "Attack yourself using DeepSeek API",
+   "s": "16 نقطة، 3 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://news.ycombinator.com/item?id=51062079",
+   "url2": "",
+   "ta": "قم بمهاجمة نفسك باستخدام DeepSeek API",
+   "h": "اختبر أمان أكوادك عبر DeepSeek API",
+   "x": "استخدم الذكاء الاصطناعي لاكتشاف ثغرات ونقاط الضعف في مشروعك بنفسك.",
+   "tg": [
+    "DeepSeek",
+    "API",
+    "Security"
+   ],
+   "tp": "news"
   },
   {
    "id": "hn-51062008",
@@ -535,7 +725,14 @@
    ],
    "url": "https://www.youtube.com/shorts/sjfjJHDqlNU",
    "ta": "من المحتمل أنك تدفع مبالغ زائدة مقابل الذكاء الاصطناعي",
-   "sa": "انضم إلى رسالتي الإخبارية للحصول على تحديثات منتظمة للذكاء الاصطناعي 👇🏼 https://forwardfuture.com روابطي 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co..."
+   "sa": "انضم إلى رسالتي الإخبارية للحصول على تحديثات منتظمة للذكاء الاصطناعي 👇🏼 https://forwardfuture.com روابطي 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co...",
+   "h": "هل تدفع أكثر من اللازم مقابل AI؟",
+   "x": "مراجعة لكيفية تحسين استهلاكك لنماذج الذكاء الاصطناعي وتوفير التكاليف.",
+   "tg": [
+    "AI",
+    "Cost"
+   ],
+   "tp": "news"
   },
   {
    "id": "hn-51053272",
@@ -911,6 +1108,19 @@
     "AI"
    ],
    "tp": "news"
+  },
+  {
+   "id": "gh-1511337391",
+   "cat": "agents",
+   "src": "GitHub",
+   "ts": "2026-12-25T12:11:51Z",
+   "t": "Heman10x-NGU/llama.blood: llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix…",
+   "s": "135 نجمة، لغة Python",
+   "tags": [
+    "جديد كلياً"
+   ],
+   "url": "https://github.com/Heman10x-NGU/llama.blood",
+   "ta": "Heman10x-NGU/llama.blood: llama.cpp، أعيد بناؤه في Blood — Apple Metal وNVIDIA CUDA، بادئة مشتركة أسرع بما يصل إلى 3.92 مرة..."
   },
   {
    "id": "gn-ollamav04026rctargetsmacosloadingfix",
@@ -1593,6 +1803,19 @@
     "Codex"
    ],
    "ta": "لقد حظر OpenAI تأليف الموسيقى في Codex"
+  },
+  {
+   "id": "gn-openaiskydivealreadyhasafreeopensourcealternativeanditworksw",
+   "cat": "agents",
+   "src": "XDA",
+   "ts": "2026-12-24T12:30:21Z",
+   "t": "OpenAI Skydive already has a free, open-source alternative, and it works with local LLMs, Claude, and Gemini",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcHVCalBLcWVkNGtHeUdoQVpoTlAyQy0xUUhaSEx6bkFiZUE2QnVaa21lWW1tWXBncW1maWVhTmFJVGhQUzgwYkVBeEhzaWN1ZThITHpFNEJoNHQ1Sk1zeUREU0VKM21KOXhxTkRIX05OUGZ6T1VBZ1FlVHZtNzZueXRDSVdlMllZaDM3WDlsUElOUEdHU25pME9WZjdJVmZOT1BWcS1ReGE2WEZFemFmZk4wS2pCc05HamFPZTdpZGc?oc=5",
+   "ta": "لدى OpenAI Skydive بالفعل بديل مجاني ومفتوح المصدر، وهو يعمل مع LLMs المحليين، وClaude، وGemini"
   },
   {
    "id": "yt-VH14v0Qa9zM",
@@ -3774,6 +3997,19 @@
    "ta": "Gloriagroup/prometheus-prompts: Prometheus Prompts; مكتبة سريعة منظمة لسير عمل الذكاء الاصطناعي؛ قوالب منقحة، متنوعة..."
   },
   {
+   "id": "gh-1507872728",
+   "cat": "agents",
+   "src": "GitHub",
+   "ts": "2026-12-22T23:36:01Z",
+   "t": "Madisonkoc/llamabot: Routes chat messages to local language models with tool calling and memory in Llamabot.",
+   "s": "395 نجمة، لغة Rust",
+   "tags": [
+    "جديد كلياً"
+   ],
+   "url": "https://github.com/Madisonkoc/llamabot",
+   "ta": "Madisonkoc/llamabot: يقوم بتوجيه رسائل الدردشة إلى نماذج اللغة المحلية باستخدام استدعاء الأداة والذاكرة في Llamabot."
+  },
+  {
    "id": "gh-1507871141",
    "cat": "agents",
    "src": "GitHub",
@@ -3930,6 +4166,19 @@
    "ta": "gilangpereira07/cherry-audio-mg-1-plus: Cherry Audio Mg 1 Plus عبارة عن إعادة إنشاء برنامج لمركب Minimoog الذي يتيح للمحترفين..."
   },
   {
+   "id": "gh-1507830515",
+   "cat": "agents",
+   "src": "GitHub",
+   "ts": "2026-12-22T22:44:39Z",
+   "t": "opencacheslow1987/anythingllm: For teams deploying private AI assistants, AnythingLLM is the local app that turns docume…",
+   "s": "395 نجمة، لغة Rust",
+   "tags": [
+    "جديد كلياً"
+   ],
+   "url": "https://github.com/opencacheslow1987/anythingllm",
+   "ta": "opencacheslow1987/anythingllm: بالنسبة للفرق التي تستخدم مساعدين خاصين في مجال الذكاء الاصطناعي، فإن AnythingLLM هو التطبيق المحلي الذي يحول المستندات..."
+  },
+  {
    "id": "gh-1507830389",
    "cat": "agents",
    "src": "GitHub",
@@ -4022,6 +4271,19 @@
    ],
    "tp": "agents",
    "ta": "سيضمن الدمج التلقائي الواضح رمزًا مستقلاً يصل إلى مليون واحد"
+  },
+  {
+   "id": "gh-1507808515",
+   "cat": "agents",
+   "src": "GitHub",
+   "ts": "2026-12-22T22:18:54Z",
+   "t": "Jian-app-90/anthropic-sdk: For developers integrating Claude into their apps, the Anthropic SDK provides typed clien…",
+   "s": "394 نجمة، لغة Rust",
+   "tags": [
+    "جديد كلياً"
+   ],
+   "url": "https://github.com/Jian-app-90/anthropic-sdk",
+   "ta": "Jian-app-90/anthropic-sdk: بالنسبة للمطورين الذين يقومون بدمج Claude في تطبيقاتهم، توفر Anthropic SDK عميلًا مكتوبًا..."
   },
   {
    "id": "gh-1507806430",
@@ -5454,6 +5716,19 @@
    "tp": "agents"
   },
   {
+   "id": "gn-introducingclaudeopus56andclaudesonnet56",
+   "cat": "agents",
+   "src": "Anthropic",
+   "ts": "2026-12-22T03:31:56Z",
+   "t": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+   "ta": "تقديم كلود أوبوس 5.6 وكلود سونيت 5.6"
+  },
+  {
    "id": "hn-51001305",
    "cat": "code",
    "src": "Hacker News",
@@ -5643,233 +5918,6 @@
     "Ethics"
    ],
    "tp": "news"
-  },
-  {
-   "id": "gh-1506409027",
-   "cat": "agents",
-   "src": "GitHub",
-   "ts": "2026-12-22T01:18:16Z",
-   "t": "aktor-lab/weight-xray: Find and safely delete dead neurons in open-weight LLMs without downloading full shards (…",
-   "s": "93 نجمة، لغة Python",
-   "tags": [
-    "جديد كلياً"
-   ],
-   "url": "https://github.com/aktor-lab/weight-xray",
-   "ta": "aktor-lab/weight-xray: يمكنك العثور على الخلايا العصبية الميتة وحذفها بأمان في LLMs ذات الوزن المفتوح دون تنزيل أجزاء كاملة (..."
-  },
-  {
-   "id": "gn-canyourpcormacrunlocalaievenabasicbusinesslaptopcancutyourto",
-   "cat": "agents",
-   "src": "ZDNET",
-   "ts": "2026-12-22T01:00:00Z",
-   "t": "Can your PC or Mac run local AI? Even a basic business laptop can cut your token bill",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tSkV2aUFHMlM0c3hERXBFbkhKcGNsYV9ic3NZMHN5ajJRM1hjd2VvaTJMbDcycVlFcDFhamJ6M0ljeEFySEM3WERSRWZBdjZKdjhJLUFiX2F0Q01iUXJUMDVSY25ZMFBkSFItSnRMX1hQMmJ5ZWc?oc=5",
-   "ta": "هل يمكن لجهاز الكمبيوتر أو جهاز Mac الخاص بك تشغيل الذكاء الاصطناعي المحلي؟ حتى الكمبيوتر المحمول الأساسي للأعمال يمكنه خفض فاتورتك الرمزية"
-  },
-  {
-   "id": "hn-50999769",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-22T00:22:44Z",
-   "t": "We are entering the software singularity",
-   "s": "32 نقطة، 29 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-   "url2": "https://news.ycombinator.com/item?id=50999769",
-   "ta": "نحن ندخل في التفرد البرمجيات",
-   "h": "هل نحن أمام تفرد برمجيات الـ AI؟",
-   "x": "نقاش حول وصولنا لمرحلة الـ Software Singularity وتأثيرها المستقبلي على مهنة العمارة.",
-   "tg": [
-    "AI",
-    "Future"
-   ],
-   "tp": "arch"
-  },
-  {
-   "id": "hn-50999634",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-22T00:09:39Z",
-   "t": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-   "s": "303 نقطة، 51 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-   "url2": "https://news.ycombinator.com/item?id=50999634",
-   "ta": "Claude 5.6 Sonnet وOpus، بشرط أن تسمح لهم Anthropic بالعمل من أجلك",
-   "h": "Claude 3.5 Sonnet و Opus: قدرات ذكاء اصطناعي جديدة",
-   "x": "تحديثات قوية من Anthropic قد تغير طريقة تعاملك مع الأتمتة ومهام البرمجة المعقدة.",
-   "tg": [
-    "Claude",
-    "AI",
-    "LLM"
-   ],
-   "tp": "agents"
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Dec21artificialanalysis",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-12-21T23:59:32Z",
-   "t": "Quoting Artificial Analysis",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-   "ta": "نقلا عن التحليل الاصطناعي"
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Dec21claude56",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-12-21T23:47:39Z",
-   "t": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-   "ta": "Claude 5.6 Sonnet وOpus، بشرط أن تسمح لهم Anthropic بالعمل من أجلك",
-   "h": "هل تمنحك Anthropic صلاحية التحكم الكامل في Claude؟",
-   "x": "تحليل لمدى مرونة Claude 3.5 في تنفيذ المهام البرمجية والـ Agents الخاصة بك.",
-   "tg": [
-    "Anthropic",
-    "Agents"
-   ],
-   "tp": "agents"
-  },
-  {
-   "id": "gn-isclaudedoublingusagelimitsfortheholidaysyesuntiljanuary3and",
-   "cat": "agents",
-   "src": "Nacionale",
-   "ts": "2026-12-21T23:35:02Z",
-   "t": "Is Claude doubling usage limits for the holidays? Yes, until January 3, and your reset expires December 24",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb2xFa19GXzFIODIyQXRNTEJTZU56SHBMUldLRTJKZ1F2WEl4bzFfa2VjMFpDY0FIMGEzLVRlRmpjWFg1X19jRnRXaUpCaGQ5ZGhiMjlsenpuc1VqVGROWTdvSmQ3b2pmSEZsLUdUQmFQYVpTU0hXeFVlbEEwUWx4Zk5aVkVBV09FSWlNbU9lTVVTdDM3RExMV3IycHFQQ183LWpPSmRycFMtbUx4c0JTc05tOVZnQQ?oc=5",
-   "ta": "هل يضاعف كلود حدود الاستخدام في أيام العطل؟ نعم، حتى 3 يناير، وتنتهي عملية إعادة التعيين في 24 ديسمبر"
-  },
-  {
-   "id": "hn-50999227",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-21T23:34:20Z",
-   "t": "\"I can't give you that tokenizer\"",
-   "s": "1614 نقطة، 487 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-   "url2": "https://news.ycombinator.com/item?id=50999227",
-   "ta": "\"لا أستطيع أن أعطيك هذا الرمز المميز\"",
-   "h": "أزمة الـ Tokenizer: لماذا تخفي الشركات أسرارها؟",
-   "x": "فهم كيفية عمل الـ Tokenizer ضروري لتحسين دقة الـ Prompts في مشاريعك البرمجية.",
-   "tg": [
-    "LLM",
-    "Coding"
-   ],
-   "tp": "news"
-  },
-  {
-   "id": "hn-50999086",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-21T23:22:10Z",
-   "t": "Insurance Refused to Pay for a Toddler's $335,000 Heart Surgery",
-   "s": "29 نقطة، 15 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://kffhealthnews.org/health-care-costs/insurance-child-surgery-nh-vermont-massachusetts-bill-of-the-month-december-2026/",
-   "url2": "https://news.ycombinator.com/item?id=50999086",
-   "ta": "رفض التأمين دفع تكاليف جراحة القلب لطفل صغير بقيمة 335 ألف دولار"
-  },
-  {
-   "id": "hn-50998841",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-21T23:00:18Z",
-   "t": "EFF's new browser extension strips Google and Bing down to Just the Links",
-   "s": "25 نقطة، 2 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-   "url2": "https://news.ycombinator.com/item?id=50998841",
-   "ta": "يعمل ملحق المتصفح الجديد لـ EFF على تجريد Google وBing من الروابط فقط"
-  },
-  {
-   "id": "gn-claudesonnet56isfreewhatyoucandowithitandthelimitsofthefreep",
-   "cat": "agents",
-   "src": "Meteora Web",
-   "ts": "2026-12-21T21:24:15Z",
-   "t": "Claude Sonnet 5.6 is free, what you can do with it and the limits of the Free plan",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSzdYZDJGV2Z5LTI3ODk0ZjRCVjJkeW9tMVg2emU4MEF0eXZyOHc1MHBZQm9UY3lucnZOdDg1QU1mTEROWHRzdmdZMnF5dTlyTkxQbkVvSDQ0WVhZSENjS1R3OUxPVWlsQXBQTDlQV3ZGNGJqSFNtN2dlVWZJUjhaRjFyWktJRjg?oc=5",
-   "ta": "Claude Sonnet 5.6 مجاني، وما يمكنك فعله به وحدود الخطة المجانية"
-  },
-  {
-   "id": "yt-vGr-k5-8p_I",
-   "cat": "reels",
-   "src": "YouTube",
-   "ts": "2026-12-21T20:59:48Z",
-   "t": "I Got Early Access to Opus 5.6… and I’m Confused",
-   "s": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co…",
-   "tags": [
-    "Matthew Berman"
-   ],
-   "url": "https://www.youtube.com/shorts/vGr-k5-8p_I",
-   "ta": "حصلت على وصول مبكر إلى Opus 5.6... وأنا في حيرة من أمري",
-   "sa": "انضم إلى رسالتي الإخبارية للحصول على تحديثات منتظمة للذكاء الاصطناعي 👇🏼 https://forwardfuture.com روابطي 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co..."
-  },
-  {
-   "id": "yt-e_MSUMAZ3B0",
-   "cat": "long",
-   "src": "YouTube",
-   "ts": "2026-12-21T20:50:44Z",
-   "t": "Let's See What AI Can Do Today",
-   "s": "Come hang out while I explore the world of AI in real time. We'll test new AI tools, react to the latest news, watch videos, explore weird experiment…",
-   "tags": [
-    "Matt Wolfe"
-   ],
-   "url": "https://www.youtube.com/watch?v=e_MSUMAZ3B0",
-   "ta": "دعونا نرى ما يمكن أن يفعله الذكاء الاصطناعي اليوم",
-   "sa": "تعال واستمتع بينما أستكشف عالم الذكاء الاصطناعي في الوقت الفعلي. سنختبر أدوات الذكاء الاصطناعي الجديدة، ونتفاعل مع آخر الأخبار، ونشاهد مقاطع الفيديو، ونستكشف التجارب الغريبة..."
-  },
-  {
-   "id": "yt-LUknbl8bMIQ",
-   "cat": "long",
-   "src": "YouTube",
-   "ts": "2026-12-21T20:42:06Z",
-   "t": "THIS Is What Separates Great AI Agents From Bad Ones (Agent Experience)",
-   "s": "A lot of AI agents pass every eval and still leave customers frustrated, because most evals grade one response at a time. The customer has to repeat…",
-   "tags": [
-    "Cole Medin"
-   ],
-   "url": "https://www.youtube.com/watch?v=LUknbl8bMIQ",
-   "h": "الفرق بين الـ AI Agents الممتازة والسيئة",
-   "x": "التقييمات التقليدية تخدعنا؛ تجربة المستخدم الفعلي هي الفيصل في نجاح الـ Agent.",
-   "tg": [
-    "AI Agents",
-    "UX",
-    "Evaluation"
-   ],
-   "tp": "agents",
-   "ta": "هذا هو ما يميز عملاء الذكاء الاصطناعي العظماء عن العملاء السيئين (تجربة الوكيل)",
-   "sa": "يجتاز الكثير من وكلاء الذكاء الاصطناعي كل التقييمات ويتركون العملاء محبطين، لأن معظم التقييمات تمنح إجابة واحدة في كل مرة. يجب على العميل أن يكرر…"
   }
  ]
 }
