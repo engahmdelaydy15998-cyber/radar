@@ -1,7 +1,141 @@
 {
- "updated": "2026-12-28T22:23:27Z",
+ "updated": "2026-12-29T07:00:03Z",
  "demo": false,
  "items": [
+  {
+   "id": "hn-51099356",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-29T05:28:12Z",
+   "t": "rm -rf /usr (2011)",
+   "s": "43 نقطة، 6 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+   "url2": "https://news.ycombinator.com/item?id=51099356",
+   "ta": "جمهورية مقدونيا -rf /usr (2011)"
+  },
+  {
+   "id": "hn-51098599",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-29T03:48:08Z",
+   "t": "Gratitude in the Time of Private Equity",
+   "s": "38 نقطة، 6 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+   "url2": "https://news.ycombinator.com/item?id=51098599",
+   "ta": "الامتنان في زمن الملكية الخاصة"
+  },
+  {
+   "id": "gn-30autodeskformafeaturesyoushouldbeusingbutprobablyarent",
+   "cat": "arch",
+   "src": "Autodesk",
+   "ts": "2026-12-29T03:13:31Z",
+   "t": "30 Autodesk Forma Features You Should Be Using But Probably Aren't",
+   "s": "",
+   "tags": [
+    "AI + AEC"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQczN6V2liV3Q1YUVrekd1MTJkMGM2TGJVa09ZaXExR2tSa01Ja3dZS0J3OXhhSC1yZTc2MWFoTG1lOXhENGRYNmxQQlRPVElpQTlxRTJsanNidkNmc2NoWVdNaldxNHlUOU1NblpQOUdHWGhwVVlFSkJHQzFTZk92TWxBUnQ4WXJ2c0x6Qzk2Vm5yNWpLVTJZU1BDaW9ZSWdJcE03NU9EcTJpQXpWSHZZeVlyTXJkNklLbTBwcTRlLWp4eW9QTW4wcTlZSTBBNDUwbXRQYUtnRzVVVm5OYXlQb1RPTHhwUnVVbVhDOTdrODducVp5TG1RYThpYThucWVvXzltUW94QjlrMmJCT0dsXzBXZlQ4aWFjN1o4ZlVLb1RjMG1SV3hBR3FKZlVMNU5JQ2hRakxXcXkzQUpnX1haSmNIQWhKWENvRW1VY3N3Q0Q5U1VXU2hhS3VEVHVDNjlhTFdvZ0IxWUNVMElZS0sxdHpjS2FMd01PMzZ4NWI4cU8?oc=5",
+   "h": "مميزات خفية في Autodesk Forma",
+   "x": "استكشف أدوات تحليل وتصميم متقدمة في Forma ترفع كفاءة مشاريعك المعمارية.",
+   "tg": [
+    "Autodesk",
+    "BIM",
+    "Forma"
+   ],
+   "tp": "arch"
+  },
+  {
+   "id": "hn-51097445",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-29T01:18:53Z",
+   "t": "Removing a fraud prevention test from Claude",
+   "s": "387 نقطة، 262 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "url2": "https://news.ycombinator.com/item?id=51097445",
+   "ta": "إزالة اختبار منع الاحتيال من كلود",
+   "h": "تعديلات على نظام الأمان في Claude",
+   "x": "إزالة اختبار منع الاحتيال من نموذج الذكاء الاصطناعي Claude وكيف يؤثر على التطوير.",
+   "tg": [
+    "AI",
+    "Claude",
+    "Code"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "hn-51096430",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-28T23:38:45Z",
+   "t": "American companies must protect 'open-weight' AI from regulatory capture",
+   "s": "67 نقطة، 2 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+   "url2": "https://news.ycombinator.com/item?id=51096430",
+   "ta": "يجب على الشركات الأمريكية حماية الذكاء الاصطناعي \"ذي الوزن المفتوح\" من السيطرة التنظيمية",
+   "h": "حماية الـ Open-weight AI",
+   "x": "دعوات لحماية نماذج الذكاء الاصطناعي مفتوحة الأوزان من القيود التنظيمية.",
+   "tg": [
+    "AI",
+    "OSS",
+    "Policy"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "hn-51096396",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-28T23:36:26Z",
+   "t": "Age-verification requirements chill speech",
+   "s": "23 نقطة، 4 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://reason.com/2026/12/28/online-id-requirements-chill-speech/",
+   "url2": "https://news.ycombinator.com/item?id=51096396",
+   "ta": "متطلبات التحقق من العمر تهدئة الكلام"
+  },
+  {
+   "id": "hn-51096046",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-28T23:09:32Z",
+   "t": "Progress in the slow removal of high memory",
+   "s": "57 نقطة، 6 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://lwn.net/Articles/1111617/",
+   "url2": "https://news.ycombinator.com/item?id=51096046",
+   "ta": "التقدم في الإزالة البطيئة للذاكرة العالية"
+  },
+  {
+   "id": "hn-51095482",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-28T22:25:55Z",
+   "t": "The CIA’s covert playbook in Cuba: An “AMTRUNK” precedent",
+   "s": "71 نقطة، 54 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
+   "url2": "https://news.ycombinator.com/item?id=51095482",
+   "ta": "قواعد اللعب السرية لوكالة المخابرات المركزية في كوبا: سابقة \"AMTRUNK\"."
+  },
   {
    "id": "yt-bEwEaXOyqTw",
    "cat": "long",
@@ -22,6 +156,20 @@
     "Vibe Coding"
    ],
    "tp": "news"
+  },
+  {
+   "id": "hn-51094636",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-28T21:28:47Z",
+   "t": "Show HN: Stem Fission, a new music source separation model",
+   "s": "100 نقطة، 30 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://github.com/facebookresearch/stem-fission",
+   "url2": "https://news.ycombinator.com/item?id=51094636",
+   "ta": "عرض HN: Stem Fission، نموذج جديد لفصل مصدر الموسيقى"
   },
   {
    "id": "hn-51093891",
@@ -76,6 +224,27 @@
     "Claude",
     "DevTools"
    ]
+  },
+  {
+   "id": "hn-51093831",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-28T20:35:45Z",
+   "t": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive",
+   "s": "17 نقطة، 2 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://github.com/anycua/kalino",
+   "url2": "https://news.ycombinator.com/item?id=51093831",
+   "ta": "Show HN: Kalino – بديل مفتوح المصدر بمساحة 10 ميجابايت لـ OpenAI Skydive",
+   "h": "أداة Kalino بدييل مفتوح المصدر لـ Skydive",
+   "x": "أداة خفيفة بحجم 10MB كبديل open-source مفيد لبنيتك التحتية.",
+   "tg": [
+    "OpenSource",
+    "Tools"
+   ],
+   "tp": "oss"
   },
   {
    "id": "hn-51093827",
@@ -198,6 +367,20 @@
    "tp": "agents"
   },
   {
+   "id": "hn-51092087",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-28T18:39:27Z",
+   "t": "Why is everyone excited to be unemployed?",
+   "s": "81 نقطة، 99 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://foal.neocities.org/post/llm_programming",
+   "url2": "https://news.ycombinator.com/item?id=51092087",
+   "ta": "لماذا الجميع متحمسون ليكونوا عاطلين عن العمل؟"
+  },
+  {
    "id": "hn-51091804",
    "cat": "arch",
    "src": "Hacker News",
@@ -259,7 +442,14 @@
    ],
    "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
    "url2": "https://news.ycombinator.com/item?id=51090253",
-   "ta": "جيفري هينتون يريد حظر الأوزان المفتوحة"
+   "ta": "جيفري هينتون يريد حظر الأوزان المفتوحة",
+   "h": "جيوفري هينتون يطالب بحظر الـ open weights",
+   "x": "نقاش تقني وأخلاقي مهم حول مستقبل الذكاء الاصطناعي المفتوح.",
+   "tg": [
+    "AI",
+    "Ethics"
+   ],
+   "tp": "news"
   },
   {
    "id": "gh-1515407543",
@@ -359,6 +549,19 @@
    "sa": "إنشاء دروس وواجبات لرأس الصفحة قابلة لإعادة الاستخدام: https://elzero.org/courses/reactjs الدورة النصية: https://elzero.org/text-courses/reactjs"
   },
   {
+   "id": "gn-istoppedlettingclaudecodethinkhardabouteasyjobsandigot20more",
+   "cat": "agents",
+   "src": "XDA",
+   "ts": "2026-12-28T15:30:21Z",
+   "t": "I stopped letting Claude Code think hard about easy jobs, and I got 20% more usage for free",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSTBObzR2V2hsNlAwUGI4WUxmZnpHNE9WVW5KRFN5czRvRno2QTZLTWdfWGc5b3Y0dWluRXI1YjdlZGFTdkJWMVA0dHIwY1ZpeGV3Y1RNcWFEMjlPUEhIYzM3cnpycWhpUUtGT3JzRURRLVBBb0hHSHBKeXV4ejhSbDV2dDlRUlFJOHhMYmpiampCekFCZE92TEd2OVh5ZWlFU1pUbVhpS1ZPQnNndXV4MjI5ckpzcXgtM2dwRHpQSkFYbTBuaEhj?oc=5",
+   "ta": "توقفت عن السماح لـ Claude Code بالتفكير مليًا في المهام السهلة، وحصلت على استخدام إضافي بنسبة 20% مجانًا"
+  },
+  {
    "id": "yt-KlnjMNbRzaQ",
    "cat": "reels",
    "src": "YouTube",
@@ -426,6 +629,19 @@
    "url": "https://www.youtube.com/watch?v=HOW9mAfwOPQ",
    "ta": "تعلم Reactjs #88 - التعامل مع القيم المنطقية في UseLocalStorage",
    "sa": "التعامل مع القيم المنطقية في دروس وواجبات UseLocalStorage: https://elzero.org/courses/reactjs الدورة النصية: https://elzero.org/text-courses/react…"
+  },
+  {
+   "id": "gn-caravancrawleraiagentsbreakintosystemsacrossuzbekistanin16ho",
+   "cat": "agents",
+   "src": "Group-IB",
+   "ts": "2026-12-28T10:00:18Z",
+   "t": "CaravanCrawler: AI Agents Break Into Systems Across Uzbekistan in 16 Hours",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wblltcE1rVnMzUWxTTEpLQ2EtM29fOEpwdnlxbGN1OUpyUENNXy03bkgtcTdIT3Naazd6bURPalFocDIwS0hTVXdMZG1mQzR3ZnFxRS12eUJRemNDMXVmbk1BMUdFLXZBaEpCcnZnVWFPR05o?oc=5",
+   "ta": "CaravanCrawler: عملاء الذكاء الاصطناعي يقتحمون الأنظمة في جميع أنحاء أوزبكستان في 16 ساعة"
   },
   {
    "id": "rss-treehuggerbarradplusarresearchartisticdesignplusarchitecture",
@@ -762,15 +978,7 @@
     "AI + AEC"
    ],
    "url": "https://news.google.com/rss/articles/CBMizgZBVV95cUxQekNGNUZ0SVVJdnFpLWFuakJobkxxTnBYV3k5Y3NjdXFmM3ZacENhVnlab1hvc291YVhaYTZHdEZuSzVjajJHd3czbHZfYjYzZWttWlZ2SXE2SmMxQ25jcEcyQjhjQURVN3c3SE9pcUMyVnRYb1NNcWhnMjNSZXowdVNGaURnRjdtcDI1QkZQbWFrTW15SV8wWGZBU1dMOFExSlR1MnVFSlcwM1l2bklOX09HdkNRU3A4X2R1V1E1NXZqSUxiWkd2REpmemhoTWozZU95UC1seGl3M3dRTTRIa185bXJhdXRfY2YxOVRxVXJJQklLOXRNQUpWbGFnTUgtdUpaVWQtZjNCXzQyR0xVbjFieklQSWxoeGJaYWN4OG56UEVEdVJqS3NDUzZiNHVnM1JmNnJWUnZOd3JnYlZOQ0xjdlFRSGZSOEZLNzFvZEJTVWd6UlhPS2M4WW1zelpSZ09PbHFZTFdnVkdnVlNmejQ0Y05Id3JrSExQQnV4UEtlWDZodDFROFBmRzdRLTRJUGU3VWstVUJYbUluVzFfeDlGRGNMQzZiT2k3QnNCSGMxbkNmaXVuLTZzeEVKYk13SEhERnlpTlAzSEtIalFDcUNRcmdvSElXM25FMkFyZ09WYlNGQmhBMWMxZTJnT0hCNmpvdy1lU29BOUVRWHZxOXd6SUt1TzNUMW50c241VGhydUdsNkhDb09kUGp3TEs3UU5IdzFPbHRWcFZUcS1vZnZRTlA5a1RzWmItT2NUZW5lckdrcVVwSVcxZEt3Zk5ORXRwOGZCQWFsc18wWEpHOFRUZ1NNMDUtaW96czI1T2lJa0pNTHJBc3drV2gzUWFxaWNvWGtfams1T2kyenFEbFoyWDZQcW5kYTlvTzBmd0RYbHNXVjJOb0FGTTNMOVJOUkRMS2Q5M2RXb0kxWU12SEdxV1RLT3lYeWxVbmpOQUd6UjJMSUZrMW1fOVdRZUNLdnBfV1RDQ0t2eWU3NnBGaDM1OVVYS3VsbFVLSks4RVVNNDlNdzRxb0VHRHdCWlA2M1pvMUJ2NWxFRWhEbHZWbmg1dkZmSTRHRmZYUDczQ3VhYWFoaXA4MjNFa3JqaTc2dUtWQl9iSnF5SGR4cWc?oc=5",
-   "ta": "التحول إلى بناء الجيل التالي: من العمليات المتصلة إلى اتخاذ القرارات التنبؤية",
-   "h": "مستقبل البناء: من الـ Connected إلى الـ Predictive",
-   "x": "رؤية Autodesk للتحول نحو الـ Predictive Decision Making في الـ BIM والتشييد.",
-   "tg": [
-    "Autodesk",
-    "BIM",
-    "Construction"
-   ],
-   "tp": "arch"
+   "ta": "التحول إلى بناء الجيل التالي: من العمليات المتصلة إلى اتخاذ القرارات التنبؤية"
   },
   {
    "id": "hn-51080089",
@@ -1126,6 +1334,20 @@
    "tp": "agents"
   },
   {
+   "id": "hn-51072284",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-27T10:05:26Z",
+   "t": "Ask HN: Do you have a favorite AI model for programming? Why?",
+   "s": "13 نقطة، 10 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://news.ycombinator.com/item?id=51072284",
+   "url2": "",
+   "ta": "اسأل HN: هل لديك نموذج الذكاء الاصطناعي المفضل للبرمجة؟ لماذا؟"
+  },
+  {
    "id": "hn-51072218",
    "cat": "arch",
    "src": "Hacker News",
@@ -1304,14 +1526,7 @@
     "AI + AEC"
    ],
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56ZHdlSTk0WDNrQTJsUzRuc2V1dl9FbE9WbkNlTk9reGoxekJYeUgyb25TN0dzb1VaY2hGblUwbmpRSHhtbS14SDVlQ2M?oc=5",
-   "ta": "قائد المشاريع الإستراتيجية، الهندسة / التصميم / الذكاء المعماري الفائق",
-   "h": "قيادة مشاريع الـ Superintelligence التصميمية",
-   "x": "فرصة قيادية في Scale AI لربط الـ Engineering والـ Design بالذكاء الاصطناعي الخارق.",
-   "tg": [
-    "AI",
-    "Architecture"
-   ],
-   "tp": "arch"
+   "ta": "قائد المشاريع الإستراتيجية، الهندسة / التصميم / الذكاء المعماري الفائق"
   },
   {
    "id": "hn-51070087",
@@ -3864,6 +4079,18 @@
    "tp": "addins"
   },
   {
+   "id": "gn-5funprojectstobuildovertheholidaybreakclaudecodelocalmodels",
+   "cat": "agents",
+   "src": "KDnuggets",
+   "ts": "2026-12-24T13:13:51Z",
+   "t": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObWI2Qm9ZNmVtNGYwdjJZdFpzbmJ0X0VRVzlxYzNCX2N1ck1sZTctYUVLX1J4V0YwYUt6a0FSM2x4RklLbnZDQmZWVkZsMEZ5aXNXVFN5S2F5ZExBUnNfRm1lakRKd1FFM3Z4R2RGSDk3SXpKZlUzeV9zZm1ZakNaMkM4VndqMWllT0NKcW93TGt5RVBYTFdZT1N2RThXdw?oc=5"
+  },
+  {
    "id": "hn-51036911",
    "cat": "code",
    "src": "Hacker News",
@@ -5408,6 +5635,19 @@
    "tp": "news"
   },
   {
+   "id": "gn-kimik3demandpushesmoonshotaitohaltnewsubscriptionsasgpusfeel",
+   "cat": "agents",
+   "src": "BeInCrypto",
+   "ts": "2026-12-23T12:41:02Z",
+   "t": "Kimi K3 Demand Pushes Moonshot AI to Halt New Subscriptions as GPUs Feel Strain",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zQTl6RVRNNWhOZHhGUGJMc2gtSDBsYVFMRVYydV83QjhRU2lsNnNWZGwzZE0zTnJidjlVRTFlV0lwUll4WUQ3bnZjRW95ZldidjlwNUFldm1GVnhjR2ZBTzdBaWpZcGpya2ZCbXk4TS14Zw?oc=5",
+   "ta": "الطلب على Kimi K3 يدفع Moonshot AI إلى إيقاف الاشتراكات الجديدة مع شعور وحدات معالجة الرسوميات بالتوتر"
+  },
+  {
    "id": "hn-51022222",
    "cat": "arch",
    "src": "Hacker News",
@@ -5964,302 +6204,6 @@
     "Coding"
    ],
    "tp": "agents"
-  },
-  {
-   "id": "hn-51017910",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-23T03:18:15Z",
-   "t": "DDR6 RAM shrinks by 44% while delivering 4 times more bandwidth than DDR5",
-   "s": "28 نقطة، 2 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.tomshardware.com/pc-components/ram/ddr6-ram-shrinks-by-44-percent-while-delivering-4x-ddr5s-baseline-bandwidth-jedec-previews-12-8-gt-s-modules-with-up-to-1-terabyte-of-capacity-per-slot",
-   "url2": "https://news.ycombinator.com/item?id=51017910",
-   "h": "ثورة في أداء ذكريات DDR6 RAM",
-   "x": "سرعة مضاعفة 4 مرات وحجم أصغر بـ 44%، لتشغيل برامج الـ BIM الثقيلة بسلاسة.",
-   "tg": [
-    "Hardware",
-    "DDR6"
-   ],
-   "tp": "news",
-   "ta": "تتقلص ذاكرة الوصول العشوائي DDR6 بنسبة 44% بينما توفر عرض نطاق ترددي أكبر 4 مرات من DDR5"
-  },
-  {
-   "id": "hn-51017768",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-23T02:59:09Z",
-   "t": "The bitter lesson is still upon us",
-   "s": "49 نقطة، 17 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-   "url2": "https://news.ycombinator.com/item?id=51017768",
-   "ta": "وما زال الدرس المرير علينا",
-   "h": "درس الـ Bitter Lesson لا يزال قائماً",
-   "x": "تذكير بأن القوة الحسابية والبيانات تتفوق دائماً على الخوارزميات المعقدة في الـ AI.",
-   "tg": [
-    "AI",
-    "MachineLearning"
-   ],
-   "tp": "news"
-  },
-  {
-   "id": "hn-51017713",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-23T02:52:30Z",
-   "t": "Show HN: Kitbash-UI, UI component library for your software dev factories",
-   "s": "28 نقطة، 4 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://github.com/plattegruber/kitbash-ui",
-   "url2": "https://news.ycombinator.com/item?id=51017713",
-   "ta": "عرض HN: Kitbash-UI، مكتبة مكونات واجهة المستخدم لمصانع تطوير البرامج الخاصة بك",
-   "h": "مكتبة واجهات Kitbash-UI لتطوير البرمجيات",
-   "x": "مكتبة UI جديدة لتسريع بناء تطبيقات الـ software dev factories وتوفير وقتك.",
-   "tg": [
-    "UI",
-    "Development"
-   ],
-   "tp": "oss"
-  },
-  {
-   "id": "hn-51017485",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-23T02:26:06Z",
-   "t": "Ask HN: AI Labs, are there adults in the room?",
-   "s": "72 نقطة، 86 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://news.ycombinator.com/item?id=51017485",
-   "url2": "",
-   "ta": "اسأل HN: مختبرات الذكاء الاصطناعي، هل يوجد أشخاص بالغون في الغرفة؟",
-   "h": "هل تفتقد مختبرات الـ AI للحكمة؟",
-   "x": "نقاش حول نضج الإدارة في شركات الـ AI وتأثير ذلك على مستقبل تطوير الـ Agents.",
-   "tg": [
-    "AI",
-    "Management"
-   ],
-   "tp": "news"
-  },
-  {
-   "id": "hn-51017363",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-23T02:15:53Z",
-   "t": "How long until CS professors start quitting?",
-   "s": "25 نقطة، 32 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://news.ycombinator.com/item?id=51017363",
-   "url2": "",
-   "ta": "كم من الوقت حتى يبدأ أساتذة علوم الكمبيوتر في الاستقالة؟"
-  },
-  {
-   "id": "gn-top10aiagentstandardscomparedmcpa2aagentsmdandmore",
-   "cat": "agents",
-   "src": "AIMultiple",
-   "ts": "2026-12-23T02:02:57Z",
-   "t": "Top 10 AI Agent Standards Compared: MCP, A2A, AGENTS.md and More",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CejByQi0waWZKTkVYbm01UWtrNWh4Umh2QlMxell0dGlROW9PQ2pONzlCSmVLYndmUTI5Wl9zRHMzaUoybnoycDcyUVI4UVNRd19MWXZLNA?oc=5",
-   "ta": "أفضل 10 معايير لوكلاء الذكاء الاصطناعي تمت مقارنتها: MCP وA2A وAGENTS.md والمزيد",
-   "h": "مقارنة معايير الـ AI Agents",
-   "x": "دليل شامل للمقارنة بين MCP و A2A وغيرها من المعايير الناشئة للـ Agents.",
-   "tg": [
-    "AI",
-    "Agents",
-    "MCP"
-   ],
-   "tp": "mcp"
-  },
-  {
-   "id": "yt-42oRA9ubKZs",
-   "cat": "reels",
-   "src": "YouTube",
-   "ts": "2026-12-23T00:50:35Z",
-   "t": "hacking + Christmas",
-   "s": "It's not too late to join the Advent of Cyber → hacking + Christmas It's free. You have no excuses: tryhackme.com/aocday1 #ad",
-   "tags": [
-    "NetworkChuck"
-   ],
-   "url": "https://www.youtube.com/shorts/42oRA9ubKZs",
-   "ta": "القرصنة + عيد الميلاد",
-   "sa": "لم يفت الأوان بعد للانضمام إلى Advent of Cyber ​​→ hacking + Christmas إنه مجاني. ليس لديك أعذار: Tryhackme.com/aocday1 #ad"
-  },
-  {
-   "id": "hn-51016411",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-23T00:28:03Z",
-   "t": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-   "s": "330 نقطة، 31 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://news.ycombinator.com/item?id=51016411",
-   "url2": "",
-   "h": "تغيير في سياسة Cloudflare للتدريب",
-   "x": "الشركة توقف التأكيد بعدم تدريب الـ LLMs على بياناتك الخاصة بالكود.",
-   "tg": [
-    "AI",
-    "Privacy",
-    "LLM"
-   ],
-   "tp": "news",
-   "ta": "تتوقف صفحة الذكاء الاصطناعي المسؤول في Cloudflare عن القول بأنها لا تقوم بتدريب LLMs على بياناتك"
-  },
-  {
-   "id": "rss-archdailycom1190750yimuseumwarehouseconversionjkdesignoffice",
-   "cat": "arch",
-   "src": "ArchDaily",
-   "ts": "2026-12-23T00:00:00Z",
-   "t": "Yi Museum: Warehouse Conversion / JK DESIGN OFFICE",
-   "s": "Yi Museum is a transformation of the former No. 2 Warehouse of the Xiaohé Oil Depot. As a case in the revitalisation of Hangzhou's canal-side industrial herita…",
-   "tags": [
-    "AEC"
-   ],
-   "url": "https://www.archdaily.com/1190750/yi-museum-warehouse-conversion-jk-design-office",
-   "ta": "متحف يي: تحويل المستودعات / مكتب تصميم JK",
-   "sa": "يعد متحف يي بمثابة تحول للمستودع رقم 2 السابق لمستودع النفط شياوهي. كحالة في تنشيط التراث الصناعي بجانب القناة في هانغتشو ...",
-   "h": "تحويل مخزن قديم إلى متحف Yi Museum",
-   "x": "إلهام معماري في إعادة توظيف المباني الصناعية التراثية بأسلوب عصري.",
-   "tg": [
-    "Adaptive Reuse",
-    "Architecture"
-   ],
-   "tp": "arch"
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Dec22opentelemetrytraces",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-12-22T23:58:27Z",
-   "t": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-   "h": "تحسين قواعد البيانات بـ OpenTelemetry",
-   "x": "طريقة عملية لتتبع وتحسين استعلامات SQL البطيئة في مشاريعك البرمجية.",
-   "tg": [
-    "SQL",
-    "OpenTelemetry"
-   ],
-   "tp": "oss",
-   "ta": "استخدام تتبعات OpenTelemetry في Datasette لإصلاح SQL البطيء (Datasette Advent Day 22)"
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Dec22datasetteexportdatabase",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-12-22T23:57:20Z",
-   "t": "datasette-export-database 0.3a3",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-   "h": "تحديث جديد لأداة datasette-export-database",
-   "x": "أداة ممتازة لتصدير قواعد البيانات وتسهيل التعامل مع البيانات لمهندسي الـ BIM والكود.",
-   "tg": [
-    "Datasette",
-    "Database"
-   ],
-   "tp": "oss",
-   "ta": "قاعدة بيانات تصدير مجموعة البيانات 0.3a3"
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Dec22llmanthropic",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-12-22T23:53:09Z",
-   "t": "llm-anthropic 0.32",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-   "h": "تحديث llm-anthropic لدعم نماذج الذكاء الاصطناعي",
-   "x": "يساعدك في دمج نماذج Claude الذكية في مشاريع الـ Python وسير عمل الـ agents الخاص بك.",
-   "tg": [
-    "LLM",
-    "Anthropic",
-    "AI"
-   ],
-   "tp": "agents",
-   "ta": "إل إم أنثروبيك 0.32"
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Dec22asgigzip",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-12-22T23:49:26Z",
-   "t": "asgi-gzip 0.4",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-   "ta": "أسجي-gzip 0.4",
-   "h": "تحديث asgi-gzip 0.4 لدعم تطبيقات الـ AI",
-   "x": "أداة مفيدة لتحسين أداء الـ Web servers الخاصة بـ AI agents.",
-   "tg": [
-    "Python",
-    "ASGI"
-   ],
-   "tp": "agents"
-  },
-  {
-   "id": "gh-1507878425",
-   "cat": "agents",
-   "src": "GitHub",
-   "ts": "2026-12-22T23:43:26Z",
-   "t": "daniel-ngo82/qdrant: Stores, indexes and searches high-dimensional vectors with filtering and payload support…",
-   "s": "216 نجمة، لغة Rust",
-   "tags": [
-    "جديد كلياً"
-   ],
-   "url": "https://github.com/daniel-ngo82/qdrant",
-   "ta": "daniel-ngo82/qdrant: يقوم بتخزين وفهرسة والبحث في المتجهات عالية الأبعاد مع دعم التصفية والحمولة..."
-  },
-  {
-   "id": "gh-1507875676",
-   "cat": "agents",
-   "src": "GitHub",
-   "ts": "2026-12-22T23:39:59Z",
-   "t": "Gloriagroup/prometheus-prompts: Prometheus Prompts; structured prompt library for AI workflows; versioned templates, vari…",
-   "s": "216 نجمة، لغة Rust",
-   "tags": [
-    "جديد كلياً"
-   ],
-   "url": "https://github.com/Gloriagroup/prometheus-prompts",
-   "ta": "Gloriagroup/prometheus-prompts: Prometheus Prompts; مكتبة سريعة منظمة لسير عمل الذكاء الاصطناعي؛ قوالب منقحة، متنوعة..."
-  },
-  {
-   "id": "gh-1507873422",
-   "cat": "agents",
-   "src": "GitHub",
-   "ts": "2026-12-22T23:36:58Z",
-   "t": "chroy66/pgvector: Open-source vector similarity search for Postgres, from the pgvector project, adding vect…",
-   "s": "439 نجمة، لغة Rust",
-   "tags": [
-    "جديد كلياً"
-   ],
-   "url": "https://github.com/chroy66/pgvector",
-   "ta": "chroy66/pgvector: بحث تشابه متجه مفتوح المصدر لـ Postgres، من مشروع pgvector، إضافة vect..."
   }
  ]
 }
