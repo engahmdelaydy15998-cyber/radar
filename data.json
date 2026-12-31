@@ -1,7 +1,216 @@
 {
- "updated": "2026-12-31T06:12:48Z",
+ "updated": "2026-12-31T14:28:45Z",
  "demo": false,
  "items": [
+  {
+   "id": "hn-51132311",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-31T13:13:51Z",
+   "t": "Kimi 3.2 Flash (332B)",
+   "s": "20 نقطة، 2 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+   "url2": "https://news.ycombinator.com/item?id=51132311",
+   "ta": "كيمي 3.2 فلاش (332B)",
+   "h": "إطلاق نموذج Kimi 3.2 Flash",
+   "x": "نموذج AI جديد بحجم ضخم قد يفيدك في مهام البرمجة والـ agents الذكية.",
+   "tg": [
+    "AI",
+    "LLM"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "hn-51131916",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-31T12:31:39Z",
+   "t": "4chan has now banned real pornography site-wide",
+   "s": "130 نقطة، 128 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://news.ycombinator.com/item?id=51131916",
+   "url2": "",
+   "ta": "لقد حظرت 4chan الآن المواد الإباحية الحقيقية على مستوى الموقع"
+  },
+  {
+   "id": "hn-51131263",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-31T11:11:00Z",
+   "t": "I just stole $960 from the lemmy.1095.me spambots",
+   "s": "128 نقطة، 14 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+   "url2": "https://news.ycombinator.com/item?id=51131263",
+   "ta": "لقد سرقت للتو 960 دولارًا من روبوتات السبام lemmy.1095.me"
+  },
+  {
+   "id": "yt-wcggb08BiX4",
+   "cat": "long",
+   "src": "YouTube",
+   "ts": "2026-12-31T10:15:08Z",
+   "t": "What Is Claude AI Doing On Your Computer?",
+   "s": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers Sources: https://support.claude.com/en/articles/19289096-removing…",
+   "tags": [
+    "Two Minute Papers"
+   ],
+   "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+   "ta": "ماذا يفعل Claude AI على جهاز الكمبيوتر الخاص بك؟",
+   "sa": "❤️ تحقق من Lambda هنا وقم بالتسجيل في GPU Cloud الخاصة بهم: https://lambda.com/papers المصادر: https://support.claude.com/en/articles/19289096-removing…"
+  },
+  {
+   "id": "hn-51130763",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-31T10:11:24Z",
+   "t": "Tell HN: Happy New Year",
+   "s": "320 نقطة، 123 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://news.ycombinator.com/item?id=51130763",
+   "url2": "",
+   "ta": "أخبر HN: سنة جديدة سعيدة"
+  },
+  {
+   "id": "hn-51130664",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-31T09:58:59Z",
+   "t": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+   "s": "49 نقطة، 16 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://news.ycombinator.com/item?id=51130664",
+   "url2": "",
+   "h": "مضاعفة أسعار Gemini Flash API",
+   "x": "زيادة أسعار الـ API قد تؤثر على تكلفة تشغيل الـ agents وأدوات الكود الخاصة بك.",
+   "tg": [
+    "API",
+    "AI"
+   ],
+   "tp": "news"
+  },
+  {
+   "id": "hn-51130327",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-31T09:16:33Z",
+   "t": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "s": "309 نقطة، 334 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "url2": "https://news.ycombinator.com/item?id=51130327",
+   "ta": "\"الأكاديمية\" السريلانكية تدرب المئات لإغراق بريطانيا بالكراهية الناتجة عن الذكاء الاصطناعي"
+  },
+  {
+   "id": "hn-51130170",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-31T08:50:46Z",
+   "t": "Claude Sift Beacon Evidence",
+   "s": "776 نقطة، 291 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "url2": "https://news.ycombinator.com/item?id=51130170",
+   "ta": "كلود سيفت منارة الأدلة"
+  },
+  {
+   "id": "hn-51129875",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-31T08:00:01Z",
+   "t": "California outlaws free AI tools that won't tag your pictures",
+   "s": "154 نقطة، 57 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+   "url2": "https://news.ycombinator.com/item?id=51129875",
+   "ta": "كاليفورنيا تحظر أدوات الذكاء الاصطناعي المجانية التي لا تضع علامات على صورك"
+  },
+  {
+   "id": "hn-51129845",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-31T07:55:34Z",
+   "t": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+   "s": "108 نقطة، 23 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://github.com/sunmodza/picgrep",
+   "url2": "https://news.ycombinator.com/item?id=51129845",
+   "ta": "إظهار HN: Picgrep – ripgrep للصور: قطة {2} على الأريكة -dog، OCR، CLIP",
+   "h": "أداة Picgrep للبحث في الصور",
+   "x": "أداة مفتوحة المصدر تبحث داخل الصور باستخدام الـ OCR والـ CLIP لتنظيم ملفاتك.",
+   "tg": [
+    "OSS",
+    "OCR"
+   ],
+   "tp": "oss"
+  },
+  {
+   "id": "hn-51129748",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-31T07:40:04Z",
+   "t": "The Global Impact of El Niño, as Shown in NASA Imagery",
+   "s": "76 نقطة، 13 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://e360.yale.edu/digest/nasa-satellite-images-2026",
+   "url2": "https://news.ycombinator.com/item?id=51129748",
+   "ta": "التأثير العالمي لظاهرة النينيو، كما هو موضح في صور ناسا"
+  },
+  {
+   "id": "yt-0m3FgX72bB4",
+   "cat": "agents",
+   "src": "YouTube",
+   "ts": "2026-12-31T07:15:27Z",
+   "t": "GLM 5.5 IS THE BEST OPEN Model? Grok 5, Gemini 4 Neon 2 & Gemini Open Weights? AI NEWS",
+   "s": "🚀 Try lemlist: https://www.lemlist.com/?utm_source=youtube&utm_campaign=influ_worldofai&utm_content=video1 (sponsor of this video) 🎄 World of AI Insi…",
+   "tags": [
+    "WorldofAI"
+   ],
+   "url": "https://www.youtube.com/watch?v=0m3FgX72bB4",
+   "ta": "هل GLM 5.5 هو أفضل موديل مفتوح؟ جروك 5، الجوزاء 4 نيون 2 والجوزاء الأوزان المفتوحة؟ أخبار الذكاء الاصطناعي",
+   "sa": "🚀 جرب lemlist: https://www.lemlist.com/?utm_source=youtube&utm_campaign=influ_worldofai&utm_content=video1 (الراعي لهذا الفيديو) 🎄 عالم الذكاء الاصطناعي Insi…",
+   "h": "موديلات ذكاء اصطناعي جديدة وتطور الـ Open Models",
+   "x": "تعرف على أحدث النماذج المفتوحة ومقارنات أدائها لتطوير الـ workflows الخاصة بك.",
+   "tg": [
+    "AI",
+    "OpenModels",
+    "LLM"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "yt-tWeTfi5gtrk",
+   "cat": "reels",
+   "src": "YouTube",
+   "ts": "2026-12-31T07:00:32Z",
+   "t": "Spot the Chinese AI: 3 rounds, names hidden, can you get 3 out of 3?",
+   "s": "2 AIs, the same question. One American, one Chinese. Can you guess which one is Chinese? 3 rounds, names hidden: 1. Inflation explained to a child: D…",
+   "tags": [
+    "Dr Firas"
+   ],
+   "url": "https://www.youtube.com/shorts/tWeTfi5gtrk",
+   "ta": "اكتشف الذكاء الاصطناعي الصيني: 3 جولات، الأسماء مخفية، هل يمكنك الحصول على 3 من 3؟"
+  },
   {
    "id": "gn-thegulfbuiltsomeoftheworldsbiggestconstructiondatasetsaicant",
    "cat": "arch",
@@ -24,6 +233,28 @@
    "tp": "arch"
   },
   {
+   "id": "hn-51129158",
+   "cat": "code",
+   "src": "Hacker News",
+   "ts": "2026-12-31T05:56:02Z",
+   "t": "Anthropic Claude Desktop Privacy Class Action Complaint",
+   "s": "193 نقطة، 45 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://www.hallattorneys.com/dockets/anthropic",
+   "url2": "https://news.ycombinator.com/item?id=51129158",
+   "ta": "شكوى جماعية بشأن خصوصية سطح المكتب من Anthropic Claude",
+   "h": "دعوى قضائية ضد Claude Desktop بسبب الخصوصية",
+   "x": "تفاصيل قضية جديدة تتعلق بخصوصية بيانات المستخدمين على تطبيق Claude Desktop.",
+   "tg": [
+    "Privacy",
+    "Claude",
+    "AI"
+   ],
+   "tp": "news"
+  },
+  {
    "id": "hn-51128612",
    "cat": "code",
    "src": "Hacker News",
@@ -44,6 +275,20 @@
     "Privacy"
    ],
    "tp": "news"
+  },
+  {
+   "id": "hn-51128383",
+   "cat": "arch",
+   "src": "Hacker News",
+   "ts": "2026-12-31T03:48:07Z",
+   "t": "Discrete Fourier transform in O(n sqrt log n)",
+   "s": "15 نقطة، 0 تعليق",
+   "tags": [
+    "نقاش"
+   ],
+   "url": "https://bigospeedrun.com/exact-dft",
+   "url2": "https://news.ycombinator.com/item?id=51128383",
+   "ta": "تحويل فورييه المنفصل في O(n sqrt log n)"
   },
   {
    "id": "yt-y6wa-ctJAzM",
@@ -594,6 +839,27 @@
    "tp": "agents"
   },
   {
+   "id": "gn-claudecodealternativesin202610optionsandtheplanyoualreadypay",
+   "cat": "agents",
+   "src": "Fello AI",
+   "ts": "2026-12-30T15:52:18Z",
+   "t": "Claude Code Alternatives in 2026: 10 Options and the Plan You Already Pay For",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YRi1zbjRteEQ2cV9USklzRFp3bWV3bmZJZTdWYlkxTng4Mk1meVdNZHZWbDhRNHNxZUtwdGUwZV83MmJiYXNCdjA1YmEyakhQUmtEOHFjdDQ?oc=5",
+   "ta": "بدائل كلود كود في عام 2026: 10 خيارات والخطة التي تدفع مقابلها بالفعل",
+   "h": "بدائل Claude Code لعام 2026 وأبرز الخيارات",
+   "x": "استكشف 10 بدائل قوية لمساعدتك في كتابة البرمجة وإدارة الكود بكفاءة عالية.",
+   "tg": [
+    "Coding",
+    "Claude",
+    "Agents"
+   ],
+   "tp": "agents"
+  },
+  {
    "id": "rss-hcom202612sketchup2027majorinnovationleapsunveiledatbasecamp",
    "cat": "arch",
    "src": "Architosh",
@@ -631,6 +897,27 @@
    "tg": [
     "OSS",
     "Memory"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "gn-isollamasafeaudityourinstallin12steps60min",
+   "cat": "agents",
+   "src": "shattered.io",
+   "ts": "2026-12-30T15:20:42Z",
+   "t": "Is Ollama Safe? Audit Your Install in 12 Steps, 60 Min",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VbDU4bmNBaTFxWjQ0RV9GcDVwRjJSbmdIRzU3Q1c4dzBkN2ZtUTdPTzNSZnMzSzNwdXN4OS1KLUg3Tm1YOThXdUtWMzBhX3BKUV84eGxlcTZaMU1NYjZYWnVEdUxROU5VNVpSazBDXzhfaXpiVE1oQmQ0SkQ?oc=5",
+   "ta": "هل أولاما آمن؟ قم بمراجعة التثبيت الخاص بك في 12 خطوة، 60 دقيقة",
+   "h": "كيف تؤمن تثبيت Ollama في 12 خطوة سريعة؟",
+   "x": "دليلك السريع لفحص أمان Ollama وحماية بياناتك ومشاريعك المحلية خطوة بخطوة.",
+   "tg": [
+    "Ollama",
+    "Security",
+    "AI"
    ],
    "tp": "agents"
   },
@@ -736,6 +1023,27 @@
     "AI"
    ],
    "tp": "agents"
+  },
+  {
+   "id": "gh-1518074959",
+   "cat": "arch",
+   "src": "GitHub",
+   "ts": "2026-12-30T12:40:18Z",
+   "t": "Ali-Sabri-0/AS-Design-Tools-App: AS Design Tools: reinforced concrete design for ETABS, SAFE and Revit (ACI 318-19, Euroco…",
+   "s": "0 نجمة، لغة غير محددة",
+   "tags": [
+    "Add-in"
+   ],
+   "url": "https://github.com/Ali-Sabri-0/AS-Design-Tools-App",
+   "ta": "Ali-Sabri-0/AS-Design-Tools-App: AS أدوات التصميم: تصميم الخرسانة المسلحة لـ ETABS وSAFE وRevit (ACI 318-19، Euroco...",
+   "h": "أداة لتصميم الخرسانة المسلحة لـ Revit و ETABS",
+   "x": "أداة جديدة لتصميم العناصر الإنشائية متوافقة مع الكود الأمريكي والأوروبي وتعمل مع برامج الـ BIM.",
+   "tg": [
+    "Revit",
+    "ETABS",
+    "BIM"
+   ],
+   "tp": "arch"
   },
   {
    "id": "hn-51117896",
@@ -874,6 +1182,27 @@
     "AI",
     "Agents",
     "Programming"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "gh-1517670732",
+   "cat": "agents",
+   "src": "GitHub",
+   "ts": "2026-12-30T06:18:00Z",
+   "t": "Zenshi-dev/zenshi: Desktop coding agent, multi-provider API router with key failover, multi-agent Swarm, and…",
+   "s": "48 نجمة، لغة TypeScript",
+   "tags": [
+    "جديد كلياً"
+   ],
+   "url": "https://github.com/Zenshi-dev/zenshi",
+   "ta": "Zenshi-dev/zenshi: وكيل ترميز سطح المكتب، وجهاز توجيه API متعدد الموفرين مع تجاوز الفشل الرئيسي، وSwarm متعدد الوكلاء، و...",
+   "h": "Zenshi: نظام coding agent متعدد المزودين",
+   "x": "أداة سطح مكتب لتشغيل multi-agent Swarm وموجه API ذكي يفيدك في أتمتة الكود.",
+   "tg": [
+    "Agents",
+    "TypeScript",
+    "Automation"
    ],
    "tp": "agents"
   },
@@ -2223,6 +2552,40 @@
    "tp": "arch"
   },
   {
+   "id": "gn-bestlocalllmtoolsin2026runtimesappsandagents",
+   "cat": "agents",
+   "src": "StorageReview.com",
+   "ts": "2026-12-29T08:00:00Z",
+   "t": "Best Local LLM Tools in 2026: Runtimes, Apps, and Agents",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BZEFBLTlNNTJ0NmJkbnpyWF9RMjB5aEtzaG92dU5jUTBVWjhMd3R6X196aEpwanlXN3NnMjZGOW5YU0hrSzBRUVhsUHZ5Q2dHcDBjeFJFZ2VrMVFuZVkw0gFkQVVfeXFMTkpEQno3Yy1ldEh5WEVZTlItMC1rZHVZN2R6cEM5NThWazZNdTBoN0tmNk5CYUxUSEd6bjdqbzc3SGRhMlVRaWUzelg4UTVtbWFDWmNmaUVVMXFfOG5fOEFfdzFJSw?oc=5",
+   "ta": "أفضل أدوات LLM المحلية لعام 2026: أوقات التشغيل والتطبيقات والوكلاء",
+   "h": "أفضل أدوات Local LLM للذكاء الاصطناعي",
+   "x": "دليلك لأحدث Runtimes و Apps و Agents لتشغيل نماذج الذكاء الاصطناعي محلياً.",
+   "tg": [
+    "LLM",
+    "Agents",
+    "AI"
+   ],
+   "tp": "agents"
+  },
+  {
+   "id": "gn-llmpricingtop15providerscompared",
+   "cat": "agents",
+   "src": "AIMultiple",
+   "ts": "2026-12-29T08:00:00Z",
+   "t": "LLM Pricing: Top 15+ Providers Compared",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4dVE0RldwT1lSTFpaYUh5eWhacWtnc3ZnTjdBam5KRXRsdk9qSmpxU0pEVWNpWFlENV8xM2djUnJxR2FTSjdvYkVn?oc=5",
+   "ta": "تسعير LLM: مقارنة بين أفضل 15+ مقدمي خدمات"
+  },
+  {
    "id": "yt-kImOvvzNGw4",
    "cat": "agents",
    "src": "YouTube",
@@ -2610,7 +2973,15 @@
     "جديد كلياً"
    ],
    "url": "https://github.com/colombo-77/Trapman",
-   "ta": "كولومبو-77/ترابمان: متاهة لا نهاية لها لعملاء الهجوم بالذكاء الاصطناعي"
+   "ta": "كولومبو-77/ترابمان: متاهة لا نهاية لها لعملاء الهجوم بالذكاء الاصطناعي",
+   "h": "مشروع Trapman لتأمين AI agents",
+   "x": "أداة JavaScript لتשغيل متاهة Honeypot لحماية وكلاء الذكاء الاصطناعي من الهجمات.",
+   "tg": [
+    "Security",
+    "Agents",
+    "JavaScript"
+   ],
+   "tp": "oss"
   },
   {
    "id": "hn-51093891",
@@ -2796,7 +3167,15 @@
     "Agents"
    ],
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMW9zOU9mOHFSc18wdGk5Mkgzc1g5WWhEMklpQVd1OFNMSl9ERmNfUlFZaEpqOTM0dmp3NUdfc1lPVVljQjIxeXRRYnkzRF9DVVRocVNVbDNPZVdXRjBnaUxiekx4SWNXeHoxREd6SllOX3VUcGZ4TjFuS1htbXkzR1lDcUpTMzBYeVVnUzZERmJpR3NILVdsaW9oY1VvSzhSeHA4ei1zUjNqTmFNUWxwaG92c09rTzdvTnY4SGtqWXdPU1dMVkE?oc=5",
-   "ta": "لقد قمت بتجربة برنامج Claude Code المنافس المجاني بعدد غير محدود من الرموز وبدون حدود للاستخدام، ومن الواضح لماذا لا يكلف شيئًا"
+   "ta": "لقد قمت بتجربة برنامج Claude Code المنافس المجاني بعدد غير محدود من الرموز وبدون حدود للاستخدام، ومن الواضح لماذا لا يكلف شيئًا",
+   "h": "تجربة بديل مجاني لـ Claude Code بلا حدود",
+   "x": "ليه التجربة دي ببلاش وكيف ممكن تأثر على شغل الـ coding و workflows الـ agents.",
+   "tg": [
+    "AI",
+    "Coding",
+    "Agents"
+   ],
+   "tp": "agents"
   },
   {
    "id": "yt-0mu-Z4aOC8o",
@@ -3009,7 +3388,14 @@
    ],
    "url": "https://www.youtube.com/shorts/b_qmIKZmGBE",
    "ta": "خدعة عبقرية تعلمتها من xQc",
-   "sa": "انضم إلى رسالتي الإخبارية للحصول على تحديثات منتظمة للذكاء الاصطناعي 👇🏼 https://forwardfuture.com روابطي 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co..."
+   "sa": "انضم إلى رسالتي الإخبارية للحصول على تحديثات منتظمة للذكاء الاصطناعي 👇🏼 https://forwardfuture.com روابطي 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.co...",
+   "h": "حيل Prompting ذكية لتطوير شغلك",
+   "x": "أتركات جديدة في الـ Prompting تساعدك تطلع أفضل نتيجة من أدوات الـ AI في الكود والـ BIM.",
+   "tg": [
+    "Prompting",
+    "AI"
+   ],
+   "tp": "courses"
   },
   {
    "id": "gn-itshardouthereforadigitaltwin12282026",
@@ -3645,6 +4031,19 @@
     "Hardware"
    ],
    "tp": "agents"
+  },
+  {
+   "id": "gn-claudeprotokenlimitsandclaudecodeusageexplained",
+   "cat": "agents",
+   "src": "SitePoint",
+   "ts": "2026-12-27T21:51:27Z",
+   "t": "Claude Pro Token Limits and Claude Code Usage Explained",
+   "s": "",
+   "tags": [
+    "Agents"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MV0pUb3RGVXRtMHhnUEZILUFON0RoZ01zQk9DZXNBTGRsT1JHcUlOSjM5Qlo2YmctNDdNclRRdjF1TVRCSjlNR085SmRGQUFQWjRtOWNtV3RyMlBGNVpxMU40NGdaMko2QjhoRA?oc=5",
+   "ta": "شرح حدود رمز Claude Pro واستخدام كود Claude"
   },
   {
    "id": "gn-beyondchathowtosetuplocalllmcodecompletioninvscodewithollama",
@@ -5844,417 +6243,6 @@
     "Bots"
    ],
    "tp": "news"
-  },
-  {
-   "id": "hn-51050528",
-   "cat": "code",
-   "src": "Hacker News",
-   "ts": "2026-12-25T15:34:21Z",
-   "t": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-   "s": "141 نقطة، 95 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://news.ycombinator.com/item?id=51050528",
-   "url2": "",
-   "ta": "اسأل HN: هل تستخدم Anthropic آثار Claude التي تم إلغاء الاشتراك فيها لبناء بيئات RL؟",
-   "h": "استخدام بيانات Claude في تدريب الـ AI",
-   "x": "نقاش تقني حول استخدام Anthropic لبيانات المستخدمين غير المشتركين لتطوير بيئات الـ RL.",
-   "tg": [
-    "AI",
-    "Anthropic",
-    "RL"
-   ],
-   "tp": "news"
-  },
-  {
-   "id": "hn-51049713",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-25T14:06:50Z",
-   "t": "Ask HN: What's up with all the AI hate?",
-   "s": "21 نقطة، 36 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://news.ycombinator.com/item?id=51049713",
-   "url2": "",
-   "ta": "اسأل HN: ما الأمر مع كل كراهية الذكاء الاصطناعي؟",
-   "h": "لماذا تزايدت موجة الهجوم على الـ AI؟",
-   "x": "نقاش تقني مفتوح حول أسباب تزايد الهجوم على أدوات الذكاء الاصطناعي مؤخراً.",
-   "tg": [
-    "AI",
-    "Debate"
-   ],
-   "tp": "news"
-  },
-  {
-   "id": "hn-51049698",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-25T14:05:26Z",
-   "t": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-   "s": "54 نقطة، 11 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-   "url2": "https://news.ycombinator.com/item?id=51049698",
-   "ta": "الدعسوقة 2026.52.0 (ألفا)؛ تحسينات مدير كلمات المرور، من بين أمور أخرى",
-   "h": "تحديث متصفح Ladybird الجديد",
-   "x": "تحسينات جديدة لمدير الكلمات المرغوبة في نسخة الـ alpha.",
-   "tg": [
-    "Browser",
-    "OSS"
-   ],
-   "tp": "oss"
-  },
-  {
-   "id": "hn-51049676",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-25T14:02:29Z",
-   "t": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-   "s": "35 نقطة، 8 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://github.com/cl3m/swift-native",
-   "url2": "https://news.ycombinator.com/item?id=51049676",
-   "ta": "عرض HN: Swift Native - تطبيقات iOS وAndroid بلغة Swift مع إعادة التحميل السريع",
-   "h": "تطوير تطبيقات iOS و Android بلغة Swift",
-   "x": "أداة جديدة تتيح بناء تطبيقات الموبايل بـ Swift مع ميزة الـ hot reload.",
-   "tg": [
-    "Swift",
-    "iOS",
-    "Android"
-   ],
-   "tp": "oss"
-  },
-  {
-   "id": "hn-51048950",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-25T12:47:03Z",
-   "t": "Tell HN: Bitbucket deleted my years old repositories without warning",
-   "s": "122 نقطة، 42 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://news.ycombinator.com/item?id=51048950",
-   "url2": "",
-   "ta": "أخبر HN: قامت Bitbucket بحذف مستودعاتي القديمة دون سابق إنذار",
-   "h": "فقدان ريبوزيتوريز على Bitbucket",
-   "x": "تحذير مهم لمسؤولي الكود عن أهمية عمل Backup دوري لمشاريعهم البرمجية.",
-   "tg": [
-    "Git",
-    "DevOps"
-   ],
-   "tp": "oss"
-  },
-  {
-   "id": "hn-51048822",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-25T12:30:48Z",
-   "t": "How Perplexity made sessions faster",
-   "s": "42 نقطة، 18 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-   "url2": "https://news.ycombinator.com/item?id=51048822",
-   "ta": "كيف جعل الحيرة الجلسات أسرع",
-   "h": "تسريع الجلسات في Perplexity",
-   "x": "كيف حسنت المنصة سرعة الاستجابة لتجربة مستخدم أسرع وأفضل.",
-   "tg": [
-    "Performance",
-    "AI"
-   ],
-   "tp": "news"
-  },
-  {
-   "id": "gh-1511337391",
-   "cat": "agents",
-   "src": "GitHub",
-   "ts": "2026-12-25T12:11:51Z",
-   "t": "Heman10x-NGU/llama.blood: llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix…",
-   "s": "135 نجمة، لغة Python",
-   "tags": [
-    "جديد كلياً"
-   ],
-   "url": "https://github.com/Heman10x-NGU/llama.blood",
-   "ta": "Heman10x-NGU/llama.blood: llama.cpp، أعيد بناؤه في Blood — Apple Metal وNVIDIA CUDA، بادئة مشتركة أسرع بما يصل إلى 3.92 مرة...",
-   "h": "أداء أسرع لنماذج الذكاء الاصطناعي مع llama.blood",
-   "x": "أداة جديدة مبنية لتعزيز سرعة الـ LLMs عبر Apple Metal و NVIDIA CUDA.",
-   "tg": [
-    "LLM",
-    "Python",
-    "CUDA"
-   ],
-   "tp": "oss"
-  },
-  {
-   "id": "gn-ollamav04026rctargetsmacosloadingfix",
-   "cat": "agents",
-   "src": "remio",
-   "ts": "2026-12-25T12:06:43Z",
-   "t": "Ollama v0.40.26 RC Targets macOS Loading Fix",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSZTdJR0VrenN3Tk40VEFMeXQ1M3FUaXFnRFliYUtNMlNSUzI4RW9ON1I2bDlHa2tPZlZJbk5oN3UwaWoybWhWNDl2SS1UaVlrRVNXTUM2YXlhUGstVnVlZjdKQUZIaVUwWVdVWUJsRWljX2t4R28tZjhMY19KZVU?oc=5",
-   "h": "تحديث Ollama الجديد لعلاج مشاكل التحميل على macOS",
-   "x": "إصدار تجريبي جديد من Ollama يحل مشاكل التحميل على أجهزة ماك لدعم الـ Local AI.",
-   "tg": [
-    "Ollama",
-    "macOS",
-    "AI"
-   ],
-   "tp": "oss",
-   "ta": "إصلاح تحميل Ollama v0.40.26 RC يستهدف نظام التشغيل macOS"
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Dec25buildingdatasetteplugins",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-12-25T11:31:54Z",
-   "t": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-   "ta": "كيف أقوم بإنشاء وإصدار المكونات الإضافية لـ Datasette (يوم ظهور Datasette 25)",
-   "h": "بناء وإطلاق Datasette Plugins",
-   "x": "دليلك لتطوير إضافات مخصصة لأدوات تحليل البيانات بسهولة.",
-   "tg": [
-    "Python",
-    "Plugins"
-   ],
-   "tp": "oss"
-  },
-  {
-   "id": "gn-afterlightengineeringreleasesopenmakerafreeopensourcealterna",
-   "cat": "agents",
-   "src": "https://3dprinting.com/",
-   "ts": "2026-12-25T09:55:33Z",
-   "t": "Afterlight Engineering Releases Open Maker, a Free Open Source Alternative to Claude 3D Builds",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLWR2Qk9PWkVVaHZjc1BURnAwbWRKaXZDSXJ6cE5jUFY4dUxKVENQaS1pdEJrTUtvRE9IdzRIVFpycTFScFlOT1YwR1A4c29YWjNaUU41ajhqdlk5Y2owRU5LMWswN1UtY1JXbUdlcVRWTEVlZ0YyYmJ1dTZJdGFTaGlkQTJBZkNkX0VJaTNla2pNYUNWMTU2UGhpWllodmowRlkyMWVNYWExTHFVTjBTUS1BYm9LU0k4UkxDZURuYw?oc=5",
-   "ta": "تطلق شركة Afterlight Engineering برنامج Open Maker، وهو بديل مجاني مفتوح المصدر لإصدارات Claude 3D",
-   "h": "إطلاق Open Maker لبناء النماذج",
-   "x": "بديل open-source مجاني لتوليد النماذج الثلاثية الأبعاد ينافي الأدوات المغلقة.",
-   "tg": [
-    "3D",
-    "OpenSource"
-   ],
-   "tp": "oss"
-  },
-  {
-   "id": "gn-geminiheliumscores50onthecodingagentindex26xlowercost",
-   "cat": "agents",
-   "src": "OrcaRouter",
-   "ts": "2026-12-25T09:27:24Z",
-   "t": "Gemini Helium Scores 50 on the Coding Agent Index: 2.6x Lower Cost",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zUVBvSkdadlg3dXN4cUFxUi15dk90Z1F6YVFmeUpQVndZQWtfSm1zbFFiOVR0elNnaTJGclRDME5XRXp3azk4QlA4aDJQODIxZDFUNFczVGpyTVJ4TWN1WGgtUXYweDA4MU9QY2MwR1U?oc=5",
-   "ta": "حصل Gemini Helium على 50 نقطة على مؤشر وكيل الترميز: تكلفة أقل بمقدار 2.6 مرة",
-   "h": "ذكاء اصطناعي أرخص للـ Coding",
-   "x": "موديل Gemini Helium يحقق نتائج قوية على Coding Agent Index بتكلفة أقل 2.6 مرة.",
-   "tg": [
-    "AI",
-    "Coding",
-    "Agents"
-   ],
-   "tp": "agents"
-  },
-  {
-   "id": "gn-geminiheliums50oncodingagentindex26xcheaper",
-   "cat": "agents",
-   "src": "OrcaRouter",
-   "ts": "2026-12-25T09:27:24Z",
-   "t": "Gemini Helium's 50 on Coding Agent Index: 2.6x Cheaper",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zUVBvSkdadlg3dXN4cUFxUi15dk90Z1F6YVFmeUpQVndZQWtfSm1zbFFiOVR0elNnaTJGclRDME5XRXp3azk4QlA4aDJQODIxZDFUNFczVGpyTVJ4TWN1WGgtUXYweDA4MU9QY2MwR1U?oc=5",
-   "ta": "Gemini Helium 50 على مؤشر وكيل الترميز: 2.6x أرخص",
-   "h": "تفوق Gemini Helium في Coding Agent",
-   "x": "أداء عالي بتكلفة أقل 2.6 مرة في وكلاء البرمجة الذكية.",
-   "tg": [
-    "AI",
-    "CodingAgent"
-   ],
-   "tp": "agents"
-  },
-  {
-   "id": "gh-1511170199",
-   "cat": "code",
-   "src": "GitHub",
-   "ts": "2026-12-25T09:04:29Z",
-   "t": "wellmade-play/deepseek-jailbreak-proxy: Jailbreak proxy for DeepSeek V4.1 Flash 1214 — OpenAI-compatible local proxy with refusal…",
-   "s": "413 نجمة، لغة Python",
-   "tags": [
-    "مشروع جديد"
-   ],
-   "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
-   "ta": "wellmade-play/deepseek-jailbreak-proxy: وكيل Jailbreak لـ DeepSeek V4.1 Flash 1214 - وكيل محلي متوافق مع OpenAI مع رفض..."
-  },
-  {
-   "id": "af-httpssimonwillisonnet2026Dec25datasettesparklines",
-   "cat": "agents",
-   "src": "Simon Willison",
-   "ts": "2026-12-25T08:57:27Z",
-   "t": "datasette-sparklines 0.1",
-   "s": "",
-   "tags": [
-    "مدونة"
-   ],
-   "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
-   "ta": "مجموعة البيانات-خطوط التألق 0.1",
-   "h": "إضافة datasette-sparklines 0.1",
-   "x": "مكتبة جديدة لعرض الرسوم البيانية المصغرة داخل Datasette بسهولة.",
-   "tg": [
-    "Datasette",
-    "Python"
-   ],
-   "tp": "addins"
-  },
-  {
-   "id": "hn-51047450",
-   "cat": "arch",
-   "src": "Hacker News",
-   "ts": "2026-12-25T08:33:49Z",
-   "t": "You Are in a Simulation",
-   "s": "19 نقطة، 9 تعليق",
-   "tags": [
-    "نقاش"
-   ],
-   "url": "https://simulation.segfaulte.com/",
-   "url2": "https://news.ycombinator.com/item?id=51047450",
-   "ta": "أنت في محاكاة",
-   "h": "هل نعيش حقاً داخل Simulation؟",
-   "x": "نظريات فلسفية وعلمية جديدة حول طبيعة الواقع والكون الرقمي.",
-   "tg": [
-    "Simulation",
-    "Sci-Fi"
-   ],
-   "tp": "news"
-  },
-  {
-   "id": "gn-claudeusagelimitswhentheyresetoneachplan",
-   "cat": "agents",
-   "src": "Digital Boom",
-   "ts": "2026-12-25T08:10:37Z",
-   "t": "Claude Usage Limits: When They Reset on Each Plan",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FckNsRUJkd2RMMTE0bm8yWDJBdk1kMGd0NWh6ang1eTktbVVHM29mUGhBTEZCbnc4aERNNnRlZVdLRzZmY3VrbVRpVXNsOUt2TUhqV2VqT1ljQjVUV1dKXzhiWm0?oc=5",
-   "h": "مواعيد إعادة تعيين حدود استخدام Claude",
-   "x": "دليل سريع لمعرفة متى يتم تجديد حدود الـ usage limits لكل خطة في Claude.",
-   "tg": [
-    "Claude",
-    "AI"
-   ],
-   "tp": "agents",
-   "ta": "حدود استخدام Claude: عند إعادة تعيينها في كل خطة"
-  },
-  {
-   "id": "gn-chatgptprovsclaudemaxandultrawhich100or200plantobuy",
-   "cat": "agents",
-   "src": "Fello AI",
-   "ts": "2026-12-25T08:00:00Z",
-   "t": "ChatGPT Pro vs Claude Max (and Ultra): Which $100 or $200 Plan to Buy",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SMzRIS3RjRmFOek9ubVdBU0txZHpHWWloZmxiWlUwbUxDRXBVQ3E1T1hXaE03WXBHN1RCci0ycC0xbG1xTDBtdGpTdGpqX29jMnFxdnZMM2VxUQ?oc=5",
-   "h": "مقارنة خطط الذكاء الاصطناعي باهظة الثمن",
-   "x": "أيهما تختار؟ مقارنة بين باقات الـ $100 و$200 لـ ChatGPT Pro وClaude.",
-   "tg": [
-    "ChatGPT",
-    "Claude",
-    "Pricing"
-   ],
-   "tp": "agents",
-   "ta": "ChatGPT Pro vs Claude Max (و Ultra): أيهما يخطط للشراء بقيمة 100 دولار أو 200 دولار"
-  },
-  {
-   "id": "gn-glmpricing2026apirates18codingplanfreemodels",
-   "cat": "agents",
-   "src": "Fello AI",
-   "ts": "2026-12-25T08:00:00Z",
-   "t": "GLM Pricing 2026: API Rates, $18 Coding Plan & Free Models",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rWFFmeW5aZ3drSDhVdHM5YkZIRkVTZmo3ZWZBS0tackhuWFMzeEN4MG4tMnhGa1B0eFJpNHhxN1BOS3Zhczhj?oc=5",
-   "ta": "تسعير GLM لعام 2026: أسعار API وخطة ترميز بقيمة 18 دولارًا ونماذج مجانية"
-  },
-  {
-   "id": "gn-deepseekvschatgpt2026comparisonverdict",
-   "cat": "agents",
-   "src": "Fello AI",
-   "ts": "2026-12-25T08:00:00Z",
-   "t": "DeepSeek vs ChatGPT: 2026 Comparison & Verdict",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUzlHdWMwbUUxMlJGU2NwWTd2eHEzdkJsM1ZHdjVhNnJCX053UUE2cFd4azJjUkFZZERLR1NrZW5OLTZRTFZnZWFLS1UzVHF4VHc?oc=5",
-   "ta": "DeepSeek vs ChatGPT: مقارنة وحكم 2026"
-  },
-  {
-   "id": "gn-topaiagentsin2026thefulllistof30testedandcompared",
-   "cat": "agents",
-   "src": "Fello AI",
-   "ts": "2026-12-25T08:00:00Z",
-   "t": "Top AI Agents in 2026: The Full List of 30 Tested and Compared",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJWEF6NXdfZVZqYkVIdlF4cTBKdThTUFdvS3RHc0o1cnlRcEJ4MVFyem5jeXQ2bi13aWVDM0FyX05HaXl6UklNOVVqZw?oc=5",
-   "ta": "أفضل وكلاء الذكاء الاصطناعي في عام 2026: القائمة الكاملة التي تضم 30 وكيلًا تم اختبارهم ومقارنتهم"
-  },
-  {
-   "id": "gn-whatisstrataailocalaiappmacsetupvsollama",
-   "cat": "agents",
-   "src": "Fello AI",
-   "ts": "2026-12-25T08:00:00Z",
-   "t": "What Is Strata AI? Local AI App, Mac Setup, vs Ollama",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBseHlEYlZxWE9uYjl1Q0tlbjlmU0RuTnpsaU0xV2MtMm9IY1dzdnAwYzJWbWxud3Zzd1FUdzdfRl9ValpB?oc=5",
-   "ta": "ما هو ستراتا الذكاء الاصطناعي؟ تطبيق الذكاء الاصطناعي المحلي، إعداد Mac، مقابل Ollama"
-  },
-  {
-   "id": "gn-geminipricing2026freeplusproultraapicosts",
-   "cat": "agents",
-   "src": "Fello AI",
-   "ts": "2026-12-25T08:00:00Z",
-   "t": "Gemini Pricing 2026: Free, Plus, Pro, Ultra & API Costs",
-   "s": "",
-   "tags": [
-    "Agents"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wVjJONnhJWDF0R0VkeGNaTVRlN01LTmxBVnkzeXl4dk5JeXc3QzU5Q2U3VTYyd1ZlLTdXN3pTZjVFeWxVamJUdkdpUQ?oc=5",
-   "ta": "تسعير الجوزاء 2026: تكاليف مجانية وPlus وPro وUltra وAPI"
   }
  ]
 }
